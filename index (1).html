@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Company News Tracker</title>
+<style>
+:root{--bg:#f3f1ec;--card:#fff;--fg:#1c2127;--mut:#6b7078;--line:#e3e0d8;--on:#1c2127;--ont:#fff;--t:#4f46e5;--b:#0f8a62;--p:#c2415b}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1014;--card:#1a1d24;--fg:#ecedef;--mut:#9aa0aa;--line:#2b3039;--on:#ecedef;--ont:#0e1014;--t:#8f89ff;--b:#3fcf9b;--p:#f27d94}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,sans-serif}
+header{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+.w{max-width:1100px;margin:auto;padding:14px 16px}
+.top{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+h1{font:600 24px/1.2 Georgia,serif;margin:0}#info{font-size:12px;color:var(--mut)}
+input,select{font:inherit;font-size:16px;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-width:0;width:100%}
+#q{margin:12px 0 10px}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-bottom:10px}
+.chips button{flex:none;font:inherit;font-size:14px;padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+.chips button.on{background:var(--on);color:var(--ont);border-color:var(--on)}
+.sel{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+#list{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
+a.n{--c:var(--t);display:flex;flex-direction:column;gap:10px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:16px;padding:15px;color:inherit;text-decoration:none;transition:transform .15s}
+a.n:hover{transform:translateY(-2px)}
+.h{display:flex;align-items:center;gap:10px}
+.av{width:36px;height:36px;flex:none;border-radius:11px;display:grid;place-items:center;font-weight:650;color:var(--c);background:color-mix(in srgb,var(--c) 14%,transparent)}
+.co{font-size:13px;font-weight:600;color:var(--c);line-height:1.25}.tm{font-size:12px;color:var(--mut)}
+.ti{font:500 18px/1.38 Georgia,serif;overflow-wrap:anywhere;flex:1}
+.ft{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--mut)}
+.empty{color:var(--mut);padding:40px 0}
+@media(max-width:600px){header{position:static}.sel{grid-template-columns:1fr 1fr}.sel select:first-child{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){a.n{transition:none}}
+</style>
+<header><div class="w"><div class="top"><h1>Company News Tracker</h1><span id="info">Loading…</span></div>
+<input id="q" type="search" placeholder="Search headlines">
+<div class="chips" id="chips"></div>
+<div class="sel"><select id="company"><option value="">All companies</option></select>
+<select id="market"><option value="">All markets</option><option>India</option><option>USA</option></select>
+<select id="source"><option value="">All sources</option><option>Google News</option><option>Company website</option><option>NSE filing</option><option>SEC filing</option></select></div>
+</div></header>
+<div class="w"><div id="list"></div></div>
+<script>
+const $=i=>document.getElementById(i),ks=['q','market','company','source'];
+const S={'':'All','Technology / AI':'💻 Tech & AI','Banking & finance':'🏦 Banking','Pharma & healthcare':'💊 Pharma'},C={'Technology / AI':'t','Banking & finance':'b','Pharma & healthcare':'p'};
+let sector='',n=0;
+for(const [k,v] of Object.entries(S)){const b=document.createElement('button');b.textContent=v;if(!k)b.className='on';
+ b.onclick=()=>{sector=k;[...$('chips').children].forEach(x=>x.classList.toggle('on',x==b));load()};$('chips').append(b)}
+function el(c,x){const e=document.createElement('div');e.className=c;if(x)e.textContent=x;return e}
+function ago(t){const s=Date.now()/1000-t;return s<3600?Math.max(1,s/60|0)+' min ago':s<86400?(s/3600|0)+' hr ago':s<604800?(s/86400|0)+' d ago':new Date(t*1000).toLocaleDateString()}
+function card(i){let t=i.title,src=i.source;const k=t.lastIndexOf(' - ');
+ if(k>0&&!i.source.includes('filing')){src=t.slice(k+3);t=t.slice(0,k)}
+ const a=document.createElement('a');a.className='n';a.href=i.url;a.target='_blank';a.rel='noopener';a.style.setProperty('--c','var(--'+(C[i.sector]||'t')+')');
+ const h=el('h'),x=el('');x.append(el('co',i.company),el('tm',ago(i.published)));h.append(el('av',i.company[0]),x);
+ const f=el('ft');f.append(el('',src),el('',(i.market=='India'?'🇮🇳 ':'🇺🇸 ')+i.source));
+ a.append(h,el('ti',t),f);return a}
+let D=null;
+function load(){if(!D)return;const q=$('q').value.trim().toLowerCase();
+ const r=D.items.filter(i=>(!sector||i.sector==sector)&&['market','company','source'].every(k=>!$(k).value||i[k]==$(k).value)&&(!q||i.title.toLowerCase().includes(q))).slice(0,300);
+ const bad=Object.entries(D.status).filter(([,s])=>s.failed).map(([k,s])=>k+' ('+s.failed+' failed)');
+ $('info').textContent=r.length+' stories · updated '+ago(D.updated)+(bad.length?' · Issues: '+bad.join(', '):'')+(D.sec?'':' · SEC off');
+ $('list').replaceChildren(...(r.length?r.map(card):[el('empty','No stories match these filters yet.')]))}
+async function pull(){try{const x=await fetch('news.json?t='+Date.now(),{cache:'no-store'});if(!x.ok)throw 0;D=await x.json();
+  if($('company').length==1)D.companies.forEach(c=>$('company').add(new Option(c)));load();
+ }catch(e){if(!D)$('info').textContent='No news yet. Wait for the first update to finish.'}}
+ks.forEach(k=>$(k).addEventListener('input',load));pull();setInterval(pull,120000);document.addEventListener('visibilitychange',()=>document.hidden||pull());
+</script>
