@@ -1,5 +1,5 @@
 {
-"updated": 1797805210,
+"updated": 1797816850,
 "status": {
 "NSE filings": {
 "ok": 1,
@@ -67,6 +67,213 @@
 ],
 "items": [
 {
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX2xNOHgtY2hwbDdHc3U1MVJReThQRDZYX3B0XzEzeS1icXNwZlFIOFBPdWgzMkx5UGpXVC1RUXdoS01DN0pwZVAyb3ZqTVF6ZzZJMk54RVVlS3pYejJ1aDBEN2wyUDhlUEVUTHlSbmJnOS1TLWtMeU5BQ2Q1U1NNRlYxMmNMQVVmMnlTamRtcUx4N0xfVGNVNzNmMVVDb3BrVnBKUEo2Qi1HaGdkN0t6dTY4bFk3QlBiQWxDdnVHZw?oc=5",
+"company": "State Bank of India",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "ICRA Assigns 'AAA' Rating to State Bank of India's INR100 Billion Bonds - marketscreener.com",
+"published": 1797816314
+},
+{
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOGJzMjVoSzZxYTg1RVJ2NmE3blZQNUtRNnpZT3N1V05saWRPWElrc2ZBQ3dmYVB3a25QSXg1ZF93aUdvdWFTLWZ0czJrMzZoRVZ1UDliMVVuSGstbWw2d2cyU0NZQmhacVNTLUMxTHVjTnE2dHZ6TElaOTJRZDRoQlNGWkNLd0FkYmpzcnRsNURFaEVNQm1IVGNSR0J3M1AtSjViY3BR?oc=5",
+"company": "Alphabet",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "Alphabet: Neon, Nano Banana, A Test Of Conviction, And A Price Too Attractive (Rating Upgrade) - Seeking Alpha",
+"published": 1797816075
+},
+{
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSHZsbTRDUzdRZXlHRTlMZG42NUJRWVZfbl94WlcwdUNoS3Vob3V5STBGa284UDVXRVgwUDN5bEJCTWhZUnV2UDk0bGF2ZGlPRE9vZFhjLVROQ1loSUo1azJEOUJqTkhxQXFvVkZGR005c0RtQ040ZWpiUS1CeW5Mdw?oc=5",
+"company": "Apple",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "Silent Planet - Apple Music",
+"published": 1797815886
+},
+{
+"url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQS005Y1FKZmdIamxoSE4zenBxaFNIZS1PTHIzcWphbV9ULUxmMHVDOWZZWkZDRGxMUGhRNl9Kb3JlYzdXcVpuQ19MMmlQNGdXd29RRUs0b2hyWTRzS19oaXBkQUkzdHBaTEpHSnlPUm9ocEUySk94TkFnbTNDYkFMcW1lOVQ5UGxtdUFVc2JRaGN3bHQwV0htRFhhVk16ZTFXZG9JS0pQRmNTdEsycjFWXzJzZ09SMnRuRjJHSnVYZloyY3NFZFZvUXROWnZFOXg0Vm5CSEZ2M1U4eVE1dThaNmdCd2tMRXhocDc3NGRuekZuZzNTbzVGcVlHT3poTHVYVlNVMWFBcktCaXpMOFNfRmlXM1FndHAxTTFsdnVyd9IBpwJBVV95cUxQcTN1WmRIbEo5b3JxNjBUMVRHSzF0TlZjWlpVYWJJdzYwbEdRLXJMTmw5T0xZTDNHWTRBWXlPWlFQanBZUDR5blNxRWxId0Zuek40WjZYWE5jenc4UzdkZnBvbnpNOGpiR0J1VFNzR21JNmtraTJoc0sxOFNSRURRNjNKSEo4WThuVEdjNHY3ZkhzaW14SnR5U2JIUnk0clNZT3JES2prSTB1S0RWd19oQ3FYeWhiSU5yNV9HbENVOXRHcmR5UWl3Z1lYMFZGclJwY3kwdDZTc0RkanRhZzRqVGF5ZkFEeXU0OHhycFFqSDBpc2FKRVhidTZlYTBkZDdvYWcwOUlJNWZUNUxYeWxmazJ5YXNDZWE2VDNuTmZ5SEdDbkhydld3?oc=5",
+"company": "Dr. Reddy's Laboratories",
+"sector": "Pharma & healthcare",
+"market": "India",
+"source": "Google News",
+"title": "Stock Picks Today: Dr. Reddy's, HAL, Reliance Industries, Premier Energies, And More On Brokerages' Radar - NDTV Profit",
+"published": 1797815190
+},
+{
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSHR3NENLbDl4WE5sWjRLQzhHWjI0R3FrMEI4cWRWYnVIMmFVaDAxUlFTMXZ6NlIwM2xNTmlyMmhfdWZrWXpBVE1iUTFuRXZhUXJOcWd5T2RtRGpNWmhEazRreUZYMnZBVXhROW5jeXp6UW9wcDJXdW1CSjRBUHdZdTZoRWo3UFVUSnZyaWpVTHIydy1QWURvX0pn?oc=5",
+"company": "Intel",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "Intel Neural Texture Compression: 40 MB to 10.63 MB - shattered.io",
+"published": 1797814700
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY09nT2JwU3B5QU1iU0FyOVlJdExzUkNMM1hUZ09ibnNsZGtNbkpDbnFodTRZaVNWWXQ3VjUtSkFHNnVBZUpObE9EMmtnYkFpLWZwbl82LS0tYm1ZTlcxWHJ3N2pOQkRRcmlXeXBBZUhkM0RIMVJXSWVfWERyMW9fZFR3NVJDeXZTS2xaTnotZWFrQVhaUG5pcjk3NmNSMFR2WF9hVnpsdGhBeWZuOWhaOFVtYVZXOVFsMWdfaFVreGZYUQ?oc=5",
+"company": "NVIDIA",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History. - The Motley Fool",
+"published": 1797814140
+},
+{
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+"company": "OpenAI",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "OpenAI halts AI experiment after agents begin pursuing own goals - Reuters",
+"published": 1797813260
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmpyMU9uaDk2LTdEdHVTcjNSQ0VSSzEzVGRzNGRkSnhyTHIwYVVXMzFDekNaNWl1MTNQdlVXczVZOXRPbkxxem1hZXIwSEZPcUh1bjA0ckVYT1ktLVkwYXFVcHZPa3BrYmNFdnhmSkFVN3VlM3NaSEJKRURlaUE1XzZxTFVNc0Ff?oc=5",
+"company": "OpenAI",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "OpenAI’s internal AI agents go off the rails again. This time they got married, threw a wedding, and had a 'daughter.’ - Business Insider",
+"published": 1797813240
+},
+{
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc2IxYnUtV1JBd3NyMGNzMXZvTnQ5YldnSWQ1blZBRGR3TEJEQ3pXdXZlTlVBUzkzZ3VLY1luNDRibHlxNGNTMl9fUWllMGc4YzBHMUo5TXlZYUxxaDhUcUNFTlJWQkIyNU93VlAtdXdleGZ4OXU0eWNXeXFfUy1IbWJmSjh3WnpyOEZXQnBSbk15aWhEUFlXMFBPUzU?oc=5",
+"company": "Meta Platforms",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "What will Meta Platforms, Inc. (META) hit Week of December 21 2026? - Decrypt",
+"published": 1797812781
+},
+{
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcWl6SlpmUFZyQjZ0WEZFZDdRMktDZkUtM08wbFdUWG1VYzdib0RsV3NIZDd5Qk5wcG5YQ3Itb2JCVGhiSkxGaWNBR21tRTJ1RzlfeTBaTXhrTmJiTmVNUkt2MWZhelhuMFVzRjItYkhZWlZvX2UtdW5jbktUaHFDcHd0OGo2ZEFTMjB2cl84WVlvUHc5bFlCTEhidTg0WnNUSjVjYmV4Sk1OR3c2Z1JKN1Fn?oc=5",
+"company": "Mastercard",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Google News",
+"title": "1 agentic payments infrastructure - Mastercard",
+"published": 1797812427
+},
+{
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMFZ3dDk3U3FiNExmZTJhbUVteWlFZW1jY3JUa0NBX25hMXRWN1FvUTdVTHJra0pTTGROZ293QjYzQ2hJQjVPTEpZaXg2WlRURTdfR1A3Vlk1bjhnVXExbHcwMXZvRWs0TnRxMThsYkdnQTBvZWF5eWVLRTdzbFR5NzZZMndZdw?oc=5",
+"company": "Apple",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "Purus Peptides Discount Code - Apple Podcasts",
+"published": 1797812339
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRTl3bzVoamdFQlQwUFUxX0VWTHo5Q2Z1S3RWUzdFNFhtVktUTk1YRUxfZHlZOVZQZ25lRER3U3V4VTRIOU4zeUozR0gyVHhiRWtySEFJY3hzMWFNM0F6WEhPU2dPem0zdzVPSF9FUEhNOXNHbGpMbjdSM3poWGpJWVBqZWlwVTFtTXFIMGE3UjhLSmdpX3pDYVIwMURpVFhFUHZoaHlzVU0tR2huaUZSNzlqSjVmUUVXalhOa0R4cUpvUQ?oc=5",
+"company": "Mastercard",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Company website",
+"title": "Win customer loyalty with better subscription management - Mastercard",
+"published": 1797811538
+},
+{
+"url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdjRkbEtnTG1YN2JfbnZaMDlWRU0yTjk2OVRreThacmo1SmVCWUZOV1FQdlhnVV9BeTROdHZCTXNoc2NOWEs2NFdtakFBdG1OMG9ud2E0d3NvSFpjT1ZQWWdZRjZrb3kxclhNMHhCalZqNGNkRFFRYmdyUk5keXIxTG5CYXN5RFRoblNvWDNzdE0zM2FaNlk0LWgxNXJYZDJGUXRTdkxXREVGUXZQSWNHX3NoYVpqdk9Yb3NXeEQ5VW45TjE1OHhGd0hZWkIxN2ZTYWw1a3BqNmNRaWZRSnlaTtIB5wFBVV95cUxOemlqVVlPR3FCcTZLTnR3TW53b2ktUy1nbDkzWnRsUzBqbGkxVkZRdmZkTlpRVWdNQjZCWGxxWkJveDlHX25FWVViQXYtNmgwSjZHUDdSSGFpZlZyUTQ2cWJRMDlzZmEtU19qVE5GVm1lV0ZJM0xwUkRnQnVsZUx4aExibTRmZXBMVmVhSUhTQ0VzaUhPMEt3bFRqUTF2VEM4MDdXOG9obUpyY3NXREFKbnZUR1VOZTd4R19SWjFqUk01b3NBM2o5NTF5U1o5M0xReEVQdkVKYjd0QWVpWEkwOF9EaXZrUnM?oc=5",
+"company": "Bajaj Finance",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "Monday Watchlist: Cautious Christmas week ahead; Bajaj Fin, Manappuram, SBI, IT in focus - The Financial Express",
+"published": 1797811200
+},
+{
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZmJ4U2NWNXRVZm40YUVzbzhuaHFkZXllemhIQTVFRzkxdlF5M0pNajgyTlBwaUJfU0lnWS1FM3NiZFNQSm9rOWlKdFFyNjNpOVQ5VUVUalUwLWlSV1FoYnlRWHlKS2Q4dUQ3ZXprU1dCSkFIenc1dHRiWnlmbzVCR3RrU293QjFVV3JkSFVYVi1UWndkTWJURWhPSkEtRVU1d3ZrNVFSM2NpYUxF?oc=5",
+"company": "Mastercard",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Company website",
+"title": "Termination Inquiry History Request - Mastercard Developers",
+"published": 1797810834
+},
+{
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaF9Id0F1cHVlTHIyZ1lGR2RxNFFQX0pXOVNBWXdmdzNsX1QteUNmSEdQdnpTajRheWZ6Smd6d3ppMEQ0V3BDRFFGelVENmFBcG4yQUtlNXByWjdOR2Y5QkxwN2JXUkpPdmVoNWxub1duWm9iZG4tRmFTSFF6RUU3MW5Bai1ZbXdlTWZnUkFUUDVlUmdDdTNRRmxLcEhUUWswd1dhMlZqc0d1eFhBclV4aHNmT1NlZw?oc=5",
+"company": "OpenAI",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "OpenAI Halts Experimental AI After Agents Pursue Their Own Goals - Bloomberg.com",
+"published": 1797808376
+},
+{
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9saEtGY1d0cDVZRG1OUnNqWGlJTEJVYkg5RTVCLTdqampCaFM2RlNQQ2xmclRFRU5EZDE3Rzc1SkpiOXExR0EwVWhiWFlHZ2U5S3B0dFM2a0lNRHFOMjhGMkptaUx3aENXcnhva19vS2p2VXRl?oc=5",
+"company": "Apollo Hospitals",
+"sector": "Pharma & healthcare",
+"market": "India",
+"source": "Company website",
+"title": "Chipatara cheRhinoplasty muGurugram (Gurgaon) | Zvipatara zveApollo - Apollo Hospitals",
+"published": 1797808217
+},
+{
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FSTJmZGhuVWFKRVhsMkI2ZXVZV3ZGbEhlZVlBbzBpRlM3a0daa1NueXBMcGh2T1NhbUNsazdzcllWWWwwQ3VEVWhvNVFZcVNZWlp6ekp4eW1TMWxENG5KT3FaUDFUdXhQVzNKM053?oc=5",
+"company": "Microsoft",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "Teams - Microsoft - Microsoft",
+"published": 1797808026
+},
+{
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcVBuZ3F0ZGVGd3VVVmp4WDM0amx1bGItTHpDZ0traTVaR1BWUHVEa0dTOHRleU84bC13clIycWE1SUlQTml4MmpOZVRCdmRIRGh4dy1lbXBMVlRsQXFyZU9FWmJDWjRWSDhHLWpRTnhrMlVKU2pzYjVHRHhUSEw5T0xSRVJXZVMxZFU5ZEtjd2FQNDN6RHB2SVlyMEhmQms4dGFpVFVmZlVqRDJkc2pzWkVmNEZlT0hkVDFLd2h5aS00YTFZT3FETGRwZFB1NFRjNWRLNm1QZzk3Y182SXk2a0JXZDk?oc=5",
+"company": "Microsoft",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "MOBA Town Hall 2.0 - Microsoft Virtual Events Powered by Teams",
+"published": 1797807867
+},
+{
+"url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPY0dFclh5T0N3NXNNZ04zVHhlUHU1dXlqODZwYVo0TkhOWjZzZ09jSFNnell1eGxjMFR1OFh1cnhKaVZpS1ZrZ3NfX1hITklHS3VtRzc0cEhUMEJuZkpfU2xZLUhYWWIyYUNiOU9neTNaeGk1ZGlmZFZuSTVhT0xUTTNXa0hyaVpiMVJ0RWZydzlKZUg4UkRkRjluNk9WTS10Z2xqN0NqbjVLX1luVU0wY1l5VUlFNmdSNEFYS0VNRkVGNXI5ZDlwbVVKSE9CN0x0NHhMYkVPS09OTHY2Wnl1dVlGaW1CN1F1NXVoUUJscmdLSUpFeEltLVlXZUltdXpBd0NjWi11TXhUeGNhYUZDTVdqc1Z1RUI5UlhV?oc=5",
+"company": "Mastercard",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Google News",
+"title": "5 Things You Need to Know as a Freelance or Gig Worker - Mastercard",
+"published": 1797807379
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpY3dTTFQwTmRoTlBiNkg2VHRJRmFLUDBETjdoU29SVERzTnNuUVdJS2dONXVCRUF0Q2pXaDZWd3h3QW5Iem9XdmlnZWJUc3JFSWFOVFZfSnpnX2R6VUV2aXdRZ3pmMHgtMHJlUHJWYlZwaUZ6akEydG9R?oc=5",
+"company": "Wells Fargo",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Company website",
+"title": "Pumped x Wells Fargo - wellsfargo.com",
+"published": 1797806858
+},
+{
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BVEppbmo4M2JhQzRtOHFNcmVJSTBjNGk3eEU2NDg0aVc4d3k3RUJtVXFBazlWSzA2WERrRW5rdUpMd1FaLWIwM0NGcGh2OVNPOW9XM3hRd3JvdmZObDlRNFlWMGVOaFpjV2lEdA?oc=5",
+"company": "Apollo Hospitals",
+"sector": "Pharma & healthcare",
+"market": "India",
+"source": "Company website",
+"title": "Strong's Procedure for SMA Syndrome - Apollo Hospitals",
+"published": 1797806223
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+"company": "NVIDIA",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+"published": 1797805980
+},
+{
+"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUnRjUC1HNFAteHdKT3ZRcENKN1JHOHhGNG9acjh6ZDNmN184MF9Pb3pETVR6MjFVQ0tYZUJCSW56cDEwQXFoNlYxN292aE9WVFJYTUpWa1N3SHd6RkkwWlVheWNjTC1hQm5MSXRaaHhxUXlNQlBycHFUVTBrNDRieWJtM2YyZ0lvTVAxNVRjdTgxSjhkMlhvMmlEdHdGdWhJV2U3bWVlbVljOTgyU1BMR3k0Vlo2ZXlKVndzRmlld0taZU1peTNXZkdWMDlvcnM?oc=5",
+"company": "Anthropic",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "New Claude Restrictions on AI Research Prompt ‘Declaude’ Backlash Against Anthropic - Forbes",
+"published": 1797804848
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZVJTaEtmS2diLVRlQlo4NzlmSkpINHVfaVNac0FPa0pGZ0lEUnU3X2FNU0J2eWRMc1d5X3RrczZpZW1QX3B5ZzdSdnBZMXh5RFlKbkg3c1dBYUd4YlljY3JvOEpsY2gyOHM4bDE2UWlidTdzblFiRzlvdFRWVk53Yk1HbEIwRHY3Z3VIZTJIWGhqQ20tZGY2Y0FGRm1SOXUyajl6UjNTUkxhMDRiZlpaRWk0Rms1NE1nNFE?oc=5",
 "company": "Apple",
 "sector": "Technology / AI",
@@ -83,6 +290,24 @@
 "source": "Google News",
 "title": "Retirees Who Bought Bristol Myers for the Dividend Just Lost 10% in a Week. Abbvie Holders Got a 5% Raise - 24/7 Wall St.",
 "published": 1797804420
+},
+{
+"url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQemF6MThJOFA5UWpXTFpmRG9uQWdwU3JyTHFLRnVVcDFsZ243NzA1T3VMNXJQQ3ljc01TdVpyOFpVM1Fja1NPSEQ1ZHp6RHJtZlRuUHptNzA3Rk5aYV9zLTNmNHN6QUZnZmduclpWNDZOYktDcUtSeGd6NklRM0k3NjR5MnpUaHh3RkljRl81d1FMVmt0a2ltUU0yTm9oM1BaaVZHckx3VDEwalhvOEhrMHF0ZXU1UEE2dzR2N1hyZTNvLWdseEJ4Zkx2S2QzVmJrcUVkN3NXOW5RVzJDakHSAeMBQVVfeXFMUFpaT05BZXdZQXBVX3RmLVFSVUF0dDdWazcxZnE2eTY4ZmJ3cVRhMEpCclVpOENNMmRkNUNRUlRIOHlFV0h3UVlwbHVoNDVFSVZYMzdiMW1KN3cwRFIwdmxrY1U1cUJnb1lKcUpZXzJNNDlaRUtIRERYRm44d3FSbHZRdTI2dnpLS29ZSzFZbG5ZOFdDdEYySmEtc1lOWll5S0RKd1NrYTRlM1N1VzZ1RjJpdmRxVVNBYkxySFZBTlNfcDN3ckd0cWJ4YnVCdzc1dy1nb0tVUWd3bmozY0s4Vm9YVUE?oc=5",
+"company": "Lupin",
+"sector": "Pharma & healthcare",
+"market": "India",
+"source": "Google News",
+"title": "There's nothing Lupin won't do..India best is yet to come: Nilesh Gupta, MD - ETPharma",
+"published": 1797804248
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcVd6RUtFeGZSMVBaZWxMYUJXT3FIb2lIZ2VGTFNZaWtQTHdzY2dEc0Y0X3YwV21zc0ExOWhSSEtZRTlXN2d2bllnLTVxY0FDUWhiYTZXNnNPN25xTThfbFBsTnU5RTdLcjBWN1hiNlVBQWZNOElPSFZwQ09GMEJiWVg2bWQ1X1JnWTFseDJhZlFuOXBYdWI3TmRVdWh6LTVfNTJwUng5YllKV1ZrZ2FFelBiejRramdo?oc=5",
+"company": "Bank of America",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Google News",
+"title": "Bank of America says 4 of 10 bear market alarms are lit and 3 more are closing in - TheStreet",
+"published": 1797804180
 },
 {
 "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNktHYkpiTzlzVXNSTmwtRDRuZWZVRi11MENfT254VDZtcUo3ZS1jbGZ2V1M1TVc3dTgzbUl1QUxoYXdhZjV1MnA3SzFjVWdGQ2ZWUW9NWG9sX0JvZ0twamxwNlV2VWt1dnp1a0xmak1SR0E0NW8zNzQyTDlXM1RNaFZaNHplbDdWSm1GOGFyVXNST3RKVlNpaGVYMV90R0NjOGNlcVN6di0yOW9WS1o0?oc=5",
@@ -112,6 +337,15 @@
 "published": 1797803548
 },
 {
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV3c1TnhVcUJ3cVdURFp6T3dfWUNtYWJFcTJHb2xBS1lhRWFEQ2czeTFDSU5obmFtTFBkLTc0VmszYXJaWXdtRGU4dW9HdWx1ZmtLQWtaczZUWEZXdi12anBOa3dLMjZMTmNlcGhKT1ljMjc4LXFiLXdvREFENl9PVkJpYWVqUUxLQl9VMTBzUGVTMGQxLXc?oc=5",
+"company": "Citigroup",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Google News",
+"title": "$1,000 in Citigroup From Five Years Ago Is Worth More Than $2,100, but the Stock Is Still More Than 65% Below Its 2006 High - Yahoo Finance",
+"published": 1797803465
+},
+{
 "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYjJMa2czbHIxdFFTUlRwSGVvcUtTU0FfZHAyX1VINUQtM0pqTDhHWGRWLWZHNDM5cnhCVnd0UzJRZ2JJbGNuSXYtRV9ucElWUFZiY01pQnhKYUZfdHNzaFlSa3phLUotNE04c05xTzNsMVkyWDRLbUtfaTVubjRjN2J6bDZVdjVkNFMxaC04SGRmVFo0WDJYLVVKcjREQThjaHBnTHR1TVV0NkszWmYzc292TjZOcEEzNVNCSzdBd1lFOU9lTjZNY0t5SmVtbmI5ODJXYU9IX3YxY3IySG4zQUF6c0oycWtyZEdLMGsxdkFXd3c?oc=5",
 "company": "Citigroup",
 "sector": "Banking & finance",
@@ -128,6 +362,69 @@
 "source": "Google News",
 "title": "Analysts Slash Nvidia Price Targets and Turn Bullish on Broadcom as a Safer AI Bet - Benzinga",
 "published": 1797803405
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPajVsMURhMDVLbkp3bExTeUEwT0duU3VzbmFwcV93VFo0LUhVdkhUVF8zU1lCVWxZbTZ4VVRkOW5TdmNRNnZnSDlFNFNDdVlpeEE5U21EaENzQ0t3ZXQzQXlObGNNRlVMc052YzhkWFJsN2hOZjEyVWJ2UmxndWw0bThoNnlDdm03OXF2dXRyMVJIUFJLcFVYTXNMcEZraloxeXhXOTY0UmJZZElNYTQ0d2EtWVNpWmdlUEU5Z1VtNzY?oc=5",
+"company": "Amazon",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "Amazon Stuck Political Messages on Holiday Packages. Is That Legal, and Can You Opt Out? - Time Magazine",
+"published": 1797803302
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTRjLWlzNFpNWmNuYjBndUNjMlhVVUROVHFCVTRRQmZqVmphZXFraTRiNmpKalBuV05vYTRwMGtwMGp3X3Aza1FpNGhocTJxSHZuMmZVQi1RYjlFcEtTNC00b3NYd0hWcVJFWTRCVGg1ampRaUtaLTV1MDJxdmF1cGtUY05RV0gwYnV3OTRqS3R6QnY2YjNWNERJdHl0V2dia2MwemhXVDdraWc?oc=5",
+"company": "Oracle",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "New Adapters and Connectivity Enhancements in Oracle Integration 27.01 - Oracle Blogs",
+"published": 1797802867
+},
+{
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lOWFhRnRONHNyaHpWNDdFWWszWWRIRkVub1pieE9WR3R3UnJaeWJGTElMNnhJZWpYRXlSalZoOHFzS3R3TXZGNFJVbm9QSTh5VU50dUNwSXZ0NFVMYnl4S21qeUtpUDZfYlNDUUJOaHlzNFdDRTFV?oc=5",
+"company": "Apple",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement - 9to5Mac",
+"published": 1797802800
+},
+{
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONnlsMXF5Um5qdlJYQkF0bEYzLUVDNE96d3ZVQWhDRkQ4T0RhM1IyQVFIb3RDeGpPeDN6enJ5MFc2bnpCRXVNV192dHhVbE5XcGhVYUFETkNReEpyZ2tuQ3l1QTVmMmZDUTVLUmFzLXVvaUhCdGRHQjZVOU5KZTlwa0FlREFERlZNQUJZZ1RURWRqUm1qM0hNZQ?oc=5",
+"company": "Mastercard",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Company website",
+"title": "Insomnia Collection - Mastercard Developers",
+"published": 1797801809
+},
+{
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWFIWmZDRWhTUm9mcXhla29WcUpoWWwxNkFFNUt0cUo5VkpYQmliNUlLSjAyOEJJUkdUYzMzdWplc2FsNWZwaVlNNDY3SlRCcWFwdHJfRERvdjluVk02eDlubXhLbTkza2s4VV82d2N2MUV3VlVrSVpNeDg3clYyaUFvQXh1ZWI4S3FmLWkxeTBXOHEzQWRB?oc=5",
+"company": "Sun Pharmaceutical Industries",
+"sector": "Pharma & healthcare",
+"market": "India",
+"source": "Company website",
+"title": "Manager, Manufacturing - 12 Hr Day Job Details - Sun Pharma",
+"published": 1797801679
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY0dyRmJNTWFLZndFQ3g5XzY3M0ZDRzd3NUo3dU41MmFST3B3Y3NaODlCTHRwaDBHa0VWVUZEaEgtQ0NHc05aQXduY05aRTBaM3RwQTZFWG52MHhMN0x2dE9VVWxYbWM5NzZjclV6Y1ZFWFNDWm1tTEJ0cFRjcmZYWERaSkxzZXhw?oc=5",
+"company": "Visa",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Google News",
+"title": "EU Border Security Deal Signed as US Visa Waiver Deadline Nears - immigration-analytics.com",
+"published": 1797800676
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VbGQwSlJPSk1HZXhxUDk1SnJ4UFpjMmdmaUlqMGg5TmhSQkJVeUNuNGtSWmtyaXdwNHpFb0xCdUE3cUZzcFF1OE83M3A0Z0RKY19laURqaTQzeFoz?oc=5",
+"company": "AMD",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware - Phoronix",
+"published": 1797799980
 },
 {
 "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQnBZbGdSREFTcGpDWE1tMTgxUDJJUFUyNncySXJnd0Zrc08wUHk3ZjVSSmowdzcyNDF6c1RPVVVVc1Y3R0pqQlFQOGgwVlBrZmpXNERZalRnTXd4UjRHUV9hV0JHQTZ4X0tPQmp3ZkZjS1JTU05uNUg2cVBzX1Yxczd2Q2wzVmlxXzY4Z2RBYVhqbUtqZkV3WXUzSnY0T1VOUnN6WHBZVXplNHRhRlVOeFI1eUVpZmxVRHI0VXdXRQ?oc=5",
@@ -148,6 +445,15 @@
 "published": 1797799201
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GNThVWnl2SzFsRGtPVWNGNWpKNVVLZGticzlSblB4am5vZFRDbzBOQlJkYUV6YlZvNnczcjFFZTFHbmFMNE1mOTdrTlg4UG9xNEQtTGt5bjF0U2oxaWFLVlludGRlV0x4Rnc?oc=5",
+"company": "OpenAI",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "OpenAI Platform - OpenAI Platform",
+"published": 1797797377
+},
+{
 "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR21qRzF5MjJYTDk4c2lEQWx4SEhoeVZIVkFNNWM5NmVnSndwVWkyemVrZWlmRGdoeTA0cFFGR3BvUkgwTW5pRDVEMl9vel9KV2dBZVMwSkJoWW1RRlN3NnF4UEF2ZzRlWkZxbk93cFFOT3RacmZZV1pYSzctQzRuLUNWZmJJb1NfSFVDR0p6RUVhaGY1OUI5QzlFRFJqUFRDd3RDcDZqVUNmMXhZYXlSVlhfdWtRVG11WVZHdi1XczNIWmNaX2c?oc=5",
 "company": "Intel",
 "sector": "Technology / AI",
@@ -155,6 +461,24 @@
 "source": "Google News",
 "title": "Insider Intel: Pit lane secrets? Sam Collins answers your questions - Formula 1",
 "published": 1797796126
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUk9hVjNQQU5DcTY5RkNRYXMyTzE3aEI2TG5BbjhxT2pQLUotQ08wYi1vMmRZTzEzbC16eDBMRThORXlJbXB2NWk4a01VODlHdTdwMVBDNEd1Nlpxd1ItNDlQNGZ5RVNZQ0QwUHFUY1RodXpFWWMzZnExWW9pdGp5ZEVRNmtqNkVPb1lpWGs4Z3RIazdJMmlVU2R0T3JxaW0zcWVkWGlnSmRkNHZyR1psUndHeVlXb1ZyanZjUVFYblNpc2tGaGc0WlFYWdIB0AFBVV95cUxNdzZ2cGlyZFZfaHY3LTNDMlRtMFo1TEUyUmRhTHVDVW9NeWk4b0VQWDVtQWs1bTc2LXlEeGRqVVVMSnB6ZmVGUjRwMlN4ZUxhNUFWMFhGa1lka1ZERnFWWTJLbElKY2ZfcFlsNm0zdDItd2NlRjBxRTE4Z1pHZTdTQW8xTGVSY19POU8xUHY3Wld1Mmk2eFNfNEVYZGw0bjZvdmpjdnBkdXFIV0Z4NEVvYjRkeEozNHBJcm9nSEVxbnhLbFB6UWUtaWY4RzRfQWxh?oc=5",
+"company": "State Bank of India",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "India's banking growth could produce two global top-10 lenders: M Nagaraju - bfsi.economictimes.indiatimes.com",
+"published": 1797795878
+},
+{
+"url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNUmxtQ2ZrQTVIVUswSEFISkRRMnNmbEtGV2JrRU5Qdm5oRzlyMk5QNW1kaUM2RnFMN190QmVsdGtaQUc1OU9UREZVTk1rTUNvZlZPamFBY041aUlOZ241dEdTeFFRcmxHbHRMaTgyUm5kM3FDRjUtckRsR2xDajg3Qm9iNFUteFlGSDBPUXNxa0IyOGJiWUVISURfQzFXVkdKZldkcXNHSFZHaERpelp1d3o4OHFHLTVwcFBUNzUxUVVQSnJPaGZ5bGdsOWMydDI3WHpmT1VoZ0ZyazYtS3N6NHNyeW5EeTM1UENrVWYtQ2NseHgxb2FCNGZ3M25fRDlyYms3Tzh2UGp5ZnBRXzJVOVlxTzNqb1lN?oc=5",
+"company": "Alphabet",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales - The Lufkin Daily News",
+"published": 1797795445
 },
 {
 "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSko1b0RYTEdoY0Z1NmZXdnFTUDlGYXlReEwxQ1MwR1FTYlU1alJuSXFwMWxVZ1VJekR2ZGV2M3JQbjZxOXpYMGYzS0xmRjNDMGFHSnRZdlRHbEVPSXpXT3M2VnhEa2hBeUwxMFpFSkVZdlR6VDgtXzd0d0lOMUpIYkNVTEx6eXlYRmJxbFJjaGdnWjMyLW84cmdwMld1aG5LSHhOYU1kX3RfOTUzdmZBaVh1bXNjMTN2d2JSd2pRMGE1eWNw?oc=5",
@@ -209,6 +533,15 @@
 "source": "Google News",
 "title": "Anthropic to block Claude from being used to pretrain new AI models - CNBC",
 "published": 1797790496
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tZUpSaUMzMEVvS1F0aHNSdHI2QmZiOHdiVk9ENHZrWnRtNXIwYnFUQmxrTDhZNDFlOE5XVkMyOG5qdE9BcEZ6NGlscnFzODJPd1ZjSjlQVzVJTm15REdyWncyUmxVdWM2WmlFa0hXa2F5WjdUQ0ZYNFVn?oc=5",
+"company": "OpenAI",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "OpenAI claims another million-dollar math problem - Business Insider",
+"published": 1797790380
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPODFxTl9faXpuUmlHNGE0eVg4NmozM2FJUk9OQ1ZYdGp1SnhnYmQ0RmQ5RTdvNmFaR0JWcnRrTFhRZ29PckRPNmtIc1NwVDE0MUtkRWxZRHlrMDN1TW8yQkFhSmhJZ2dEeW1sMGhtaHduNVoxMnNfU0M1dzZKSEJJSlAxMUd0ZkRESlE?oc=5",
@@ -427,6 +760,15 @@
 "published": 1797785179
 },
 {
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0JwRFlHekFiV1ZBVjMxbnlrV1FhbmFhenN1YUN4LTFBTl8xSVk2ekRWVm9ZOVVid2tFdWFBSnVEOGhJNmVBS05YT2pPalVnSzlkeU1iMVNtanJfdnk3MnNsYjVwY1VTQThXN3NsYlA4b0R1dVdVZkR6MzZ0NDBjUmFOUmk0c1NLQ2pUVnc5VDFxaHhiVklGZDBtUHVZeGQzeGl0Zk05Zw?oc=5",
+"company": "NVIDIA",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "Senate passes chip curbs targeting Nvidia at 11th hour - Politico",
+"published": 1797784920
+},
+{
 "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdGVKTlpqUk85dkFVdjhQUTZhdlRXdTk3Wkw4YmxveTNNc0ZuRkdMbVpyazJCcTVGVEZJMUs5Q3EwaHBYY3IxRzZrVlBBbURhdlhkYnE5cG5UU1JfeFAtNjg4ODdQRDFTdExpTVpmdERXSUtJQzdiZDhZWDFjQ3dpSkVIRm5CaS05ZkhrOG90bktPUngzNlZ4ZVZPLVA2U3B2dnJVRnFxanh6ME4zeTExRjg1enZkRGNPZ19FX2Jtb213ek9xZTd4dDdqbHc5UzVHWkdndUlPMmhWbzNfSjRDeFlvUDNHRmYzTjc4cTdQc0FuS0pIUjNJYnNn0gH_AUFVX3lxTFBXZDBsRlpHLV8xRGhWZDE1d1FPYW1TOGljbFh2T2E2WFZmb1IzazF6aU1CX2t5N09vbjFGQktwV1prR0JhUkY3SjhWSmhVTEdkMlhKcUxLNVNqUXR4aXdoQkdPemNVME4tcVRYaTljLUNpU256cGhWVEFQTnUtWHU5VWE5eW9WMi1nZXVSU3BMN3NwaVFqMXNCWk9URkd1QUE2SEZPOGJEakhfQzBIMktiMUMyb3RIVlpNT09FWlczTzhiS1ljZDBMTWNUbWJYcHV0WDVDOGliWkYydVpTakdIMG5sNktFT1JkOTg3dmVrTFo4VklTMk1SY3JYUVRXRQ?oc=5",
 "company": "Sun Pharmaceutical Industries",
 "sector": "Pharma & healthcare",
@@ -481,6 +823,15 @@
 "published": 1797782459
 },
 {
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iLWZINTFLMktQT0lQSFdqeHBMTnhfX0IxSVNvcXdZMDRnbmZwSVdhVVJ2cTN3QkV5UDM1Z08zRzFsS0F4RWROYnpqN1o5NzZvY1B5Wk9sb2lkUW9KQkF6UUM0eHRFZTZmRUhTWGRuU002dzBveXZQZGxISjF0Qmc?oc=5",
+"company": "Apple",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "ThatWasEpic - Apple TV",
+"published": 1797782343
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUWNrY1Q5bXhfb0xndkdQVmdxR0JSV0pGd0dCOXRMLW8ycjF0Vkhoclg3ZVVZX3pIUWhpNzlFblQ0MWc5U1ExeE13ZERYTEl6MThnc1NxUjl5Q1pocWF1WWJyNEprMXQzZWw2alEzWHpDaG5EUjZXdkpzOFlpRVFINHdPWkQ4d29WaXBN?oc=5",
 "company": "Mastercard",
 "sector": "Banking & finance",
@@ -533,6 +884,15 @@
 "source": "Company website",
 "title": "Tsev Kho Mob Plawv Zoo Tshaj Plaws hauv Bangalore | Apollo Tsev Kho Mob - Apollo Hospitals",
 "published": 1797780666
+},
+{
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS0l4LWwwUF9CdldBOFJHN3d6djFTb1dWODRBODhfUTVodm1UeTkzOG83Z29CLWV6aGZaNmYtMGJDS2pLT2hjS2lRVzllXzZKNHBlZW5KNFpSaS1kVzZxMlI0T3g1bS1EaGVHSFM5ZzFHYmRkQU9Gc0NwVUZyM21CbVdzM0p5T3hYcUtRSVJwdm9PZzFyaXAwVldR?oc=5",
+"company": "Morgan Stanley",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Google News",
+"title": "Morgan Stanley (MS-USD.SW) Q2 FY2026 earnings call transcript - Yahoo Finance",
+"published": 1797780550
 },
 {
 "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPVTRud0Rycnc0QXlXQkoxUXlCVFJ2d0trdUJCV19NWlFlWkZOdGdSQXFZU2tQUGI1cHpteG9CaG5mZXpKR2VPdkZsTE5XZzlOMXpPUTNCMmxtNmw0SkZUUkpnalBSak5JWlBwdHZha1lJc3lDendDVjUyNUNkaDZkcmRNUjJuNE9pby1tWThuMHBjMDJyM2k3d3hfVnRlakozeDQ3eUdQTHF1SGE5ak9RNnJaMnFjdHRORi1ON0tqRnRISkoyZEU3RE93TEswUXdzN3JacENBTWpHQ1NGczFKbHc5Z0dqZC1yTW1wZi11cE15NEt5ZjVNQjgxRDk0cENWUVdMcGhwb2s0X0hJa05ZZ3FzNVJkNUlI?oc=5",
@@ -650,6 +1010,15 @@
 "source": "Company website",
 "title": "Deploy GLM-5.3-Flash - AMD Developer Portal",
 "published": 1797779292
+},
+{
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYmo2X1YwR0RNeUlFbFREUHZCN2hlNmphck5ldDMwUzVxeXhfcXM1R1NnX3d1MUVneDZoQUdpb2JOLVpuVXBIeV84NVc2aUE2bktZN2hvbHNmN01ZSWNBTTlqd3ZNak4wNnZpckdaa3d4YUZldXF1QW9hNndwckZldG1DX0NwTWREUXRVYS1Vb2ZNaFk4UEE?oc=5",
+"company": "Visa",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Google News",
+"title": "Visa (V) Could Be 76% Overvalued Following Governance Pressure - Yahoo Finance",
+"published": 1797779275
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMUZXMkF0R2VmVEFiY2NYZnBHV2h3amo3MlFZTlhySmhaa0ozc2VxQmhOZUVzY3p3dU1Qd3V4REpTRW5PYkltTUE3S0VxVUtSQVZyenNidmpvbW9JcTRoUGNQaGxnVlVPczFzc2Z2SGRLSmZIWHNWODJBNDZZcmFGMkg1TURtRngxOUE?oc=5",
@@ -841,6 +1210,15 @@
 "published": 1797774553
 },
 {
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMTVUTm81Qm1BS2FtSU1CVmg3b1NPLVlFZE50RU8wM1VyYnhpMnpuWVhXSml4TDR3VnBDcEFqUnFHSjZlb3hBVmM2aTFZaWFkTkloM1NIcjZ0cV9TNVhySXl3bHptNTVxNGJhcFBVNWdfNzA2YUtTV25abk01LWRQVA?oc=5",
+"company": "Mastercard",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Google News",
+"title": "Better Payments Stock for 2027: Visa or Mastercard? - AOL.com",
+"published": 1797774541
+},
+{
 "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNlN5VV8zMVRETTBIbF95NTBHYWR5aDlSSUQxQjhqTjhfX1Jta2NUR1dXU1U2Z0RPb0haTnBNRlhmd3J6c1FWLVlpOUp0bnNzaUpMU0dDLTF2QTVlRS1kcG1hLU91OS1UanRpNGlRT0VVUExMMzBER0V1d1dLTFh6c3I1QWtTTzNCRnExNnMweFRhVzBJSzlNb1BKTHRnQlNOejYzdnljeXdVR3ZhNkVJMXBfeUlqY0RMNHB5THBvNlZISl9QRm1wVFgwS1V0aTJ6aUZPdXRkX0taVExpWnRfSkxmMA?oc=5",
 "company": "NVIDIA",
 "sector": "Technology / AI",
@@ -875,6 +1253,15 @@
 "source": "Company website",
 "title": "OpenGL ICD (igxelpgicd64.dll) leaks ~50 GB of commit memory in ~20 s and crashes with EXCEPTION_ACCESS_VIOLATION during glDrawArrays - Intel Community",
 "published": 1797773964
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVzRjZDh1Q3o2S0MzaF9hNGdNZTU2RWdwc1plVW9rOGJIX1RMUzdIYVFzSndWVU1VYjdyRlowWWVDX0IxejgtR3lhaU82RUhhWlZxNWN6ZmhsVlI1QkU1WEliWVR6SWpkUEdicHBxTjY4U1ZIUHkwTjdmNVN2UUZ0LVNqME56NmdCY1V6VlUwVEx2T1NvbjNRRDJpZkFaVThfVTJMNG1xZ1NfZUozLVdwSWdrNTZFSkZBUjFObFlWRmYyeXhycWR2a3V3?oc=5",
+"company": "Infosys",
+"sector": "Technology / AI",
+"market": "India",
+"source": "Google News",
+"title": "Infosys Employees To Get Only 65% Of Variable Pay For September Quarter: Report - NDTV Profit",
+"published": 1797773695
 },
 {
 "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQmNJcUtRcDRKNkRPYkZkQ0pzSUNad2ZjMzRaY05VMzJnbzhBVThJMmNTNXZwWVlMVXVZMlNYbjhFZnlkOHc3a3puaFVYcFprd19aZXpKdTFRanFpa3RaY3VEWmhyQW1sRFRmS2hCeWJIU1VHLWF1M3BZVnJscW1hYnc5TE1QY3BJcEVrVURpRU8zYms?oc=5",
@@ -1021,6 +1408,24 @@
 "published": 1797770916
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVVdvX21SRnVibUZaVHVHYWZaRnZUemZqblNkWU4yX3ZjUW96YjVnbk1XMWxwSlEwaUdKcGt1enlWRllMejI3aTNiY2YzOXpVVEdwRFR6cFZOYnBHY04xMTIzWkRlbDlGRXVld1VjYjZncmZPMFFHbDRjTkVQZG52dkphTmd2NTZ3aFhMcW83Uy1Eenl0aXNuNWtYNnZJajAxTDU4?oc=5",
+"company": "Broadcom",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "cf config - Broadcom TechDocs",
+"published": 1797770621
+},
+{
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTXdqTHpuM3Z4VE1oNDV5dHNPdGpFMVdDUjNRYk5yVVh5TVdRWXNiNDliUFNuTndZT3Z1S1lQQWl0MlI2U0Y4bVlVMDd2SGMwTGU0U04wcmVoQUlibGl0aXQ0WjNkM2F1cUFkcy0wbm9RcFRnV3B2a0FjVnBCeHFzaWxmOUFmbjlEVWpVMktxSGkwdDRyS0I0WTNXWm85VmlKT21rMk5hcXFmWFBvREZINE9Lck5uZw?oc=5",
+"company": "Mastercard",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Company website",
+"title": "Persona - Mastercard",
+"published": 1797770436
+},
+{
 "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTFPbGlmOUJEQ29uRWdIdzdlOGE5OXJTWFFzNjkyT3B0aV9FRlIxRTBEamxMbWY3RGd4T18wSjliaHBNTW52aVQ4MU1idjJoUG50czhscDczNWtKQms5V2c3YWdVcUlULUZSOXdqZXFUWWR1OHhtNzBVME1iZWNjcE5zNS13NGFvQjlBX3I3S21zUQ?oc=5",
 "company": "Eli Lilly",
 "sector": "Pharma & healthcare",
@@ -1028,6 +1433,15 @@
 "source": "Google News",
 "title": "Eli Lilly's Next Weight-Loss Drug Just Beat Its Current Best Seller. Here's What It Means for Novo Nordisk, Viking, and Pfizer. - Yahoo Finance",
 "published": 1797770402
+},
+{
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOHJFU2drRDN0cVVMb2tIbjRLWlRoMlp4SzBIRTZvNE9IM052bEdEYTk4NFBraVA3M1A2eVluNkJtLVBBVFdSdTFjQk1nT09FVmV1Z2dfa1ZYSVhyRTBvRGZvX0doWHdxbGZtRzNLUWM5X1lMWTBkWmxndzVlbzV3bkZLNGtpczdLZWU1UW9mRjczOE9xRkU2Zml2R1FjTTBFbDlWRmlkSmpRQzJBT2o2Rg?oc=5",
+"company": "State Bank of India",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "SBI, RBO-4 Chandigarh Organises Two-Day Home Loan Fair in Sector 17 - :: India News Calling ::",
+"published": 1797770291
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSGJrSFg3MnI3TmtFM0w3MXlTYXh5VTVMYzM0S2dIM0hlZWZscnJIMnBGakh3ek9pZkYxOTFTdy1wWnE4M3Bsdm5QMTZZS21BOV96S3YxUFpFb1NwQzVBb3ZLSUVHeDNFVjI4bGk1Y3V3eEVqZ09oNW1OTmlWVE1EbXhaM0EtdnF5Vi1FV3pB?oc=5",
@@ -1063,6 +1477,24 @@
 "market": "USA",
 "source": "Company website",
 "title": "CRO Medicinal Chemistry Leader, Lilly Small Molecule Discovery (LSMD) - Lilly Careers",
+"published": 1797769546
+},
+{
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX0RKc1lCeUJiV0hFYWZLRmVWRWpOdVpUV3FwRE41ZFUwLTRhNzJjRzlkS0ZJNG9tZFZEdkU4M09xT3FEMmhYNjhfVGRrbkN5WTdyLTRtUWlZODNvQ25wcUZfRUFDTmFpZHRJblhVMzBqSzEyZGNRTURJMnR4Tk0zRlRHY2V5Zk5KcmNyZnZUbWpfdFZ6NHY0RnhFYUdHSXNZcVB6XzZFZ1JhRnhNODJqTHJOM1pDUQ?oc=5",
+"company": "Eli Lilly",
+"sector": "Pharma & healthcare",
+"market": "USA",
+"source": "Company website",
+"title": "CRO Medicinal Chemistry Leader, Lilly Small Molecule Discovery (LSMD) in Bracknell, United Kingdom | 研发 at Lilly - Lilly Careers",
+"published": 1797769546
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc1lQT2lKQzJ2eWVuRUw1Z29Db2VDQ0lJVkk5ZktqdGpDWTExd01OOGVoM3ZEMVNHWG1nSktYTlZfaF9BT2sxS3puN0dQd1g3NHExVjdQYlZTMWRPYnhZdnlrX0JUdURUd2JEelV4aV9wZy1iSUVqZjA5Zk9wZ0N0d3NlYkgwNFJIWVkyY0ZxVkNYRHlLZnpCODRQSU51QmRBOUkzYXZFbVZjZFpPV3dySF84Nk43MG1OS0Qxazl1UXM?oc=5",
+"company": "Eli Lilly",
+"sector": "Pharma & healthcare",
+"market": "USA",
+"source": "Company website",
+"title": "Snr Principal Instrumentation & Calibration Engineer – Maintenance & Reliability - Lilly Careers",
 "published": 1797769546
 },
 {
@@ -1120,6 +1552,15 @@
 "published": 1797769544
 },
 {
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zUXR0SnNwbm56QnFmeWJqckV3M2x5aHJ0VFItVTVndFJZZTFVancyYWxYME04bTM2TnBjLWV0R1lVdFhsRXZIOExWRTBfcDUxbFRZY1gtdjR5d0hEbm9MV0JWUDFldWlsOWZsZnhqVVFJVTRscVFF?oc=5",
+"company": "Eli Lilly",
+"sector": "Pharma & healthcare",
+"market": "USA",
+"source": "Company website",
+"title": "Principal Biologist in Indianapolis, Indiana, United States of America | 研发 at Lilly - Lilly Careers",
+"published": 1797769544
+},
+{
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05QTQxMHBXc3c4OFJhdHNGcWx6NlVnWnRMcl9PaXA1ajZLdzlYTzRCMzc3d3UtaGphbWR2bXE5dEtXV0hXQnFRd09hQUt0TDhuakZRTVQ4QU82dHdfNi0zX2xJRnpuV3VIRVNGMkFBX2g3QQ?oc=5",
 "company": "Eli Lilly",
 "sector": "Pharma & healthcare",
@@ -1135,6 +1576,15 @@
 "market": "USA",
 "source": "Company website",
 "title": "AQCO-Associate-LIMS in Indianapolis, Indiana, United States of America | Fabrico/Qualidade at Lilly - Lilly Careers",
+"published": 1797769543
+},
+{
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jdmRUeVVzcDlGTXZleFZwTEFwOWZrcnNkazlmRDdSYjZmbTh0Y2t3T1NrTFRITjNpWl8wTDY0Y2lBTGo2UjVtMl96ZnduNXNjTkVrMnpPSDBYSnFlVElMUHpuUHFZVWNRVUJRM3dFQ1dKdw?oc=5",
+"company": "Eli Lilly",
+"sector": "Pharma & healthcare",
+"market": "USA",
+"source": "Company website",
+"title": "Principal Biologist in Indianapolis, Indiana, United States of America | Investigação e Desenvolvimento at Lilly - Lilly Careers",
 "published": 1797769543
 },
 {
@@ -1327,6 +1777,24 @@
 "published": 1797766561
 },
 {
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMks5aGlvc0c4TGVmSlFaWkZGWWxTYmx6N2Izb2dtX0swcmJxVVE3U1M1MTBVUGVPcV85bFg3amR1blJ4aExUMW1DV2pvWTl2ZDNJMldnN3BLMEZtckRfU1ZpSFQzdm5MZVBJdW84bFFPVlN3TllWa1k2TFFUUy1kbnN3ZTBnUQ?oc=5",
+"company": "Eli Lilly",
+"sector": "Pharma & healthcare",
+"market": "USA",
+"source": "Company website",
+"title": "Brand Manager - CMH, Türkiye in ISTANBUL, Türkiye | Ventas/Marketing at Lilly - Lilly Careers",
+"published": 1797766546
+},
+{
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc21yZ0t3a2R3c2s3cWc4eU5jMkNuNWR2cGtTS1gzT1lhNTNKREVBZ0RPZWJsbk54ekJRcHhSY29oRlRpN05fWjk1dXJUcDRycEhqbjExOWwybV9OaTBJejZlQlV4SXR0UlE5Q1V0UVNRYzBVcDRoaGZXTkZIZEpTcw?oc=5",
+"company": "Apple",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "James Dixon - Apple Music",
+"published": 1797766167
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORExUZnhxUWZLdFd3cEY1d21yRUFyVy05RnVpblhqbGVvSG05aEhvTXJyVU9TUm4zQk12R2tiQ3VPNGRXVGFzZm1PN0pDV0RZWE5yTnJYYnQxUkQweTVFaU01QlV0N2lLYV9BRVVoRmp0SGllV0wxYWxrTTg5YTdjLUV3TWkwZHdrM3VscWJUcXRjUWF0SUEwbUpBWEhtZ0FZZlNmVVJYcno?oc=5",
 "company": "Intel",
 "sector": "Technology / AI",
@@ -1381,6 +1849,15 @@
 "published": 1797765043
 },
 {
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN3hnTVM0dXkxdlp0YmEtREh2SFVqcWU5QXRtdXhlUlJqWVdLQXVlaTZObGFVd2I2WEVnUGIxc3JMNzhKcFJnV1JOd3Y3dVM1cHZES2dOOE1BVTVwSzRhZVc4NjZiUlBfMEFfZG1sR3FQXzd5NDhvYkw5QVZ1TEJBRA?oc=5",
+"company": "Eli Lilly",
+"sector": "Pharma & healthcare",
+"market": "USA",
+"source": "Company website",
+"title": "Brand Manager - CMH, Türkiye in ISTANBUL, Türkiye | Ventes et Marketing at Lilly - Lilly Careers",
+"published": 1797765041
+},
+{
 "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLXVpLUt3eXl2RGdSN0FiYXgtYkRIZXQwa2E0WUtjT3RRellES08xUDhRUnNKbmZScTNSbHdITFFoeXhqempBdTlMZ1hyVk1lbElfaUpfOVFnU2FOTUU3S1h1T2VVVDJZRmp5b09lNTAzMERHMHVvb1RJZ2RCSzRIV3lRR1BmalpxMi1YdEZRaG9PeXJJWmc?oc=5",
 "company": "Apple",
 "sector": "Technology / AI",
@@ -1426,6 +1903,15 @@
 "published": 1797763705
 },
 {
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LcDhJenR5NmM5OVIwbHVGUkR2QzZzdWJzRUJKVzQ1NmdPekNKZnBmb3VJQlR3dllvT3JqMUJXb0Y1bkJ3TlFqdWxlZ201NmtXY3dNRlg5Nm9nZ0poVVZXX2xVcl9XU3BxZWJjcjZzV2tNQWZHU3c?oc=5",
+"company": "Wipro",
+"sector": "Technology / AI",
+"market": "India",
+"source": "Company website",
+"title": "Job Title: AI PLATFORM ENGINEER L2 - Wipro Careers",
+"published": 1797763698
+},
+{
 "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWjBwRFFEQzlTQ2t2bkdZZUxxNmwtS3JRR2IybHRqbU5xUHRCYWVxM2NSSmQwek5YZkhRajgyQ2xsTW1hUGtlbHpMR3NFQVM4bFdUeHMzT0NpdGdGci1ZN1ZISTlnVVM4eDJmNTNIaTZDbFhpTTNfSlYydmtiVEcyeGF4MWsxWUU1bUVHaVJjeVNtejhHZUdfZnJjUFB6VlprTWV1ZkpR?oc=5",
 "company": "Alphabet",
 "sector": "Technology / AI",
@@ -1453,6 +1939,15 @@
 "published": 1797763119
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWN0bFFVODl0WDk3OERibDEtYUpCZ1RBVWJIZ2lCRmpvZUhOX2lUME9YWlhpZThiWUFtYW9aTlFwalRBRmd2Q2p4M2EtdUx0S3NTS2JKeF9ZeGNTMnY5YWpHSkkyZ01fcEtuLWU1eHVyQ3czOGE4aFVCdmVBbHNkLVktVWVHekpzYWQ0eWc2UWpCZ242SnZKNHo1cVRQOXB5b1FJ?oc=5",
+"company": "AMD",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "AMD investigates video playback issues affecting its latest Radeon driver - VideoCardz.com",
+"published": 1797763117
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWV0tvSldSMmRhVEEtc2J0Nm1Beldvc3JZM2NtRk9XUS1EYzBLdE1yZ2ZtMFBNWkx5b2xJTnVIMmY5bFVVcmlkU0Y3ZUZjZlJGUG54bmg4dDNUcHREWFNSd1pfcGFPZHN4ZTdveVdyVkF5QmlnUmJGMnlB?oc=5",
 "company": "HCL Technologies",
 "sector": "Technology / AI",
@@ -1469,6 +1964,15 @@
 "source": "Google News",
 "title": "Bandhan Bank reappoints executive director, names new vigilance chief - scanx.trade",
 "published": 1797762873
+},
+{
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdnlqRnFuZy02azAwNjEwX3cwTk93a09ZeUVmYTR5OWhnUUxxR1IxZV9Ic0hHc1QyVGQ5b3RLcFBELVRMOVY5M2lfbkNBZG5hZl9OMzE1a3RDQWEtRm1vX091SUJpT3dpczRGSGZleHB0dV9ES1BMM2o5OHpJN3dpX1ZlTjE3cWFfNmRjTTR6bWE1aXV5?oc=5",
+"company": "Mastercard",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Company website",
+"title": "Manager, Franchise Growth & Enablement team - Mastercard",
+"published": 1797762819
 },
 {
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tVDVwTmhtTHpzeHJtbWt3RE1CWU9lZHBwRlNaelozTFh6di1iVGJVSU9IVXp6WVV2elI3S1drS1c1V2RmU09MY3NtTGtVR2FIUXpzMHA0NEtCR3NKR3BKQzBRYXBNNVpKczV2SlhB?oc=5",
@@ -1633,6 +2137,15 @@
 "published": 1797760534
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NekUzTE5uX28yREdiU0EwbTZUTVh4RDVGM282VGJfckdiYmdNc2hObF9GN3R4YmpHdjVUUmZRZllTZDgybmxrQmpub0dEMlNUQ2UwQnRHdHNhVjN6SVlUSG1DNGlfQlVPM3B6ZWstT0hSQVhpNVdTeUFR?oc=5",
+"company": "Eli Lilly",
+"sector": "Pharma & healthcare",
+"market": "USA",
+"source": "Company website",
+"title": "Governance Specialist in Indianapolis, Indiana, United States of America | 法务 at Lilly - Lilly Careers",
+"published": 1797760322
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaVdRaEtGcUJUM2FYTDVnU3NOaHplSUItZWM1OHNvbWozTHpqQ3dlUDhDOTJJMFEyeFNKVmdiOTdiZlQtWVJrTWp6WEFfektTaExJTUx6S2xYbHp4V0UzajFsRTZlYVlIWUZMRVdreXZ6bkZtRjZvRTJXVFg1MHh1VXltVHNvbUVVaFBOakh0azVyeEhrNVhfNnhTcWVxVkhtb0NIa0g1Y3FuZFRPT21xZF8xWDVTS2xkSmxGaEg1anI3Wi1Bc041b0J30gHPAUFVX3lxTFBwX2hGSUdfZE04MTlzeEZ6SVFfNzZNZE1GWVYtckd1NnA3cFd4MWlaenVpU2ROZm9DWEk5dkM4SVNhWmhZZG1YSktHbkVjYmpFRUI1eDhWd3RBRllSWEM2NWJORDdnenBTengwamdydW5zQXZuTGp0V1VRUExUUHlVai1ZSWhZQ2J3bXpoVWIxZWItY1lBdWdRVThCRi10RXYxeUpwUE9GckFoejFtOTZ0OUp2UDY5ZUpDLVZvQkJDZVVzbGFFQm1naHk0MEhUQQ?oc=5",
 "company": "Lupin",
 "sector": "Pharma & healthcare",
@@ -1660,6 +2173,15 @@
 "published": 1797759556
 },
 {
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnhrcmMxMWNGaHgzdVRsQnU1MC1lWkpSQ3g1NVo1dm5iNjVoaTdYOGZkSU96RnlVbXIwWmxkV2hQbkhadUVVM282RzRoZlJmYWlXOURCUnhvUDVHYzNhXzVSek10N251X0dKV2wyTzF1Tkoxdi1ka2NlYkdKbHlGN0dWUHlTR1JfNnNQMlJyZ0hwNWtpMVROdkZqbktVRHN5QkViQmhB?oc=5",
+"company": "Mastercard",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Company website",
+"title": "Senior Analyst, Strategic Merchants, Market Development in Shanghai, China, 200120 | Other at Mastercard - Mastercard",
+"published": 1797759556
+},
+{
 "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR1BJX0pQSU9WZERveHlfNGt0ODZyRi1MUHpMSGx2bTZtcGlRQWg2eVJxR1BicWVoODR5aDhEZjI4djh2Zmk4eTdpNG1EVjl2UzRGeXJKWC1EUTdRQUF5X0dzUzRPT05ZVkhUS2J6LUNXeW9jUXdFQUUzc05DS2lhYzFnQ0NIeHRJeE5GSS1KSzliZjVqeVFMb2duemNhSlhIR052akZYcw?oc=5",
 "company": "AMD",
 "sector": "Technology / AI",
@@ -1676,6 +2198,15 @@
 "source": "Google News",
 "title": "Celebrating excellence. Recognising impact. Honouring inspiration.\n\nShri Smit Machchhar  joins us at Zee News Real Heroes – 5th Edition, a platform dedicated to celebrating extraordinary individuals whose contributions inspire and make a lasting difference.\n\nMumbai | December 21, 2026 | 10 AM Onwards\n\nEdurain  State Bank of India  @Gallantt GROUP \n\n#ZeeNewsRealHeroes #RealHeroes #ZeeNews - Facebook",
 "published": 1797759302
+},
+{
+"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUFNSUW5sZ3loMWVaY1hTR3dRWFpIZXQxd3BKN1lKWG1SMHBkM2M0YW44c1ZIRGxCVG5MNElJZWJmS2FkUWN4LWY1R1lKUFNURm9BRm1QWlJmZGNheXJ5V0ktRXV2Z3JaaTBRWGQ4NVM5SGVlbGZ4UFdDbWt4U1I0dlE4TGhoT0gxYWtpTEVERlkzS1JLSlZpMTZyT2Z2TS1VVE1udGZDeXV3YmlqdDZuVS1JdG1KekZDWHVveDFnSElCQXM3VFJtNmpONmZuWjhGcEVUckt2dWJNdXRidUF1OGRZaU82Zw?oc=5",
+"company": "Eli Lilly",
+"sector": "Pharma & healthcare",
+"market": "USA",
+"source": "Company website",
+"title": "Associate Director - QC Services (Equipment, Lab Systems, and Sample Management) - Eli Lilly",
+"published": 1797759250
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORVpGUmt1UEpEXzZtc3RBbzhiNUw5V3AtUUpvRDVkQXUyWFBWNVY5WjBRc0FMdUxHei1td3U2WHhZRlFVUkdlSDYzY1ZLUjdWbEN1LUx3NnlLUmRNNzl3Ny14RjM0WUdMVk5WTGVkc25td1VCRlRqYzJnb3JtdUNNWTE1a19Qd1RXRXc?oc=5",
@@ -1732,6 +2263,15 @@
 "published": 1797757611
 },
 {
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNndfd0doQmNvVU96WjJRUmtpaGlxcmhYMFVCNE8yTWdvV0w0UzVWU2o5dVROMTlFTWRsQ0RDM3JFdGZwZlFYQzFDNl9fR2NqR0Z6QVh1WTNJQjM5RWQ1Y05VdHR1ZkRVN2syUnJXM1VxdDRtUS0tTWxwdnNqbmdyYmc0ckdONnR6Vm5IbDcxRjl6alJ4TXRNbzNlMGxKWGdsc2JYN0N1U3U4OUJ4eXY0?oc=5",
+"company": "ICICI Bank",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "ICICI Bank Completes USD 1 Billion Notes Issuance Under USD 7.5 Billion GMTN Programme - scanx.trade",
+"published": 1797757420
+},
+{
 "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYWNvdVk1NzlrdFc2aVhFeVVrdTFQOVF3Z0djU2dtQzRNemlJdGN6cWVobmhLQnhiWl92RjVwa0V0RG1FZVFWdkZiQm1ZU0c2Z0FqMFZ1RTlJTFUzT3JwbTNDTXJsSXktYURqR1dOVlhDUnFWZUZYc0pVNXdHZDhJT2wzdGwzcGk4d2hkZUNpcGVmOEJEaThZODJoZzltTS1wSHcxYjdob3ZqT2FZ?oc=5",
 "company": "Amgen",
 "sector": "Pharma & healthcare",
@@ -1777,6 +2317,15 @@
 "published": 1797756720
 },
 {
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRFA4U3BvYTFqc0hDdE5SdWFJSjF0QktqdGtCZFB1UzM1djFjVVk5Rnlra0d3NGZPeWU2ZjEtTy1acnZtTmxpX0lwQ2JxR3o0T1dlem1STVV6bDFSRFR2ZXR3dVBPOGZSQy16WlA5VWFuZHVXcEV6TXBrb1lYVGZXVWJZQWhVUDA0bjIyUQ?oc=5",
+"company": "Mastercard",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Company website",
+"title": "Manager Finance - Product Enablement in Mexico City, Mexico, 3810 | Finance at Mastercard - Mastercard",
+"published": 1797756539
+},
+{
 "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdDdKSGk3Umd4NDczVWhOZzRMNkJ0UHA1czhzeWtBZ29TMnlZcnNYNngwd2NLZVlQaHAxVGM1cU1ac190NnhaQ2JfdkV0dUwzbnloeVg3OHFQeXYtVmMzWW4xTk1GZE5YSkFIeXpWQkZYN0MtaDNJQ19rbHBFQ0huX3hKaWpMU3V2Uk9zZGtYckVDQ3Nqd2c0SnNVQ3d3Sm9GM0pJLUhYdk1sSFlVYmZlcmx4Q1BwRmtLRmNmWHpkUlhiaFZuRzFrVlMxd3VPdmc?oc=5",
 "company": "Sun Pharmaceutical Industries",
 "sector": "Pharma & healthcare",
@@ -1802,6 +2351,24 @@
 "source": "Google News",
 "title": "Here's the Nvidia Stock Price I Expect When 2031 Ends - The Motley Fool",
 "published": 1797756301
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ3BfRFp0cm5veEgwMFFPRXBqNDg4Y1pveGpBSklrZ0pkT2hxN1lMTlJ2dm0td2tncUg1T1ZXVXY1N1g1SmQtOHlpVWM0Z1MxVDJCTmhjTWROUEQzdTRMU0xpaXhhb2RfRkV3UmFRTjhCLTF1Z3RGbXh2ZVBvb01hODRSYms0U2s5blhmRnZ3dm9RUnN5b0RkLUdobUxkM3FleEVkeVBFck9nZFZ3Y3VKbExPcmFJWXgzOXhoTExabGU?oc=5",
+"company": "Mastercard",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Company website",
+"title": "Chargebacks911 - Mastercard",
+"published": 1797755965
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNUdBV0FhWUhkLU1Fc1Z6TXF5S2s4UjdfX3RrYVlVcFFlV2p2a094eGxkNUZjOHh4VXhfenJsQ1ZxcGtsc0p6REkxTXpaUUNWOVVoSlJVaTNKZk90US1EeVhhUXEtckQ0SzRwUmVLMjZGUldGbTF1WlpVSVRRTkxxc0tsTVh1SWM5ZmhtVDIzakl1Z3M1YXhFZGdJbU1fYWZlNGtQWmF0NzVlRkk?oc=5",
+"company": "HDFC Bank",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "RBI likely to clear HDFC Bank CEO appointment within 1-2 weeks - scanx.trade",
+"published": 1797755949
 },
 {
 "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWG5WckthTE5iX1o3aTN3MWV6c1pwMlhBMlY1RFVDQTB4Y1d5S292UmVLMVFxbmp1TmMyMzVEQUlUdE9GdHlZSExLdU1nMzZxSWZ5NzJweXpKYmYzSE1jTVJqd0NKRllXTlIyaEs4WEtSV1hzTGt0ZHE4cFJPUndvY3lWQjI0T0FqU2c3a1NHQTQ3QlhJZDdoTW5xeFg?oc=5",
@@ -1883,6 +2450,15 @@
 "source": "Google News",
 "title": "Intel Nova Lake Expected To Have eCLK Overclocking Exclusive To The Main Compute Tile While Hard-Locking The SoC Fabrics And iGPU At 100 MHz - Wccftech",
 "published": 1797754758
+},
+{
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjgwVFpQOGZULV9EdERJU1FNaVNUOWx1dExBTHdIWm0zcGVDcHdaU2R3dEpRWXUwSHlrSWdoOTRvTkE3SXp5SVhPb0U5NFNKRXRPWFZsaUdzdkdXWDJVb20ySTVGZUtxcGFtYzgzMnpZN3Vxa3NHRDh5b1JjZjZHMUs4dHNMaDNPQkx0SFpjMi1EaHNB?oc=5",
+"company": "AMD",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’ - Yahoo Finance",
+"published": 1797754563
 },
 {
 "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV1F1T2ktZUktVFpKZElxQ1VGWjRzZWt6UExhdEtlUGdZNTNMOVFsRUNzZTJCVW9VbTZ5cFhCWXFQWHJwN01DMVlwVjRaa0d2eUtTOGhBeTNhWG1ZVkFIc1B1RzdJZDU1eWlzczRFWXFhdlZzMzlYVXVtVUp1dFA2NzVuOG84YkpvZkd1dU5WcGVoaGRRTG9EcjJyckVhRnNVTlBqSG1CQmJVbklocnhBaFVzVDliYkVmd3J1WDh0dlg1R1RySUU5TVNLSWVZbHc?oc=5",
@@ -1984,6 +2560,15 @@
 "published": 1797752357
 },
 {
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZUW5FVjRfSGg1blNlTHhHdXg0azEwY2o2aklCMFBvc0RfWEI4NFljVDZPUEtEdFFNemk5Qk94aUpHQ2s1X1ZtcExpN19OVzZWM1NSWDBfWS1DWV9jX1BwVG9tcDkyN0FJa3RCQTM1eWNSYmlVNGZVWE5pYW8zdw?oc=5",
+"company": "Mastercard",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Company website",
+"title": "Cotonou Cadjehoun Intl - Mastercard Airport Experiences",
+"published": 1797752158
+},
+{
 "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR1pPbjJpLXFsZUhzYUZSNGVIN2pjZEM5emRkbTd3WUhQTllUTm9IZmlvWWJ6dGlBMVFXUS15emRGZkRMODlhODFZdDEzT1Q4cURMQl9sM0hnMVREaEJHS2ZlVmFqZUV2QWFmTXkzZkVHbFY4UFR3MnM2TkZ2YVgtbQ?oc=5",
 "company": "Mastercard",
 "sector": "Banking & finance",
@@ -2083,6 +2668,15 @@
 "published": 1797749523
 },
 {
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd25Nc2NpMTZTeHN1djNmQXF0d0RQN0NXazJDZ3Uxb0J0aGJYMEtMalJqOFBWbzgxdjZQWlRlVDhlbWdtRFg5QzdHbVFCM0REZW5kRzFmdUszNTBndzBhMC1Rd1JhcmxYWVhlRGV2UloyTGgtbG5VUVVkenZkMjdhSUg4di0?oc=5",
+"company": "Persistent Systems",
+"sector": "Technology / AI",
+"market": "India",
+"source": "Google News",
+"title": "Top 5 AI Stocks To Buy In India December 2026 - Samco",
+"published": 1797749522
+},
+{
 "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUlV2Mi1vN05NTnJlMmxYd1F5VjY2VlFtd0E5eVhvaFQwbVBFblU2TnJuNUxtZGtad1gyOHpLdkVkMVZMNUVCdzFVWnFBczRKTWJ3eDVCa1NQdGd1alFEQWRqckNjQlB6ampYaGVaQWFfc1RPSGgwZ0wwMjc3c0VrSS0tODBCYjFjX29CX2Y0WmhOZHFVNDM4TU94dXlIakdJMWs1c3lULXVkeW9iYldXTnZNVDNtMVl4dXNiUWZsYUxFV2NyeElnbU5ZOU01TEFSdzZFZ1owVmswZFHSAeABQVVfeXFMTnU0UG1hX3pCQzR4ZGZ3cHVDdEtPYTdJUXpjdmRFb2dQYm1tODdWZmhiZ2tkdS1hS1BLRjhKdHFWY0R2eFN0NjJuTDE1MGdOS3BDYnF4bUF3aVJfemNhN1hCTzRTOU1rYk5MX2xnMEpPNDhhXzk0TU9xcVh2eFNDQmZ1d0E4X3FJeGZZb0JJUi1JcmRZNFhSUVVsTFJIdW1UdU5UR0pBaTJuaXZrZHFQcl9SN1JGSXRVTUdBWlVCV1MtUDVWbDF4alNSMW40Vm9wUVBtRFp0WlhiWllqdUozM3c?oc=5",
 "company": "Apollo Hospitals",
 "sector": "Pharma & healthcare",
@@ -2108,6 +2702,15 @@
 "source": "Company website",
 "title": "Put the CHAT back in ChatGPT - OpenAI Developer Community",
 "published": 1797748848
+},
+{
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb3lnNXZCYTM0Yk43emJWbFJhWU51WGNjZTNMQ0NmeVRfMnBjS1J5amU2d0U3SkFmUkJNemg2N3NBOENydTIxR2l4RzBTWmYzdVhOTGVram9fQllSR2FzbzdlN1BUd0lETDd6eFhvbWNYY2NVUjhZZzZNVzFEVHNELUh0Tjg0bVpZT21uV19HSFV2cUxDN3l5WQ?oc=5",
+"company": "NVIDIA",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "Careers at NVIDIA Corporation - NVIDIA",
+"published": 1797748563
 },
 {
 "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXpfQloxamxndTZFLXc0YlYtdWExUWp1cG0zSEJrMzVtN1FRcjQ0cXdWbG5idmR4SVozUExFR0RidWNfbnpKWWhOTXdTUGU3VnFMWkNEdk14U1VqSjRzTnNUZklBbW80dWU2QUVSUmpiU2ptZk9YZWQ0el9nUkdPdlVpNGM0S2VKcm9CZDIzZDdkYkE?oc=5",
@@ -2650,6 +3253,24 @@
 "published": 1797731716
 },
 {
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY2JSem9SNGc2eVUzTDVpUjdJb2UzM1NsWlluU095RXRYb2NhVUNBdVBNZDl0X2VobC12NENnTko3UUo0YnBIQVRtWFczaEJ6UVVMMkN0MFFSdDRrNWMxTlgwYkpSMVpTS3FPb2xmNVdlbnRkVXlIWXVNMW1rOHFLdWF6NTRGRmI0MEpGRA?oc=5",
+"company": "Bajaj Finance",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Company website",
+"title": "Square wave inverter for basic power backup needs - Bajaj Finserv",
+"published": 1797731658
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQV1F1WkNiNUl0Z0tCQWVqVWQ4VklCb3FUNUhEMmFCYjF2VndFc1l6TzFvSmpkbXJYSl9pZmtDTlduZHFDa2l2WS1lbWpFNGxkTlZPVHBwNC1rUkRCX0ZVRkd0eW1UVDdYbnVYQ1ViNHFNcGQ0X01oWnFqWUF0OGw2T0hFeHdZOE1ycXc?oc=5",
+"company": "Intel",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "Rockets Get New Trade Intel on Former No. 3 Pick - Yahoo Sports",
+"published": 1797731100
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZZkk5VWF6Tm81OHVLUVp0dXdvaEhJUV9pZXVybnUyMWxaMGpMbFgwVnp6cVZsWnZwMnAzQTdVRmk1QWw3dE1qNWFHMDdfZ0VwcUl3?oc=5",
 "company": "Wells Fargo",
 "sector": "Banking & finance",
@@ -2738,6 +3359,15 @@
 "source": "Google News",
 "title": "Cyber-attack hits Bank of Maharashtra: State government account loses ₹88 cr, BCCI ₹3.5 cr | India News - Hindustan Times",
 "published": 1797728367
+},
+{
+"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY2IwWmY2THdoT2s3QUxjWHZHeHoxXzlQMnJKNWhlNkRpRkdOeDVMQUd6eWVHNGZNX1RnSE5hZHRQcWkxSl9DREtJNWFMcDA2ckdWd196UDB6dGNITWtkbU02SkZqNnJ2RTUwQUNETnhQLU1aUXFTT2V1QnR2SVBRVWhMMlhmdTgtbE5DQ3F3UGFkeW50a2tIclJPZUJ1aUhfZUxyMGFlMXVXcE5nQ29SZk8xeGtCYlpJME9mNnhaSFFXNmEwcnRWNFpkUGdaTzRTemxFWUFWRlpVSzRRczZlX2hBbzFoQQ?oc=5",
+"company": "Broadcom",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "Release Notes for Tanzu Base FIPS Stack of Ubuntu Bionic v1.2.180 - Broadcom TechDocs",
+"published": 1797728226
 },
 {
 "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYzg5WVBVSzhnallRT3JZeDdpaHVKMktqYmV2Y0kyd3VBWFFBTTR4dmNQajViWHlPUDdsQ0dGUENFdHZHMlhTWWpudUR1OEtFN1M5RlotR29WeE54UFR5eVF1dU5kM2YtRjVlTTB6c2JGNG5GclNnTWdJNkRmRG9YZ3pyUFk?oc=5",
@@ -3190,6 +3820,15 @@
 "published": 1797720661
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45YnkyVC13LWM5YkM1Vm1BVWU1T09uYWhhWmRyRklKUHZ3Tm1Id1JycUJ2bi1EcjJNYUlfOFIxd25HODFkV19FQklRLW53Si1iSVhLUmtB?oc=5",
+"company": "Mastercard",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Google News",
+"title": "Mastercard Incorporated (MA) latest stock news and headlines - Yahoo Finance Australia",
+"published": 1797720443
+},
+{
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wSUhVM2ppTXd6d1VXMTRiRWNiazlLN3NMQ0FneWF6Vy1JRnpKSzVveFg3UkVxNlUxZlJMazJSTVExLVh6cFI3SE1pa0JKenV3SnJ1VjBvOXFjWV9aRDl4QUhqZEVTeF8zbEVpa20yVTA?oc=5",
 "company": "Bajaj Finance",
 "sector": "Banking & finance",
@@ -3307,6 +3946,15 @@
 "published": 1797718773
 },
 {
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdld3MWJtc3E2MzAwX2ZSVXNtWHV4RXdBemNjMmthTXBHZVRhOXdpckpibWFzeERaZ3I0WE1EbWFXUlFqZF9tc2s4THVpMTFjN1BUeVBjeXNQRFRIbmViQndQYkJ0RW5seUxEdGJEbXJ2bkNPSjBOSkNnMUVjT0xWSTJzS09nYkxTdEx4M0xwMURwYWp6Z1p6b1BuUk00SVIzTDR2TGljcklILWNHR1ZobXR6V2YyUnc?oc=5",
+"company": "Meta Platforms",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "Meta is making it harder for teens to endlessly scroll on Instagram - Toledo Blade",
+"published": 1797718686
+},
+{
 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hRnd6cWFtRHN6YTNEWUlOR2taZW5TTHZCa29kd2djeVJPdEdxUmY5WUdxSmRyNUxmRkhnMVdxVU1fT0lFZXhKbXl1dDg0eDZ5RjAtYnQ5TlRCem9xRFNsXzk5bm83cm5VZS1Cb1RZZw?oc=5",
 "company": "Apple",
 "sector": "Technology / AI",
@@ -3368,6 +4016,15 @@
 "source": "Company website",
 "title": "Uninterrupted energy backup using 24V inverter - Bajaj Finserv",
 "published": 1797717232
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaWJkXzNJY1QwTmZlbUQyTXRwSXVPRERrbG42QmRrelJkNjljb0Vnb19jcThWLXFpa3p4Vk51TmVuUUFBYkpMWHhjampUOVJXcVRNV2lISldqNjd4d0UtMllRMElRQ1ZuU0k1cWdTeHgtLWQ3MXJ5aEFyajAzSFU4RG0yVHJRclA1eGFiZnlnYVEyNVllQVQ3bGRzOXk2SkxLQW01ZHdkRDMwQzYwRmdQdzJWbDZXSHFRSDhJRkZESnU?oc=5",
+"company": "Bajaj Finance",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "NCC promoter Sirisha Projects pledges 55 lakh shares to Bajaj Finance - scanx.trade",
+"published": 1797717123
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVFyOXhHM0ZiN2F5XzAtNHZvQVM3RjV0THBhVHVEcHVpQk8ySzJBUGY5ajFScjkzR1UyMkxjTXVIdWt5QzNmd3BLa3hXUTFTbGVCaUNzaU8tT09KWjVjekt4elJsekFNdE9ELUFoUHM1alF4UXJtQVlMbFNmQ1RjcnRST2Jld0JvdmfSAY8BQVVfeXFMTlFSNmpmcm5USkpVaVRWa0ZEUnNkdjBDdXdOWE90QVhSdTZCSjVsVzAxd0dnYlQxaWR0Q2VoWU5sbWdRUjRocnlWd0VRSFl5aWpMTV9rNDZyOEtCbXZuQU5UeFZBcXNIODFCQzZIQ1Fqd3dwNS1rTXlZWWgzTkJDdE5uWWxxdkZDamp2Qk9PbWs?oc=5",
@@ -3602,6 +4259,15 @@
 "source": "Company website",
 "title": "PEACE & VIOLENCE - Apple Music",
 "published": 1797711924
+},
+{
+"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbEZHNEc0cmdTdnZkNG50VnUtcXN6dzBqRHhmOVpCMUdFLXFmOE9QVy1kNkJkZ183ZmlBNHZSa0c5TUFJWjVwdWFWNTE4NEZ5Q3BuSW5RemkxRVFoZlg5c1l3YjJ3QnNnU3l4VENLTVYxWjcycGExOHNoU3JXZUpRUlBlOHBoQTZvOUlqOWhUUldyYW1OX0NKWjl4bTlaZzNyMnJyX09ndVdSUDJ0a2RGakpzMXJ4YjM3Qi1udjdPNDhFRS1iNEE?oc=5",
+"company": "AMD",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "rocsolver_dgehd2_batched Interface Reference - ROCm Docs",
+"published": 1797711899
 },
 {
 "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY29lVmhPM1Y5Rk1SZVVTQWRPYjc1NERyRHJ6LTJkV2dyMnp0SnZMZ0R4UDAxYXVOYzdTc0UtOG83TFMzMllnMHhqZnRkWUxXYWtLVlFkY3cyRUVPTlhYcUVxYWRKU1BxWmp1OFc4WmdxbWo2cWtEZmktMWY0UUZ2ZWZTalozQl94RjJZTFhVQVltSGdzUU10SnpXVXZKTS1Sd2hQQ1pxamxhaW1kNE83QjFKaXrSAboBQVVfeXFMTjdBZkVCRDF1NUpoNi1senN5R056T3NGWXptUks4ZFBrWjVRYmcxTEZCa1c3ekdsT1E2eFJRMTl4MW8yRE9YWkxVYXMzY3pJS0VQTmI5SDVJenRFVDZXbnNsNlJDNmJRZEFINmZVLTN4R01obUgyaktLajUyeXZzeXk4N0NacmdjZGJFQzRqZnFfWUk2RnlnTm53Nkh4UThJZ2lFVko1X3k0aTYwb0JsanlqRUZFbVVVTnZR?oc=5",
@@ -3883,6 +4549,24 @@
 "published": 1797705847
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RN0tTQmdMXzAxUV9kNkdqT3dpaGtrLWJUb2huOWtOYnE3VUFGenFVYnpObElVMFlHZzY3NkFpel9FcFNpYnNkaXpIZ2ZHQUo4NHhMVExaRW94SWZGRVo5bm93?oc=5",
+"company": "Intel",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "ChatGPT on Intel Macs: Support Ends January 15, 2027 - Digital Boom",
+"published": 1797705508
+},
+{
+"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc1kycjBaRG50RWxPY2pVNnVSeDRFS0h4NTcydzdMUzdha1lhSzhDaEVfTU5xamY5TGhJRndjUWlIaGRrVDRuS2VCRzUzUFJrS2NOMzVURHVQVm15MnV4U0UwUE9rR2QtY3lxMUpXWmpYREdQcHMtTDVfRENhQ3ZLZ0xQUHlRR0k5dkFwb0hTS3k1R3ZwbUlEdGF6Q091X3pJWWxwaVRVUVh4M3F3Y1RpY1U4NzREeHRNbEtqdGZmNWdkQUNGOWJ6S2VZS1Y5aFg1elRKemNERERIc3VqdFN5M05n?oc=5",
+"company": "HCL Technologies",
+"sector": "Technology / AI",
+"market": "India",
+"source": "Google News",
+"title": "HCLTech report exposes widening AI divide with only 18% of enterprises seeing revenue impact - scanx.trade",
+"published": 1797705501
+},
+{
 "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c?oc=5",
 "company": "Anthropic",
 "sector": "Technology / AI",
@@ -4045,6 +4729,15 @@
 "published": 1797703620
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa0FSTDdTbjhnVENVLS1LM3pLWFJXR25IUk1veC1fUUItelhqeTdxbFlPSTVLeG8xRk4tMVJqR2hKRXFGa3BNdTBSdXNCWTZuZzk0aE5OVnUtZ3dQU0xVNnFmdkVMMnR1MzJ5aTMtMzZ4TzBiSkl1Wk5YMHN4SDRLNm1NcEI2OGxkMEdrN0MzRzk0TFZIaW1nUDFRaC10RHZGYnc?oc=5",
+"company": "NVIDIA",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "Prediction: Now Is the Time to Buy Nvidia Stock on the Dip - The Motley Fool",
+"published": 1797703502
+},
+{
 "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQUprU21KemRaQjhVY0dsakxzMEtmdEhXRHh2VU1QMmc1cUlsQ1RxdmZGNm45YTQtN3E2UEx4cDkyNmIxNVpZNmp1cG1VMEd0UFZ3VnNLMUt1MTVLbmtYbjZSX0FYMjJqaTlpbzBXOW1ObFV1UWs2WHhIU2J2U29VQVhQNU1hRG11aVZZWE16YkwtQ08tU1ZkVHp5eUkydDBmSEJ0TlQxV1NzR3lUX29N?oc=5",
 "company": "Eli Lilly",
 "sector": "Pharma & healthcare",
@@ -4115,6 +4808,15 @@
 "source": "Google News",
 "title": "Meta's AI Business Is Taking Shape. I'm Still Waiting For A Better Price - Seeking Alpha",
 "published": 1797701835
+},
+{
+"url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPamUxTS1QdEF3TUxjamM4ejkwaDFVSnU1ZkRrZlZ3Q0VmTHRJaGhqNkNjMUlsN19HUzU3NlBEaXFWV00xOC1JQ2RkdUdJeUlvcHhyRlhqN0o1eEZqYmo0VHQwbmNGTGkxMjVrUE9yTGpzZFVyMklsTWFnekpXX3R6M3gxRkNNZHdzeEROUjNOcE40LU93RVhObTZ0Nm1QbHprazd5d0FaUUd5WkRLaFRYbkg3ZHgzMDR0STEwYnRMM3htZ3ZPMWZVVmQ3TXJtOEJ1cDRUUGhTS1M?oc=5",
+"company": "State Bank of India",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "Celebrating excellence. Recognising impact. Honouring inspiration.\n\nShri Tukaram Mundhe  joins us at Zee News Real Heroes – 5th Edition, a platform dedicated to celebrating extraordinary individuals whose contributions inspire and make a lasting difference.\n\nMumbai | December 21, 2026 | 10 AM Onwards\n\nEdurain  State Bank of India  Gallantt GROUP \n\n#ZeeNewsRealHeroes #RealHeroes #ZeeNews - Facebook",
+"published": 1797701702
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ2hFOVRwTkpuUlVkb3UzbFlwN3ZiY044dW5nX0dkYS1ua3dNYjZiNFgwVXhqTHpNalJnWEZMZ2F3SW1EVFR1djZqSmd4TDJPNC1kc1h2UEVlQ3hiRG9nVG50NEh1TnBReDgteGdHa2tETVh6ZVdxR0lCY3Q4MjZOY0tpRlJUTE9YZUh0eDhNYktOWWNHRFdKTldNRERQUzFuSld6djg1SmRQQmJQT0ZrOFBWWnFBb3d5Tk9j?oc=5",
@@ -4945,6 +5647,15 @@
 "published": 1797688525
 },
 {
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUEo0bnNmY3B4S0tfQmdkVm9FYXZ3MndLVWZmVUtXT3FTMDBsUVRIYmhybXBxVU1XSHlhdW0tTEhKTnZOZXYxeFI1WTdYWHlCb1pDUkdDcUY2Yk13eG9rdUs5WFhCd3hYS3ZUZHNiUjNrX0VUNEpLLUdpOFcyNFJ2bURPXzNQdFhNTGRwa0piSQ?oc=5",
+"company": "OpenAI",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "ChatGPT Business plugin credit promotions | OpenAI Help Center - OpenAI Help Center",
+"published": 1797688519
+},
+{
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUndmcnBXT0RUR3lObFJ6clFkYUxfNVNJOU5FdWR2ZWo3UHBzOWhhaFJMbTZ5Nm5ZOVMtNGN1NVFzZzhxMm80QWZibTRyVlhtNFRIM3BGOEtfQmRWbkE2T1NocXI0NXphaUhNM1U3eU5UZXFMUU1IQl93QjRjb1hHM2RJLXFRUdIBiwFBVV95cUxOZkFrUHVlN1M5ZmNtTVpfZnkwZHNESmVkUUkxODFQWkk2X0VjM0llVGZuUnV4TnQxbFdJaF8xZ191YWotSm5kNjd4ZXJDSEVJVXVOYk5GRWk0U3AtZjVUSGxGSzd1YWc5bDlVQXBTM2pfeEdYNEJhb1NTNnR6QkRBMkRjLVZGdHM1bVFz?oc=5",
 "company": "Apple",
 "sector": "Technology / AI",
@@ -4997,6 +5708,15 @@
 "source": "Google News",
 "title": "The scout team's \"Men of many numbers\" help Panthers prepare for stars - Carolina Panthers",
 "published": 1797688122
+},
+{
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40YUJTVElQdXhUTmFlallWTUtLekJicnFLTUxkWVllbEdhVy0zeXdOdTk2SmFqcnR3OE1CbnViRGZXT19yT1R6eXp5NjJBTTEtSmtUWlhsNWVDNjBxNlRfa2k2TnhwWC1MQWM1RWFJNWY1bFZJaDdR?oc=5",
+"company": "Eli Lilly",
+"sector": "Pharma & healthcare",
+"market": "USA",
+"source": "Company website",
+"title": "Lilly in Lehigh Valley, Pennsylvania - Lilly Careers",
+"published": 1797687971
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeUZRNndRQXEtQjdTS215RDNrREtpbl9yd016QWpob0hjR3JYRDB0ckVDMkNxaWtuUVUwcm10dmxZQUxUNWwtLWdXc2dsMGJZNFBfWnh0SXVON2U0YTRIU0EtcnRaRHJkcDJHM1hJQTBNekd0N0tGLUM5QXRsZXZnR2tEQWFWaWFYaklPMEpR?oc=5",
@@ -5512,6 +6232,15 @@
 "published": 1797681961
 },
 {
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZGZnc0RZMWJITk5VOHRKcHJfR2lpbkRJQzdSNXF2b2h2MW4tX25rTFlLVVpsV0NMZ2NmbXE3enM5OVN2T3NqbC1GUzdZSUJDSEhzRzI1OFFKVHlUUnhDSk9RTGJXSm5QeUx5NnZUX1NKZ3hVYXg1eEZYYXh0V19LcHA4bXdsamkya1RrZkk1ZV84SVo4Wk9GMFBNc3JzS0RiZVM2OVpKNllob0NXZGNNRnV5aE1IRXBRNEVuQmFDRjRHWUxm?oc=5",
+"company": "Tech Mahindra",
+"sector": "Technology / AI",
+"market": "India",
+"source": "Google News",
+"title": "M&M Q1FY27 PAT surges 34%, led by auto resilience and EV scale - scanx.trade",
+"published": 1797681779
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE04NWduWGtSY0ZCRzdEOU90SkZITlMtajM5NnJnSy11UnRLejdsRk1wR1RCR2FISXBIblpUb2tMWHAydzVidkIw?oc=5",
 "company": "Merck",
 "sector": "Pharma & healthcare",
@@ -5735,6 +6464,15 @@
 "source": "Company website",
 "title": "Today’s Gold Rate in Trichy - Bajaj Finserv",
 "published": 1797678841
+},
+{
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uajdUcFBHOUg5N2poazZfSDdRTmliQTFNcmZkVnVQand4SENDNjhmTEZRV2hxd0s2cjhYZ2xHdmxfVnJqWjVoUW9BeUpzblhEbGwzR2FEdWkxQi13NzVfTEZoWEl5Z2xQbm51eDZKd25Idw?oc=5",
+"company": "Kotak Mahindra Bank",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "Kotak Mahindra Bank Gets RBI Nod for 9.99% IndusInd Stake - Elets BFSI",
+"published": 1797678802
 },
 {
 "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRG5KLUQ3T3ZSeWtIQzZTQzBILWlwbTl4cDZtRmg3bzZZcW9FSF9IeVdXVGUzV3UzTDRUMl9MN1hCYmFqczVrQTdpWnR4bDVTa2tsYmpvTFFtaUhfdGoxMHpuYmZ5UHctaDVqUzhCcERwTUg5OVBOTmRja0h0RlVGaE1OM2c5TjBJZFlLOGpYT3NtOEJKLV91YUE0cHV2Zw?oc=5",
@@ -6041,6 +6779,15 @@
 "source": "Google News",
 "title": "Nvidia Stock: $10,000 Invested Today Will Be Worth This Much by Year-End 2027, According to Wall Street - The Motley Fool",
 "published": 1797675121
+},
+{
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pekFLNUhmcHlPUWVid3VEMnB3dlBLYUtINURac1FGWkFwb2ZCcUs1Sy1paFBoYklmZVdFcUZCbjY5X3k4NnAtWm1tUF9idHJRa2pmVG1tQm01dXdTczhpbnNVTDkyTVlhQlBJ?oc=5",
+"company": "AMD",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "Ericsson Boosts 5G Core Performance with AMD EPYC™ Server CPUs - AMD",
+"published": 1797674875
 },
 {
 "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb3E4UjVySHRUNGZNSnN4VmVtNWVodmg3X0RQdHdXMjFRUldacHdsRFJDRk9FV3NRY1NnTUwzWHZwNlZIN3U5VjVXdUVoZEdHOXVpaFBDSEUxYkFUWnBuOUJRdWk1WXhLNHFZMXE5bjBGVlg1cnMzSlZrc2Y2S05HSThDTjlZRW9INkNiNTdNUEFrWFA1WFNVWVBYbzhIX1h4clJyOGQyUFo4d2tQNUR2VlRjdWNmQVY1ZFZfT1pyRlZwZFpRd0UxMGlmS2E5cFRGc2ZSVG5RRmPSAdwBQVVfeXFMUGNwSHcwdTlLWEppOV9LQnlzSVRfU1NLTlBHOFlFTEVnbHpQUUthSDBrRkpocmhwSHg2UElPeFFmX0JpdUJTbmFhcUtyek5WRk5qeGZRUUQ1R1FwQkV1WVhubnRza0NBSmdqR0dzZUJHN1RjMkVXc2hhbzNBMW00bFhpeEhIdlVfX1FNSWhGSHo5X1N6Y1JOUTZFcnYtV1NKdTRVX2tNMWRDdFNXeDQ3SGZvQjZpM3Z1LXhFVXhpaXQxUDZDZ2NKQ2Z5bHdsV2RsRUxpQUo1ZUxITENMbg?oc=5",
@@ -7321,6 +8068,15 @@
 "published": 1797660184
 },
 {
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaWU5VHlZSUswTkVJcldrNFRMdGd6ekR0THJIM01SVFRweUpad1hyR1lTZnNaLVJKNnpsRWFIa0ZNRmY5ZU1nVzBqUlBtRkYxZWNZZ3g0WFY5cXhYdE5fTW03Nkt1U0NLUnhId2JpRzREcEFER1QxeXRGNHB3WUxUZm13N1ZKTFMyem5NWWt3dm9TSi1hRnJYNjNKZXZiVGZJVElyU3YtSDF1MHFzV1E?oc=5",
+"company": "Kotak Mahindra Bank",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "RBI allows Kotak Mahindra Bank to acquire up to 9.99 pc stake in IndusInd Bank - DD India",
+"published": 1797660001
+},
+{
 "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUUdpU2VyZElETlVjbTFlSTM1RVdZMnRNemhMdUMtaEZsMXVVVWhHT3dHcFpnaXFEVVU0TEJfZzFIcXNtSXRZRl9hTllXeWRlblpvZzhlRGl4ZThwYzRMNGZ2Wi1JMG5VTGRvVTNjNkZhNnQwY1YzWWdtWlVIMXN6VUhlWUZTcWRNZExVTC1PSUdUU1pFRlZUeEk3aVNyUkRYWW1DbnZ5d0YzX08wRjVjYl9WaC1CUkRFLWgzZmxZMzJZUU5GM1FLWHhRVkxPZFltXzBaZ3pscXlxUHNH?oc=5",
 "company": "JPMorgan Chase",
 "sector": "Banking & finance",
@@ -7625,6 +8381,15 @@
 "source": "Google News",
 "title": "Tech Mahindra Raises Its Pininfarina Stake to 98.05% as the Tender Offer Ends, With Delisting Next - PSU Connect",
 "published": 1797656640
+},
+{
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc3loMjdvZnR5Y0pQU2RSN2xtYkp2WDZseHk5WlVNM3JMYWdkRjdXRFh4dGpESkU4Sl9FSWlaa1RrT0N4VV93NUJ1U3l5a0I2emN2QUJCMUlOTzYweTF0QVB3S1BUT3FZdnM4LXFhMXd5b3FYSE05U19jZ1BrR2tuWXc2eWRPeFN1QWgxTUlXV1FxcXM5UjF1Sm1QMDlXSGloVlpGZFZHWU5fcWJJc0xRTg?oc=5",
+"company": "Visa",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Google News",
+"title": "Is $100,000 enough to obtain an E-2 visa in 2027 - StreetInsider",
+"published": 1797656431
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOEJLTmhjTy0yT0hha21RemNjRmVKLV9WSmdFSE5XUjM0M1ZuU1NxUE82dmhYS3BVZFROWXNQWGVqN0dEeE9xMVlJYkxPTkJwWExzUF9ZS0E4dUN0bVpOQXRudEN6bW5faDllVWVyUHJ1dEZReEplSHhzT1huVHgwMFpaMldnaXhuZTQ5NGpISGtuWDhMQUt4RmZPd1NsNmd4OHFhSlpSN2Y4SThTTFI4SEVyNDhUdko4R3c?oc=5",
@@ -8129,6 +8894,24 @@
 "source": "Google News",
 "title": "Tech Mahindra Completes Pininfarina Offer, Stake Reaches 98.05% - Multibagg AI",
 "published": 1797649845
+},
+{
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTXg5VFBDbk1xMmlfZEdLVW1sOW5pOUd5ZWY5NWtFbzFwQmpDMzQ3c1lrVjhyVEVpZmhuZmh5X0VHeVVNV1d5d3VWTi1jazI5QjRoRkFrMTd1TnJER0lkS05hTGR4WTQyNUFNeDBOMkRBRFhPNlFkQ2tNbDdJUGdJc0lVTWVQbWo3OW56OFdn0gGTAUFVX3lxTE9Zbjg0dnVYX2NodkpINTY0UXJaNGdlYUp5MXNFcTJ2c3ZRQW5lVE5rX1Z6dEtYUVJBdjdJRmVsMjJtN21MVWhlZFBveE9SYmJMeDM5VTRfQWUyejNTYnY3RlBBdjd0OWgwOXRwaWtEN0x1Y0czWXhuRlJSWVlQUy11LXE1TDNrUTAzZlFRWGw0OG5zaw?oc=5",
+"company": "Apple",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "Apple CEO Tim Cook is stepping down, John Ternus set to replace him - ABC News - Breaking News, Latest News and Videos",
+"published": 1797649645
+},
+{
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY3BoWGpxc2xXTGF3dWlZMk5QS0M0X29oR1AzNFpJcncwYldoWXN6ZV9BMnZDSHdneFptcXhnMTZlS3lhd2dTRzNlLV9Tb2t2RVB6dkU5T3AwOHhFQlY3NzFjLXpxVUZVUFBQaEVYTnN3M3ZKVFBQQkZiVHBmeE5HOGdEQ20taVhreW9YSUg3RUVpV1RuR2NWMFkwOVBsSldMWEJXRW5KVlg0ZUZ0VFNXZ3JYUmt4dExNdThMQ3dxekF4YmY3?oc=5",
+"company": "Tata Consultancy Services",
+"sector": "Technology / AI",
+"market": "India",
+"source": "Google News",
+"title": "TCS appoints Ramakrishna Mohan and Arun Pradeep as Business Heads - scanx.trade",
+"published": 1797649564
 },
 {
 "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcGJEN19zeXRqaFQtNFZxSEpQR2gyVW1uYmZpLWM3RzlqZlR6VTdyRkNCdW5QTHFQb2JKODJuZHJwQnA2TDYyNEQ3ODJVXzkyYkFUTHkxZ3dRNWd2d1lhUDZ2bFhuVXc0dUl2U2JkRUFlc2xnZGpJNjF4NE82UkVGRDJTc0VHcDFYTU9qLUU1RUQzZkg1aDZpaTBhUXAyZzVqR1M0OQ?oc=5",
@@ -8914,6 +9697,15 @@
 "published": 1797642633
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oeGVweDVFbERld2F5dVNWa1gwcTV5V0xpUUFjYXVGX0dCWTR0QUoySnhWM05zaVRVWjRyaHdGem1xckhQa0dEWS1DQzh3SWphM092X0Q0b1FCMVJZZkNqeA?oc=5",
+"company": "JPMorgan Chase",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Google News",
+"title": "JPMorgan Chase Financial Company LLC Capped Dual Directional Buffer Note ADESOXX (ADESOXX) - Yahoo! Finance Canada",
+"published": 1797642316
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZV19QMDBqSkhNYkVPZmVVUG1FWmFmZ0RoQnFIYzBaVFhJUnNfdFpWWVhvZDlvQjV5ZmZCN2x5ejVpM0ZoV0RIQXktNER4VG1pVXRsMDh3?oc=5",
 "company": "JPMorgan Chase",
 "sector": "Banking & finance",
@@ -9157,6 +9949,15 @@
 "published": 1797639850
 },
 {
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1FHeG9jVmRMOE5JOHFNeFhmWUhkenFCUlQxbGVWNDVsNmJDZ0ZIUlo1WXVybjhpSEwxQWNiZDk3cm15S2g4dFBBcUJ6c3NBWDdPbXh5bENWekhOZXktOXp3Q0xvd1pKT0c0WEc0MjlYRDFfZmZ5UXFOUTFjZWdudV9Iay1Gd3lQeWJnc1ZVUkZjaDdhQnFXeDZ0aTc3YjdwUmJRSXpHU0M0dnRiVWJHTms4NndWU3poa09EZjZBcw?oc=5",
+"company": "Tata Consultancy Services",
+"sector": "Technology / AI",
+"market": "India",
+"source": "Google News",
+"title": "Tejas Networks wins Rs 1537 crore order from Tata Consultancy Services for BSNL 4G - scanx.trade",
+"published": 1797639784
+},
+{
 "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmp3bURxWmpXZC03cUFzRW02UUpIYkZxWnFVbkZxQkM4c0xqRmNiUVlkU2hvYXhRMFo5WVBJUDRHaU5KUlVMbVBNNDZqM0xxTWRvX3pxNVBZeC1Camh0RXdOM0FtUlh0czNNSzhqbV9kc1Npa1M4eWVoZmk0Z2dCQ3V3VlhPWnVYcFl6eTlOd2lBX0pYS0hnaEV5MjdrZWgyTnB1dk0xOVdNVE5JYVI4eUtGcjV0ZEJIbDc3OUJVLVYwZG03QU1ERFJOMkhIQkNJ?oc=5",
 "company": "NVIDIA",
 "sector": "Technology / AI",
@@ -9299,6 +10100,15 @@
 "source": "Company website",
 "title": "The MeidasTouch Podcast - Podcast - Apple Podcasts",
 "published": 1797638683
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OR1M3THRtTERvWDhiSGhfemR6Q0xDSUQwMVFpZlNFMWh6LU1FV1RnZGlONW82UTFHVkw3bGtfVkZDRWMtSHVtYzB3QmdXSzJI?oc=5",
+"company": "HDFC Bank",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "HDFC Bank Limited (HDB) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+"published": 1797638618
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0VEQ4Q1FmZzdVd0J3ZHF4NmZlZ1hqMUJKTExLZGlncTZ5dnRnRy0tcWswU1RzVFZBV3REUUw2bnRtTFl5YXVqa2UweENFdkRkVkU2NTBpWXB1ZXhaTkhpWEtnbDZ0OTBtYmc?oc=5",
@@ -9787,6 +10597,15 @@
 "published": 1797634941
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ21kRWFBM1c1c1RZZjc1bm1QQmFad0cxMWFQTk1CUmp6cDVYcWZFSWxiTnFTMGJtai1Yd0JCaXZJYzhER3dVZFZYQ0tmTk5QZzJlTy1Ha3RreldnMGpPR2ROTTVwOWxDRWpzLU5iVkMxQ3BwMXpUY1RnbUpPdE9HU0FvNzQtREVJVXd3RTBqY01ta0hoSkMxbTZCU3NxaUdQMmZBcXNuVlRNZw?oc=5",
+"company": "Axis Bank",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "India-Canada Trade Deal Benefits To Accrue Gradually: Axis Bank - BW Businessworld",
+"published": 1797634848
+},
+{
 "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbDJEUmp4S2ltRENuaTdodzlBQllBNDhxTDNSbHFaRVJLbGtwai1MSl9mcmN6VmNlckhfUTRZMXEtSExfYXY2NGpkcFluVWE0b0JTU0kyNjRoTGxPdy1pei0yXzZzWjRaMlNVRU9mdVZXQ3BKdW0wX2ZNVkYtQS0xOGNlcFM3ZEN3OTVCbjhvUHAtdzBy?oc=5",
 "company": "Eli Lilly",
 "sector": "Pharma & healthcare",
@@ -9893,6 +10712,15 @@
 "source": "Company website",
 "title": "Daniel Sailors - Morgan Stanley",
 "published": 1797634063
+},
+{
+"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc2RZOTBoTm5ETU1TNklFQzdpNTljdE1LNVJvODVrS293cGkwampBNFVXU1BoY2FRYnlKam1CM2poTFZnNDBhaV9zLWt0d0tWUXBtWHhkOWdHR0IxVl81Qm14c01VUU1IOW02eFZiM24tWDRjaFM3UHFVdkplR0djZU9Nd2RqLWpSV1dJdXVwR0h1c3FrcnJXbnBnRzktVWdxdTJETW5OZUEtcm9QTG1hM1YxVkprX29FRUlFLWxfVnlOQTBaZWc?oc=5",
+"company": "AMD",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "rocsolver_cgehrd_batched Interface Reference - ROCm Docs",
+"published": 1797634027
 },
 {
 "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaldhc0t4VWYxQVQxQjZvU0U3MTU3aU5TMDV0ZDRwT2laa3B3Nk8xZTMzZzVIZHdfTFpwQWFNeUhfZHpQd195ZnpqekZOVmlKWldYSnlPd2FnSXlHald2UEFKcHp4a3ZaejN6Q1NkR01sRVVtQzVpMU1mVDRiRm1vaDloVk43MnB5cEtBWHJaSDhvcUJ3b1otTGV3SHBWakN0LTZRN2l5RQ?oc=5",
@@ -11281,6 +12109,15 @@
 "published": 1797627600
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMFVxQy01eHNoRW10TEhMdWhSNjU4QjRvcXFEcDU2MFA5R3Q1cW1URnVkWGlEc3pjcTZkWTZZcTkzMmNkdHlPaWhBR05iQVFYbklzMGNHcDBUS3ctcURtQ0N6RDNZalozLWthSnFvSWhZYzViRENqRDFSLXpGN3FHVDd4c09qZGhfMVllTUctUGlJVUMtdzMtcVBmWkRueWxyeDZOMmZ3QzRGUzBmTUNlbjlyblFOejNs?oc=5",
+"company": "Apple",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "California Father Kills Wife, Teen Daughter, Leaving Eldest Daughter Sole Survivor Of Family - Apple Podcasts",
+"published": 1797627600
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NV3FZVjdwVWdNLXdPNnloYnhERTVRVzN0WWIwekFTbnVLZ3BaWEpGT3NKUmE4ZUVGS3MxV2NHcUdDODVEZ1hJdGoyc29fSE5leHhGQ0Z3?oc=5",
 "company": "Alphabet",
 "sector": "Technology / AI",
@@ -11389,6 +12226,15 @@
 "published": 1797626552
 },
 {
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQVJGYl80b2lEaERmTThTWFpvQ0Z2QlM4aldsMDNwV05HQ2hSNkZmLXJseEMxNGlyUUhyaE95TVdvejUwbDZ2bkRTWURTT3paYUVnaDVIeTU3WGNwYTE3bXpQazg0aUcydmp4WldqUFJKM3pmM3NoeDFza2NUbnFTd0RhVmNzT1JFNTlRd2I0dm42S0hRbU1Hek5R?oc=5",
+"company": "UnitedHealth Group",
+"sector": "Pharma & healthcare",
+"market": "USA",
+"source": "Company website",
+"title": "Collections Representative - UnitedHealth Group",
+"published": 1797626545
+},
+{
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aTUV4d0hicmpYWHRVaS05VFo1Wm91ck90aUJZX29Nci13bG9YLTVXdndjellKMVZPdVNLSGdkZi1NelFxTW5kdVVZWHlBSV9GODJOYzFfRUNYdHJJNlAtU2JZMkpybFB1Zzg4?oc=5",
 "company": "Intel",
 "sector": "Technology / AI",
@@ -11405,6 +12251,15 @@
 "source": "Google News",
 "title": "iOS 27.3’s redesigned Apple Health app requires newer iPhone model - 9to5Mac",
 "published": 1797626520
+},
+{
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GZ3Z4TE9xZmgwUmhyektmdkFURnI4SDBRRWl5XzlJTlpyeE9GZjN5NjVKclJ0dDhwbE96YzUwalhpV1pOQWJXX3RSUmRYZllBeDhtM29zdUVOc3RyVzJqZ1VtMGxKNE1VSHRyazdFSjFXT3dsal9v?oc=5",
+"company": "Mastercard",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Company website",
+"title": "Lead Data Engineer in Arlington, United States of America, 22203 | AI & Data at Mastercard - Mastercard",
+"published": 1797626464
 },
 {
 "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZnRkT2xnckFDMHROSFI5aUZ5TjZFVkhsNDRSQUQtMEpEemlUTDMxTy1SQWRqN2t0SEdTR3l2WjJUd2ZiaFVNRTlDVzB4YTRoSGtMOWtyaWFTMjNKWUxMOU1idEJsa1NlRC1tVWJKX0tsQnBVNUs0MDlqcTFIVDNuY0JUVTJZY2c?oc=5",
@@ -12091,6 +12946,15 @@
 "published": 1797622163
 },
 {
+"url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcVJFSHFqdW5MQ3FDSXF4TWpYYTczYm5tY3kwUmdJRmFxdUJmaXU2V2NlUVBYeWktdmhXbEsxVHpfTkM2aVhqN3pCYzlqUU1PVThxbVRtSUZTOW5sWU5iR09RNUlvMTJ6OXF1bDg5S011QVZ6Ykw5OWs3TjlnZzVvN2wxRkZWLXlRaHlBMTBVaElIeFotOEZydWo2M1E1VXBrWDFGMlFTaHZZdWFSeE9PSUhZT3YybnIwbUkxX1hObmo4UzJ6bnA2ZkVxd01GS1pzUWdYU0haTFJ5UkpDVHJjUXZrWDlkc1RYampHSzNFWGhZejRTZmc?oc=5",
+"company": "Broadcom",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "General Availability Announcement for WatchTower z/IRIS™ Distributed 1.5 and End of Service for WatchTower z/IRIS 1.4 | Broadcom Mainframe Software Community - Broadcom Community",
+"published": 1797622163
+},
+{
 "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZXVDT2VOZlBPUmFELWV1bUc1RWlmdWRfMG5UZm5sTjd4d0RpZlQ3MUxUMXk4NmFJdjZDNGdzc3BrWHBkNVlNS2xxZFpYQldoQndpa1hnU19ZaUZGMUFMNEFFMl9LWGZHeGk0SmZOM094dWVnME5fZGk3MVZ3NEk1bjhSQS1LTnlsYjRNck9wU0RZRWlXNlNrQ0dfS3AtY2tHTHR2S3YyUzZWYzhCSU1UY3JkYTFxQQ?oc=5",
 "company": "AbbVie",
 "sector": "Pharma & healthcare",
@@ -12242,6 +13106,15 @@
 "source": "Company website",
 "title": "Patient Services Scheduler Home Health - UnitedHealth Group",
 "published": 1797621256
+},
+{
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMXBuZEx1RWd0YWd0WVlkd2xvNFdTYmhYZDBvQ3BZN0k5bmg0T285WXI4c3NFUUFzOGRCZktKY1BtZy1rYlNDVEFlUGV1U3h2Yk51N2xQcDh1bTBmdHk3MmVlUGJmZlVERGpXTEE2LWc2eTlob2xKSEVVUkZDNTFJanB1cHBHRm5fVlkwY2pvS2tyenFwSGcxWW5IMF90R1Rk?oc=5",
+"company": "Infosys",
+"sector": "Technology / AI",
+"market": "India",
+"source": "Company website",
+"title": ".NET Full Stack Developer - Infosys",
+"published": 1797621173
 },
 {
 "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcXZGOVJxb2dmc29CdVk1cExhSmVoaFZtc1huRVRRTW16MGJlU2xtQUlsTVhVbHloVjdUWVl3dGhqVUM1bUlBc25lbldteVBBNW5aVjBTRzZFeXU0dzlha1VKU2trV1JKcllKdXJTMUtxN1BLWC01ZmswbkRSRUpqc0VsUndPMTI1cS1TR25nVTVvcjRjRW9xUlJHcFRnS3VE?oc=5",
@@ -13180,6 +14053,15 @@
 "published": 1797616053
 },
 {
+"url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNnB6Tzhfb2FmZmVoemVGREZWS3F5SlJfV2VYaGJWemhCd1ROQlRhNjJDal9zbFBqYTFOMUt4U2p4Yl9RQ2xkOXhtY0E1MDh3Z09iZmpJcHdFZy1nQVpiWTB5TTQxMnQzWU1vSFU4dGdnVHVpQ3Q3dW5ZWFhpSDhUMDZQVS02OWtXamFEd21YcmNMalJXNXdRYkY1aEx3VWJ4bjNrTTJZZUsyWk10R09lS25KcXFjWldEdWdjVEFiR0ZzM2NodjBORS1RcnBNdmlGVU0xQndzdVdjNFFtc0xmRFdwbmdfcTg?oc=5",
+"company": "Visa",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Google News",
+"title": "L-1B Specialized Knowledge Visa Category Guidance Goes into Effect Today: Brave New World? - Legal 500",
+"published": 1797615744
+},
+{
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOVM2dVZ2Vkt1dFB0Q1YySVlxem5telVvNUhxLUtjRWloQ1lsdkwzRDVkZ1BvWHlMRFhaVDRUR0lFWFJlcW02Y293czU4UkZlOVh1RTJ6UkJjWjZqMndVQWstaGR5LXVlTlUyYWdkbi11SDdaX2liaV9rQjU5Y0dGcTg3cldkU2syWEZpSTRR?oc=5",
 "company": "Anthropic",
 "sector": "Technology / AI",
@@ -13466,6 +14348,15 @@
 "source": "Google News",
 "title": "Intel’s open-source compression could make game textures use nearly 75% less VRAM - Adafruit",
 "published": 1797614037
+},
+{
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV3ExMDRieF9LeVZ6YnJ6TlI4aFUwb2wzVmhLZjd1dERHSjhKemdOSlR4bnY5WFVWWkI5eGlMYnN4N0FwWUZnc2ppWGNGV3RTSTUxcXJ6bHU0azhFc2F6UUtFOTltVHVyRW5Udk4zZGJYaExxRk4tWk5ERGdwaGlYb2tPQXlmem5yY1lMczc3UXMtckpWTmc?oc=5",
+"company": "Mastercard",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Company website",
+"title": "Commercialization Director, Digital Assets in Sao Paulo, Brazil, 6033080 | Sales at Mastercard - Mastercard",
+"published": 1797613933
 },
 {
 "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSGdNYXN0RjlYX29udlJnUkVXTjdCLW9wQld0a0t4TUFrejZWUGxRZnh2WmFMUHNNMG1uNU94SDFLa1A2eGxVQmFLMEFGMERzMDgzcFlJWjZraHdGMElHR3Z6RW5fOUh4RVdOOENlVk9Rc1dMY0pGVmR4clU0Q2tNNWZPYWVpUUJBNkhKRG5SVFVuek5FUENOQm1nSktRLUhtUU5qRzBOdHVyYllMcGQtZXNITFZvSXpqLUZOSGNZaw?oc=5",
@@ -14674,6 +15565,15 @@
 "published": 1797609300
 },
 {
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd1hqMFlWMXdyY0JTWE43d1dqUjZHOE1JcVZPOHRIWUZ3SWsxbjBsMjEwNHFnYTVqdVlxYWZqXy1NcUZMenJ1eHZyV2F6THhsNmdmYzg3Q05mLU5tZXFJZGlhS2tVekw5TXpyOGNpS2dDdVJGc1RON1pZY0ZnVWp6UkZ5N2dkaW8?oc=5",
+"company": "Visa",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Google News",
+"title": "Stephen Miller’s Secret ‘Black Box’ Visa Plot Exposed - The Daily Beast",
+"published": 1797609253
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQnFkX2VkdEUtTkxKRXZ5c28wTTZtYnpMZ0dvNlJIdzJDWXk0ZWlqSHdGdE1uZHBVOEl6NWVmeHNFVmlFU2plSEo2Q3c5UloydlV6bmlWY0N3dTdaTHJfTkJiekxlWlJOQ1RZR3dNOGlwdHRUWm5nOU1QUTVhVHktaU9iRlhBQ2dxLUIwVHNsVkhSMFlCM3lPQV9OZi13bUNyUnhmN2hzcnNYcEZiajR6eUNGbnJlSk5xcERN?oc=5",
 "company": "AMD",
 "sector": "Technology / AI",
@@ -15304,6 +16204,15 @@
 "published": 1797607255
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yNEszREUzVEJIc3ZoY1ZQeXQ0RVFfa19heWJWZjNZNVNFRFBST3lwbDVqYmtwRDFWUlJDRkFNSl9iZUd1TElGTnJ1dEtkNEw0OUNxWWVnelBfMjA?oc=5",
+"company": "Meta Platforms",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "Meta loses legal challenge against Ofcom's Online Safety Act fines - BBC",
+"published": 1797607254
+},
+{
 "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWmVMUzBSYUtGNzM2T3lLQV8xRDhtRTBrRHJFLVNvVmk3ZnlpaUlTQkpSVERsNkpBa0dSdlI5RGtMVXlHdGFPTmNjbjF0X1lsU1k5Rklfbm1LcUVURm16WUJMQjZERmk5MVNQRW1aRnpFQ0REbW9rcE5xMGlmcGF2Q1hkX2Q?oc=5",
 "company": "Eli Lilly",
 "sector": "Pharma & healthcare",
@@ -15799,6 +16708,15 @@
 "published": 1797605542
 },
 {
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb3o5S21udGdZWFE0RHcweWp2SUpYaXVVM2hpem10bUp6dU1aNTJYRTkwQmtTemtuRnNnYzNUUTJIRmZIUnQzdDBQMWI0dk1oSjRMOUJiMVdMcmhoRnFpR3NBWDgwaXhDRU41RFNrNzFpdURTOXd3Q0dKZEV2dFpTbUsyRloyU3NwUUVzaURn?oc=5",
+"company": "ICICI Bank",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "ICICI Bank all set to invest in payments startup Tapits - Elets BFSI",
+"published": 1797605430
+},
+{
 "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT0hTUUpoaldZUzZEWUNfQ2htaWhyR0FOQjJwZEt2VUNad1ZFTk5mZ1VtZ1hnZmllM1NMMTEyUVZfd3lsOGN5bWJYdjcyb0pJU1dud1RYQXNVbzJkT0s5Y2lKZDFlWjZWYmwtR29jbVhmTnVEc2RBTHRDSm1oQ1NmallCMEhDUFZPOUpjSEdRVjNQMzVnUWpsMHNaVTlwQjdsbE5UNUxScWJ3cXp0MFpocW5id0hKc1lRRUZfU2Mza1VSbDdhM2fSAcsBQVVfeXFMT05aYVZjY3pJcWhXYlY0blFFSjg1SjdjTjFUX1dOMi0xRmRiVGZqemt4VmxxZ2xjVmpLVlVyU1dHTUE1Y1JQanBoYVkxTUJsTkUzelplelBYSjNSNy1BQzd5cnlnS1d2RzdpRzRQMUFOd0JCUVdxdTNLSmF2V2hhRUtSMXl5YlFkNGVEY241TkkyYTlMTi1XUWRGTVoxMmNONE9CLWNaZHNOQ3lReDE3U2dQVGdoZFZNR2pXSGpJTS1kOGNia3BydlhIUk0?oc=5",
 "company": "Lupin",
 "sector": "Pharma & healthcare",
@@ -15860,6 +16778,15 @@
 "source": "Google News",
 "title": "Can Alphabet’s Business Pay For Its Spending? - Trefis",
 "published": 1797605179
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU2JmNWVWWWIwS3YwLVFadklzNnV3NkhfZ2pzLVZMR3VpTUUwelhjeEp3UmxnbnZ0MkRELWpseHRjSkRFNXdDVG1zd2RyZjdScVFJZXhiQ1VGRndWeU1wYnVGNVZOSGtQNU11YXFiWGRTNzBsV1BfTEtJRlVhQTBwQ2RR?oc=5",
+"company": "Apple",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "The Rest Is Entertainment - Podcast - Apple Podcasts",
+"published": 1797605061
 },
 {
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sYVVEV2pDTUtfd1NNcGlmMy01NTlQRjAxVk0waGFmdFVDMDZrdFZUQkxZWDFYZUpYTHZBcjVNUXZvM004NkhMdGZPOTQ2NmlPVUVXRzVvTVY4cWVGOFIwQkpjb1V5a2NrdjdhY3hKRmw?oc=5",
@@ -16357,6 +17284,15 @@
 "published": 1797602962
 },
 {
+"url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZU1jQmhvd09xVkNSMHgtTlpsRFZfenhtVjkwRDk1S0FGSzVDajRJdGhwS0FaME5NVXBOQldhRXN2c1JxWU9oOHpPNUtnYkZkMW5GTkdxb0ZRa25QRGZLbTJCZ2Y3MlRwQmRSeWFwOG5pckpsZ3ZzaVFVd3E2OGJ0ZkNLZFJpUXd1X0ZSTmRpdkJrRHdMRkNMUlotU0dnVXMxajFVQm9PU0YzTkQ0ODUzYjluOWhfREVGdDhxWHZhQU9WTnE3Tm9SUHlvNW85Nm9LZmNkVTFNYnc?oc=5",
+"company": "AbbVie",
+"sector": "Pharma & healthcare",
+"market": "USA",
+"source": "Company website",
+"title": "Copy of Technicien.ne Laboratoire Contrôle Qualité Physico Chimie job in Martillac, Nouvelle-Aquitaine - AbbVie",
+"published": 1797602930
+},
+{
 "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZXRGTkUxTDd3MUlDa09OSUt3bzFhdUdjOHUyQjdhdkIwSGUtaTVCQUFjbGp6c0doc1hqOWpya3UyRE5HbFpKRVcwR1ZPUnh5R1FVeGxKdWxaSUh5Y0lLZktNdHVNUTU3anNxemVncGVRZ0dWeWVVY25UX24xRm1uSnVPb0ZiYnl0aU5UMFZHYzREQ09WN1RWN0k3dGhnZUNLSEdocw?oc=5",
 "company": "Intel",
 "sector": "Technology / AI",
@@ -16544,6 +17480,15 @@
 "source": "Company website",
 "title": "Associate Director, Research Agent Product Enablement - Lilly Careers",
 "published": 1797601946
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMkZ4TzJ5VGdySll3bVlkU2dHaHMxREFqOUt3Y3FmYjR5UXp0LVdfRVhGd2s5REFQU2NwZUpfTVFMU1F2MHhRVExPTlFWTFpHbm5LT0g4dTVWeF9ZOG1EQU9BLUEwWS12TkVfUWFld29KWGxJcGhfZTh1bmltamRRNTQyQTNZeDZtUGJ0enFiOEtveTE0U2tVS01OYTQ2a3gxZkE?oc=5",
+"company": "Citigroup",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Google News",
+"title": "Friday’s Biggest Dividend Stock Calls From Wall Street: Citigroup, DT Midstream, Southern Copper, Wells Fargo and More - Yahoo Finance",
+"published": 1797601934
 },
 {
 "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc2FuaWNYNjJOUjh1LWNndHdNNkxZWjZWdk5HbzJZaFdBRkZiazFVOFpzdmoxRjdGLUhhOFZkVG51Y0R6T3pPTEdER1ptcU9PNUV1c2FZbk5VQV9RYkx0c09NSlEzXzladVc5QlJ4YUV0cEtzaGNSbnZWSVdwaGxZOGdIUkxjTjdyd3hlMVhSTzcya3FZSnlOUWdrYU9VZUdfSzUtZE9PYlFMUzdRdGdMUXVnaVhMUjM4dkliWjVGbHFzaDliSVJTMzdUTnVfcTNDOXkxWGlfTFE2bTVpZkZTZi1zOTFZT01nbEhZOHV3?oc=5",
@@ -16843,6 +17788,15 @@
 "published": 1797599983
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6elhnZWM1dVVQQkMyUHlNQ0lCQVZmUjdnRkYxVjREUFpoN3BMLUlLaEtUX05YQmtvYkh6czZ4Ull2S3dQU0pKVUdGWDNpckJCQVhJMDFwQm1kN1FYWEhVQXZJNlZfVGhTM2FzMDByRnMxcmtVTlZTU3pB?oc=5",
+"company": "ICICI Bank",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "ICICI Bank introduces mobile app Eazypay - Elets BFSI",
+"published": 1797599903
+},
+{
 "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNF9ZQWlhalhHOU9kdmtURE10YkVVUjhSSUZpUDNmanpqRnVuLVJVamY0NjZIWTJPQXo4UDhydGlueXhxODFVNG9ucUZ5Z2plSU1RdDQxOUI3M3k2a094c3Y1aTRvcVk0UWZOMTF1WFJVb0YyQ2Jvd1d6OWVsT1h6R24yR2M5ZS1zUlNHU0xxM0k?oc=5",
 "company": "Eli Lilly",
 "sector": "Pharma & healthcare",
@@ -16850,6 +17804,15 @@
 "source": "Google News",
 "title": "Lilly to beat Novo in obesity pill rollout in some EU markets - Seeking Alpha",
 "published": 1797599840
+},
+{
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSzUweThVcjdHR1VlYTY2LU9IOVhPYjY4UXRTdUpSdGgzaWlYUVdWa0E5Tk9hYkdlU3Z4YnVxMTU1TzZ1a1llT2JXV182Y1dUV1lkRlpMRzUydTZjbWx2MlF2azZucGhYNXpNb3pseW1XaURKT1hudGlxLW9hYjRnOWhhdGpDdw?oc=5",
+"company": "Johnson & Johnson",
+"sector": "Pharma & healthcare",
+"market": "USA",
+"source": "Company website",
+"title": "QA Supplier Qualification SPOC - Johnson & Johnson Careers",
+"published": 1797599834
 },
 {
 "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPenJzbEFNSGlqbUo1ejJaZU1wWTZWbXRwVHBJN2dWODN0bmhEYzVQc2FyTnZnTFNQZUlQQlg0ODdWOTdpWkUwR1U3UVF0aHo1eWhtWGFHYzh3cnFldUVoYWVmcVUxVThtVkRpcm5NT0dlcENFbHZtX0hZRGs0aERkSzQwOGFtUDM5S2h4UEJhRXAxUmFoNkc1anUzVjdLeXR3?oc=5",
@@ -17320,6 +18283,15 @@
 "published": 1797597733
 },
 {
+"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNXY0aTcxU0t0bGVxT2NWcGFlc3JWU1lTUnZ2eFVWUTU2dFRYR0h1d1FnQkRYRDdnNS1mUlYwd29wSC05RFRJV3dEZjduSVd5bXZYUnVNaG40b0lDUFpqcDN1aVZSYnF3REtFdE5CQTJObDh0NW5UeXh4ODFaV1pOcVpwY2tKczgwQXVEYlVhY0llTURrNXN4ZFZWZkl0RGwzRW9iUDBiNDZKaHhHWXZMODhCZDZaZnlOU0d3cy1hT25Da0VWRXZMeEY0OGswOWc?oc=5",
+"company": "Bank of America",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Google News",
+"title": "JPMorgan, Bank of America help finance $21B Japan-backed U.S. chip project - TradingView",
+"published": 1797597479
+},
+{
 "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMjdGT1NaelRyLXU2a0pFUmdsV3ZuV0tmVFM4VHFVNEdWS0lwZkpyUm50dlBTSW04MXpWdnRXV1B5blVlaWxvVThQaEFiM3hkUGdkVXV4RTZkN3A3cUE2UDE0c3Q2UDY0WVRwaUc2N2pIbk93QTNSb1RqUzZMX095c09kaWFzM1BmT1hkQnZfdzl5VjBpMklIMVRoN3hid2N5WUM2TjBzSmdLQTFKQ3dUWnJQY0lYR3dxZjNqTEpBZUdRYmRJU21mZlZBZXI?oc=5",
 "company": "Tech Mahindra",
 "sector": "Technology / AI",
@@ -17345,6 +18317,15 @@
 "source": "Google News",
 "title": "What Lutnick’s Chip Location Rule Could Mean for Nvidia and AMD Stock - 24/7 Wall St.",
 "published": 1797597120
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQODl6c25CZFFfRjlqSEliY3dDdWtiN3A2bkF0eUhUeDU3dldkR2lFRGYwcE0xMkxhVWQ3UUtCZ3loME9xQzZBOS1tQTV4Q2hoRi1pakFYQjNGQ1hZNTE0TC1xMGJLanpYb2oxWXVMVjlSVmctaXFuOGNrVzRzT1EtbUZn?oc=5",
+"company": "Morgan Stanley",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Google News",
+"title": "Morgan Stanley Does the AI Maths and Discovers Google Is Collecting Rent From the Competition - The Dark Side Of The Boom",
+"published": 1797597066
 },
 {
 "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQk5nSEtmVEZIMUxQQzVJNGtZRkExSWpzZkxkZzN0cTRqaV9Fb0J4R1l1NlNtVXRqX3ZXTWdXNW8zeWZRd1RqcV9STnFzUkh5UU4xMDJ5eVhOWmF6MkNvSE1lTV9pejFoUXRtUUdBTGNNUzBHZmgwMGd3ZlhGbHRRYkRnN3YwbTdGa0tTa19FRzl3S2ZmbEJwMm9sMnNyM0o1a2JyelpXamctLTFGeGdCeg?oc=5",
@@ -17381,6 +18362,15 @@
 "source": "Google News",
 "title": "Intel's Slim Bootloader 26.12 Released With Panther Lake & Wildcat Lake Support - Phoronix",
 "published": 1797596940
+},
+{
+"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ0RKX29hNTZfQXpPa1ozMVpFNFRKcUhwaVMySGk0WndPbE5NcmVFaXNGUDNMTGh2RXVBWDJFWXJzSHdZeHVtQTN3UW5VcDV0eDdqQmlSZWNsczBWaDg1alk2SjFLM01Md1dQbnU5WnFseGs1dkNGSVhnNkQ4Smd1V0dxbnRTX3FEV2xNMVlXNlE1SEg5aG1SS0Q5TjJ0aUs0ZGlYQWpOY0w2TFlCdHBEdkMydE5aRURuUGhlVXFSbXNfX1lVUGk1TEN2dlE?oc=5",
+"company": "OpenAI",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "How do I avoid being charged twice if I subscribe to ChatGPT on iOS, Android, and the web? - OpenAI Help Center",
+"published": 1797596894
 },
 {
 "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeTBVYkwwZmdjYkhZYUwzMExOelo1dTkxYkZXbUV1MTZ4UFoxTkNVM2RBdmhoN1dtZURzRDNaOTRNVGdkTnk4eWMwSjhrN2tjU19QdkdPYUhsbEs3cXFTVnVuR3RIcDRsd21fSFUxaUNiUkFWTmNhMEJFS2FnVmNKbENNTzI?oc=5",
@@ -19336,6 +20326,15 @@
 "published": 1797589629
 },
 {
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxZWhiVTlTRlVhVUU2TFBYYU1lVEp6c3RUaFZrYktjOWFVNmx1N3NmX1l2aUZpZjJIMFFDVWFGUUVEVjdsV1VlVEFDdlJBX20yX09lTDRWbEdOcGpOVXVBS3BqSzg4bkRaVjB3T3czLUpJWWxLSG9QN2JKXzNaQQ?oc=5",
+"company": "Tech Mahindra",
+"sector": "Technology / AI",
+"market": "India",
+"source": "Google News",
+"title": "Tech Mahindra Ltd. Share Price Today - Tech Mahindra Ltd. Stock Price Live NSE/BSE - CNBC TV18",
+"published": 1797589620
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdnc4MWJIbTYxNi1VcmUwZlcwWUFwemo5SHd0OF9qc2FsdW1JQmpsdmgwSFJPZXZUNGVQMnl5Y2wzcU1CQkU1amt4Y3NXd0JyNEgzU2ZPdUp5bkhCOUI4aE44MU1jUDFfTFpxRTVQYXRNWHRHc3c5X0F5Y1hodnZhSGNmQTZQV04tUTM1cVFpRVZtOWxjaXBYeEw5Yk90NFZiWXAySmluNlrSAbwBQVVfeXFMTXRnLWk5dWdDdGVWRlA5VlVSUFRDNkxyYll3eWVOY2VzeFJoeDVXLWVUWUJqWjNoUW9Uc0hnOFFoSmljZjNVRlhLUExIbngxSmZhRWJvUUZjR3lnbGhtZTN5dzQ0dTlwNVFuQVV0bmdkYktiRm1MTVhvTkpKT1drR3V3bjFTNW1LTHJwdENnNTZIY3gxZDdURGk4clAxRzJmQmR0UTh4TEE4dHVmemlxbjRkdmlxZ1ljbjNiTVY?oc=5",
 "company": "UnitedHealth Group",
 "sector": "Pharma & healthcare",
@@ -19435,6 +20434,15 @@
 "published": 1797589560
 },
 {
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2V1U1ZktaS0l6MzBNR3g0aFBIYXh5SnVaN2w0Mnptdi1yWlB1bFZnU01sZFpEaFJudnJ1LVZfWUxfZFctR0VqMHcxU0ZhNktNNHhTVnRhQ0R6YWFzV1VLNkZQaUx2aElMQ1dUbUhDNDk3Rnoz?oc=5",
+"company": "Infosys",
+"sector": "Technology / AI",
+"market": "India",
+"source": "Google News",
+"title": "Infosys Ltd. Share Price Today - Infosys Ltd. Stock Price Live NSE/BSE - CNBC TV18",
+"published": 1797589560
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWlp2eDFPdU43ZC0xU2lkODNIQkFVRXpfaG9tR3g2VGFBaUZvaGNrNmFPdWlLQW5yc1NyazdnLTdkdVM5azdPTXc3S0psQVlHMlNzRnltUXNNSWJPdWljbmdmZTNjdk1SdVgxY2N5aHo1bGF1SDVUR2d3TWdIZ0lMQWp5UGdDYnRXRHZXNGNOT25sbUw3LVpYeWU5b2NwWWpydnI0a1V0T3A?oc=5",
 "company": "Mastercard",
 "sector": "Banking & finance",
@@ -19478,6 +20486,15 @@
 "source": "Company website",
 "title": "IMFT TPO Analyst - Intercompany & VCM, Penjerla / Beerse / Little Island - Johnson & Johnson Careers",
 "published": 1797589343
+},
+{
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQkRvTVdzMjNQQ2pnMjhGVnBqUEQ3UkZOWEFvOWsyVlotYjNiMTA5c1NienlGUWJpRk11dkY5SHQ0Z2NjRU9CcU5PVGlCLUxmTUVwMlV3dkdJME1mMXFpelRLNF9INGlNemRwOWFULVlNOVdhVUh6ZGR5RGRKbjljQ1RITk9mWmY2UDBJUEFOOW9oVGpiV3Q2ZlhOVXlXcUR4eXFHLWNZdjNIekhnQnc?oc=5",
+"company": "Johnson & Johnson",
+"sector": "Pharma & healthcare",
+"market": "USA",
+"source": "Company website",
+"title": "Senior Talent Acquisition Partner (Fixed-Term, Maternity Cover), Prague - Johnson & Johnson Careers",
+"published": 1797589339
 },
 {
 "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNER5T3NmMFBBZEYzb0duU1Y1T0t5MW5qamZmS3JZX255Ni1rT2xTaXpfdDZSdnFZUkEwVzZydTY0dkhXdWFzdGoyRFlSSXhOVlZWNGVFb1pENFVDM2ttbTl5eExFYlZPaGl4WWFaTFpxd04tc21QN050LUZFM254VDR2TjV6V3p6UVFTa0U3MzY?oc=5",
@@ -19729,6 +20746,24 @@
 "market": "India",
 "source": "Google News",
 "title": "Tech Mahindra Limited (TECHM.NS) stock price, news, quote and history - Yahoo Finance UK",
+"published": 1797588560
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LbFYxLXZ1a0g5V3FIUWZNOU0zeF8tTl96bkJqa3dYTnVQZUlmWm1scVg1V1gwM2xpMjNKWlBYc2NTSWFOaWJvREhpcGtyMk8xdXE0NGl1Z1pLcm84WHc?oc=5",
+"company": "Persistent Systems",
+"sector": "Technology / AI",
+"market": "India",
+"source": "Google News",
+"title": "Persistent Systems Limited (PERSISTENT.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+"published": 1797588560
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kazZwSWNkdUpfaThyU0FGU3hSQUJ0QU43SFJaLU91aWxZUDA2dG9pRVZrbGlGQUxicGdWMEdETmV6VUJyU2FjNVRaTHBSaVM1NVBQUUpSZGE1NlJZdnc?oc=5",
+"company": "Bajaj Finance",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "Bajaj Finserv Ltd. (BAJAJFINSV.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
 "published": 1797588560
 },
 {
@@ -20767,6 +21802,15 @@
 "published": 1797582395
 },
 {
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdzIzQ18wSGY3a3p6UHBjWU1vdFk0ajE2OVFMX2VSNmRSN3FxeWJFM1ctNnU1QTVXV1F3c3pVdnVMQVBHSXJJbm5VLWw5TjI3Wkd4ZHMwVU5yQ0JCNkhhUGcyMkVrbjhCTUVDVUZCeENiY2x4Mnpab2VuTHZrTG9VMC1vSzByYTQwM3ZlMFdHUGZCcHpyeDZz?oc=5",
+"company": "Johnson & Johnson",
+"sector": "Pharma & healthcare",
+"market": "USA",
+"source": "Company website",
+"title": "Innovative Medicine_Supply Chain Supervisor, Taipei City - Johnson & Johnson Careers",
+"published": 1797582369
+},
+{
 "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUmtGbU9heGgwam00WDBMZW5CY0xTQy1MTko1eURVR1MxNXJyanBMZGxHSjNJYjBYbGVGTnRPcGRzdEJFdDlJSXdVTllXcHN1TTBwSERJWElDWWY2blVYbGxVVm5JUVh5NXN6T2s5QVN5cG9fWEFCTXlabmxyQlk2ZzBKVHdBRmJpWXNwRjNObm0wSFdKc1E?oc=5",
 "company": "Johnson & Johnson",
 "sector": "Pharma & healthcare",
@@ -21694,6 +22738,78 @@
 "published": 1797580800
 },
 {
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONEYzUk9TSUNhTVVVRDBlZTdmWWJ3YkZHZVdrd2FCSlJKaEkzS3pRSm8yeFBoOGVOZ2dvUGFqQnB6ajVJNDNZTVpPQ1pDNW1ONWRQS1JVRFYyQmJDX2Y0b1c3VndfdkwtTEJDYnZTcTdwb1pRTkR6NWdfVHhsdEJ4ZWRrdDQ0RjM0SUY1VA?oc=5",
+"company": "ICICI Bank",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "ICICIBANK Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+"published": 1797580800
+},
+{
+"url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZl94SW1fTmVObnFqZ0tuS2FGbkRoV3pKb21GTFBzelBWbWxkU0FYLWpyT3RnVnFkVUdlenlfYTZBTllISndxWS1XcTdHb19CUlNCM1BCU3JQb0VZUGVNbGJ0S1h0UFoxYXdvVjc4LXBCLXdqVDhnRmdkUk9hdF8wdktGNjVzLVVSRHVwcDVQdllhNWN4cDVoZzllOTNBOTJEWFNwQVYwRUF0VkRXNC1fdjU0NHV5SGdMbTlRd3EwRHA0MzNJdzhkNERVckVfeFd4QW5pYzBvZzZMa0Y5bzBBTWZmVEhJb19ncy1j0gHwAUFVX3lxTE9saGNDLWFlWXNST19LSnRBVTRfeHpUQkk3T2RnZUtER3E4ZGg3aEZrb2VGM3p6RVpFdTg5ZkYwMWZWN0FPdG9nR1JIUFh3b09VRS1hTmcyajN4cEJocGxoOG02ekxvWW5tSlZLNjNyUDVTQ0xRZnNsYkNuOF9PWHZuakl4aVlMc1hjMThrZnFOWV8zclhibjd0MDNUelI2MndtN1BGTnk4Mi1ZY1pFN3Zua3gzYng5RkoxQlBZX0lPRk4wcklfcHpCRzBvNW1MRmFKRzlNY2lpM1kzNEV4aTlTTzJSZlVUdHg1YllIbmJsQg?oc=5",
+"company": "State Bank of India",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "HDFC, SBI, Bank of Maha lead agri exposure as Maharashtra rolls out Rs 36,585 cr farm loan waiver - bfsi.economictimes.indiatimes.com",
+"published": 1797580800
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NVi1OZlhSRXNFVWVDMkxtRVB0T05YQl9zUzhBdUJVTFdqVG1VTm51MllhMlVodlRUQUJ3bVdtTklXTGJBTWd6bEJMN1kwNGpmLWUtUEo4cFMyRVJfUnQyT1FjVEhpeHVzRWc?oc=5",
+"company": "Axis Bank",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "Axis Bank Ltd Share/Stock Price Live Today | The HinduBusinessLine - BusinessLine",
+"published": 1797580800
+},
+{
+"url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZl94SW1fTmVObnFqZ0tuS2FGbkRoV3pKb21GTFBzelBWbWxkU0FYLWpyT3RnVnFkVUdlenlfYTZBTllISndxWS1XcTdHb19CUlNCM1BCU3JQb0VZUGVNbGJ0S1h0UFoxYXdvVjc4LXBCLXdqVDhnRmdkUk9hdF8wdktGNjVzLVVSRHVwcDVQdllhNWN4cDVoZzllOTNBOTJEWFNwQVYwRUF0VkRXNC1fdjU0NHV5SGdMbTlRd3EwRHA0MzNJdzhkNERVckVfeFd4QW5pYzBvZzZMa0Y5bzBBTWZmVEhJb19ncy1j0gHwAUFVX3lxTE9saGNDLWFlWXNST19LSnRBVTRfeHpUQkk3T2RnZUtER3E4ZGg3aEZrb2VGM3p6RVpFdTg5ZkYwMWZWN0FPdG9nR1JIUFh3b09VRS1hTmcyajN4cEJocGxoOG02ekxvWW5tSlZLNjNyUDVTQ0xRZnNsYkNuOF9PWHZuakl4aVlMc1hjMThrZnFOWV8zclhibjd0MDNUelI2MndtN1BGTnk4Mi1ZY1pFN3Zua3gzYng5RkoxQlBZX0lPRk4wcklfcHpCRzBvNW1MRmFKRzlNY2lpM1kzNEV4aTlTTzJSZlVUdHg1YllIbmJsQg?oc=5",
+"company": "Axis Bank",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "HDFC, SBI, Bank of Maha lead agri exposure as Maharashtra rolls out Rs 36,585 cr farm loan waiver - bfsi.economictimes.indiatimes.com",
+"published": 1797580800
+},
+{
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPWW9MdEVGeVlnMDdPaERiSGVOZDFmRHZUckItOXhPQjR2c1EwTEVlTVZ1WVl4dE00MVlSNHhKb25DdW5uaHBRZDFZV2tqbl9RRlhLa2RoQ0JhRlQwTFlOeThGRjN0aXpudldkTHpndjVpSWdhdEkw?oc=5",
+"company": "Axis Bank",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "NIFTY Bank Share Price | NIFTY Bank Index | NIFTY Bank Today - Livemint",
+"published": 1797580800
+},
+{
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX2lyWmZ1dTNmOTQ5QkdQQkZ2alNWMEZrMmNQNWpLZUlSa250YUNRVGNUaXFYWm51SkVZR2JGR1Y5OWQzbHNVNmg1T0ExMngxVmNqbzctUk1UcWJEX3puVWpaQS1FMWNVaWRsUVdsbUdtQXhRR0EwVEZETXJQeUUtazNSLWhILWJ2RjlOYW1hMTMzT09kNlplUFRn?oc=5",
+"company": "Bajaj Finance",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Company website",
+"title": "BAJAJ FINSERV MULTI ASSET ALLOCATION Fund-REG (G) – 12.31 Latest NAV, Mutual Fund Performance & Portfolio - Bajaj Finserv",
+"published": 1797580800
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYWi1rYXVQNmUtLVdIVW80c2JWTjM5RmlRLVRaMWlud0lGSE1sTmltM2N4R2EtMlFRdlJ3V1hpWS1uQjkyTDRCYmI3RjFLQzZjZTZwMllYdjNDOUgt?oc=5",
+"company": "Wells Fargo",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Company website",
+"title": "Open a Platinum Savings Account Online - wellsfargo.com",
+"published": 1797580800
+},
+{
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNkFwVm01UkJGXzhtUVI4dTFqVVJ6c09jQ1VIT3pWWUlqRDNubm90TTl2STJfdEgzZWIzNHBpWDA3ZkpiMVY5WmRqTHJOV3RwQXNxaU0zN2VWclZFSE9TR0JiUWQtc0syek1aRFZKOVRLTklxNy1SMWVzMTNOelJTd1FFSlI?oc=5",
+"company": "Amgen",
+"sector": "Pharma & healthcare",
+"market": "USA",
+"source": "Google News",
+"title": "Amgen Inc. (AMGN) - Yahoo! Finance Canada",
+"published": 1797580800
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xMWIyUWxOU050WjNLeXFEZ1VqMS1sSjVzV3FYdEszRGQ3c2ltMThpbktoVlBCTHVwbFVPWmNEV1lndTVwaGlKOA?oc=5",
 "company": "Anthropic",
 "sector": "Technology / AI",
@@ -22430,6 +23546,15 @@
 "source": "Company website",
 "title": "Job Title: AWS Architect - Infra - Wipro Careers",
 "published": 1797575572
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UcTRMeHN1MkFrZVBsUkZfUTlxNE1rZzZCYTk5aWRSN2pGbDdBSk1VdTdxaVNGSFFlUzg3dDVSczVDc0Y3d21IYlBTaW1UbTVyc1JiVkJsbw?oc=5",
+"company": "NVIDIA",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "Comet: Growing Full-Body Motion from Egocentric Observations - NVIDIA",
+"published": 1797575460
 },
 {
 "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUHlfOUtLeDE2ZmpTa2Jqb0Q1UzJzQkkyRXRtSGc4VlVnay1DcFB0OENxX19jSDlHOHBreklxNUhwWmJkTjZteGZFVV83bXZvbGNCUkZWSVZVWmFmY1R1aFFrUlNkamxMWHdMMWdXaFZvcHlaUkRud2xZNFJoelF3bTlJVUdzOXhJLVFDZVU5bFZTSWt0cFRlV3Q2TWdMTFAyMEtHSTBhbk5rb3BUTjRR?oc=5",
@@ -23854,6 +24979,15 @@
 "published": 1797567840
 },
 {
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOElOOUl0dVF2QzZ5eHBvS0RMemdLNXdjSl9lX1hpOWtqZWRwVzREM1ZPUllkRmV4czBWUmh6b1pRSUV5WVRScHd2SHd1UHNvMUtkbjVDYTVUQjk0ZDBYeU9tdUVBaXJSbzhSZUhlT0hiLU8za1N0UnBJWGNYbkQtQXhRZVM4X3ZUdWl0Qnk3Qlh2S2dz0gGaAUFVX3lxTE02a2R5SVlYdEt3eFlCank0U1hYNWRacEVteVZBdVdXVTNrZnlDWUhIVHVJSGtjWUVuYTVkUTZ0d1RiUkRHWk4tS2JOYXhpWmZzTmxNeU1CdEw2cnRpUkd0UjF5R3AzVDBWMUFVTG1PbkQyMmxGZ1hULVlTOF90dVByVXBPWEJFMVo1bVQzcFhjY3NUOE1fODhOQlE?oc=5",
+"company": "State Bank of India",
+"sector": "Banking & finance",
+"market": "India",
+"source": "Google News",
+"title": "BFSI in 2026: A Year of Change - bfsi.economictimes.indiatimes.com",
+"published": 1797567826
+},
+{
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5XzJ1a0Y2LWI2djBZcHd5dDI2eXpLVzhsWEloTy1FQjVRZ09ESWFBN3k2N1BrN0FtaTRYdFRxTmI4OTNhOTRhRVB1RElfN1BlTVpxVVZOYm1acjE5UTZTQVhXTm1EZXo0WEM1REtoTTVVQUdxS3c?oc=5",
 "company": "Wipro",
 "sector": "Technology / AI",
@@ -23908,6 +25042,15 @@
 "published": 1797567660
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT1c2eWxjVlpJY2tkNkRFS1M5RWNvWk5tOFNpamZuS3JFQlg5RnloZVl5aHhvUWFtMDdwMjN3cjlYcGlJTjdoQmtsSGtlTDlXNmtkOUQ4VExTcmdyWEJHWmp0akYxVDBfMC1vOFZTSmxYY1FCdG15U3RHVXR3WmlmSEFUZWNQSTYxMjFSUFdqRVY3Z2RTZ1AtbWZCbjh6YmlQQzhYUWZNbzhUUQ?oc=5",
+"company": "Broadcom",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "jackrush - Profile | Groups - Broadcom Community",
+"published": 1797567659
+},
+{
 "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNFdCSWtzVnFnaDBKcktUM2syZWFyU0tNQ1N3cW9hanNVUHVpWU00NXUxdXhGRmYyNThmb29SaWczcEU3YzVHeXhxYlNlTXNCZFd5SDR3eHFOXy1ndndxbC1UR0RGWWhwVFBIUHZwVVBSdXZyNGFZaFFLd1dXT0xPT3RrbUs2MU1GM0hiMVd6cFZ5Y2I0ZUFMRDc0UEk?oc=5",
 "company": "NVIDIA",
 "sector": "Technology / AI",
@@ -23951,6 +25094,15 @@
 "source": "Google News",
 "title": "Pharma sector stocks today, December 18: Orchid Pharma jumps 3.15%, Indoco Remedies gains 2.51%; Dr Reddy’s declines 1.39% - Business Upturn",
 "published": 1797567512
+},
+{
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ19OQndOMXZYN252NUVOaWthN1dyQnlJUkwtT1hlS3Y5dTFDcjNUSEgyUWE4R1MwRHlvSUx4YjJIejFvalY1RGVMMUpPeDdoa0hneGhiNWJ6dEFMS0F5aHRGd0Q3UVBpQVVWSHduWmNFeGo1V2VNYTdMWGxXaGhnOGN4V2dTbFFYTGZFZDRB?oc=5",
+"company": "Morgan Stanley",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Google News",
+"title": "Morgan Stanley rethinks Nvidia stock after key filing - Yahoo Finance Singapore",
+"published": 1797567420
 },
 {
 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CaGx4TF9XTjJBUmlJNDAycUJyeExlZU5OSEs3WFJ2ZEdGRG9QbWN2N1dkZ0l2LVlIUHd2ZGhYLWtGRGR3U2hocnAtaFNOajlpMkctTU9yV0VicUxpX1pEQTZZd0dxdXNjTkNuaWRVYw?oc=5",
@@ -28822,6 +29974,15 @@
 "published": 1797540051
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oc24zQWdTbWlvTURzUm9LUHFHekg3NjBHdC1LVVc0b2NDdlNIZHZJMnZaZEY5VE13N2RFZVlpNmFhQ2NCRDFHX2VXUUUwby1qaHk3QTRwYms?oc=5",
+"company": "Wells Fargo",
+"sector": "Banking & finance",
+"market": "USA",
+"source": "Google News",
+"title": "SPECTRUM BRANDS HOLDINGS, INC. : WELLS FARGO CUTS TARGET PRICE TO $75 FROM $87 - Webull",
+"published": 1797539933
+},
+{
 "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZXp3ek9uZXdVbElkbW1wNHBiNU5MTklvLTRiTXcyM0w4WERSeUFyYzlkOUVXbkV1ZjRmZ1FIYW9HZ0RTcEw1bzVqUXFBX3EyeVV1Q1o4SE1tLTcxTnlIVG5zX181bXhxc3M4bnUxa0M4LXJ4U0pPbXZlay1ZRjRDSDZIck9GT3lYT1ZmRTRMZjdNTTY4dF9vS3luVlhhNXlMbnRZQmllWnpBS1FaZ1E?oc=5",
 "company": "Anthropic",
 "sector": "Technology / AI",
@@ -29326,6 +30487,15 @@
 "published": 1797537931
 },
 {
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZVNrc1pSNGp1NHBNM0ZfMzl1bkI0V3hmZ0kyRlU3UzdHWHhGZU1xLXRZaktnZnZXZkNTT3NKS3JDMXVzNDNWUTUzQmVyM3UwTG9MOWlUbTBkUHpEQlVzdzNwV0RpM0dZOHRJeVBiV19Pa3JyekRJNUJoTUpRVHJNRFZ1Slkxd0EyR01VYUVNcVA0dHhzUFR3R0VPckJvUmxYMVYwS1BNaDd1X3lsVHZoWU5mc3Q?oc=5",
+"company": "Amazon",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore | Amazon Web Services - Amazon Web Services",
+"published": 1797537931
+},
+{
 "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNnQ4ZEtPeW5QMDFCcjAwYTh2M0JLX3E1bzhyUEcwWFpvR1k5SnNTblVkNXU0aGxtcUpjSGFWUUxJcTRkVDltNjNOcllNT0pLaEI3c0o5TzI0aEFwVUZVZHNOaVh4b2Z3ZXpQaFFPUGFkVHRhLUVWM0R0TGRNbGtreklGSkhLY1VocTF5TS1zUWtCWFZWME1OcmpicG15Tk1KbHJtV2dzQmxVNElQNEZENFAtUTF2Q3pfTU93Q1A1Zw?oc=5",
 "company": "UnitedHealth Group",
 "sector": "Pharma & healthcare",
@@ -29486,6 +30656,15 @@
 "source": "Google News",
 "title": "Nvidia stock jumps 11% on cloud business model report as investors weigh Lutnick testimony, Micron earnings loom - Yahoo Finance",
 "published": 1797537112
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UNFNBN0xGanNFV0dtUTJOUmcySDctamlwbUowWUp1UXFBb1ROY0hXU3FHTzhzdzI0bUQ3NmN3cDd6LUFCamFadnpPd3ByU2Q2QVhKTlFTUXNwRmM?oc=5",
+"company": "OpenAI",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "Linea GT | OpenAI Showcase - OpenAI Developers",
+"published": 1797537095
 },
 {
 "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR2RjRWt1VElYOHRSaUthel94SzdKQ1VxMU1oZmNDczFzbVRSTzJyZmFGeFdGWW1ZY2FERC12cnRZY1pQQ0x4dXNFeXI5eHpEY2NWOHBDNzJhZnVmU2VDZHpKdWVzeVJMaWN4d1ZlNVV6dzFqdG03ZHRKRVpyV1ZTd29xX1hfSTNPZWtUcmNFWUJMRHJXMngyT1ZzdVJfdlhjOF9mZE5B?oc=5",
@@ -31063,6 +32242,15 @@
 "published": 1797530947
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSWtUc05MdGdDeks3Tm1XTjVXcE1JTkhxdENHc1lCTGlGQXJZbGJUNGUwdVdqVWhqaHBkMTk0WmU3a2xQQllmN29SUHBMbXpPUlVXaTNlWDJyWk5LX29rRjBZR091T012QzBjM3otZnRTdTlQLVRuZ0xGYVNEcEx3RjJva2R1NndRTGlZTVZuU3k4azhqR3VkS2txUEtPS1pzN2V1eFJSMEc?oc=5",
+"company": "OpenAI",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Company website",
+"title": "Why does ChatGPT say “Context window full” or “Chat memory full”? | OpenAI Help Center - OpenAI Help Center",
+"published": 1797530912
+},
+{
 "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVW5uZWcweGdKMFk5M1dtNVFzc1RiVnJTczItaG9URmRJUV9BMzZYR0ZCdzdDaGw5anJtYWRCR196U00wdEZDWU5hdklMbmxmbm83M0RtSFVEa1QwalFtX0VWU1FYNWREYnl1QllhbmhHQW5mTkt4RUYtMVdoTG51QXhuODZGTGluX3h6bXNGQkx3cGR2Q1BwU0IxV1FJVUd1d29RUg?oc=5",
 "company": "AbbVie",
 "sector": "Pharma & healthcare",
@@ -32395,6 +33583,15 @@
 "published": 1797526597
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT2NKbmtTV0FXRVl1Q05IcHRRSzFpMW1obFlMWGVJUVRLQmE1bzlXV0l5eXBZc1RmbjB1eW9JNjlBWnBhM3RGanpKS2E2WEhpRjFtMDRkTzRNRUJTbl9xR211cmFQQ1hic3JVYW5FQ19oYWI0Q1ZuZ3ZBRUE1NG0zdUFTR3NaVUw0dkhQejF3ZGZ2QkdMMU9uRzFLT3pDX3BncFJFd09Danc2M1JhcE5IRU9fd0xCaXlfM2c?oc=5",
+"company": "UnitedHealth Group",
+"sector": "Pharma & healthcare",
+"market": "USA",
+"source": "Google News",
+"title": "UnitedHealth's Earnings Growth Set to Accelerate in 2028, RBC Says - marketscreener.com",
+"published": 1797526589
+},
+{
 "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QZklyYzVhS1YwSlI2MU9tdnJSRjZYWWlIdHc4dUJGRlRLZ242TnpTRTNsUFBsMkhqWi1xcnh2QW9EeWs3SlNUb0pla205QmcwYUp3cDNYVmxwd0E0Q2hqb0M5d0trSzZjU0VMQXFHT19XNXlRQWlieDhlQQ?oc=5",
 "company": "Oracle",
 "sector": "Technology / AI",
@@ -32554,6 +33751,15 @@
 "market": "USA",
 "source": "Google News",
 "title": "AbbVie vs. Amgen: Which Pharma Giant Is a Steady Revenue Wiinner? (Dec 17, 2026) - www.sharewise.com",
+"published": 1797525602
+},
+{
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZWI2TGp0S1plaHRhM0IzMjFzMFpIdVlKWkFqamNhTlQ3T2g1eExHWUJ0aUFWM0VkNHNkU3BneERJbDZadDNremQzaGY5UTBMWFVMT1ptYl85bXJhcDB0cWhrNl9ORlR0cjFDY0pZRXpZRDB3cFVQVzFTTUJ4QjdzWG5ZTHdia2lvUmVpUVEyUUw3RUE?oc=5",
+"company": "AbbVie",
+"sector": "Pharma & healthcare",
+"market": "USA",
+"source": "Google News",
+"title": "AbbVie vs. Amgen: Which Pharma Giant Is a Steady Revenue Wiinner? - Yahoo Finance",
 "published": 1797525602
 },
 {
@@ -32737,6 +33943,15 @@
 "published": 1797525000
 },
 {
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM21HcGdlZzVvRVhFcHdDYndaSm9MeTFVbEZHNEhjd3JSbXJyNk9SeVowUk1VZWc4b0NjakF2ZVBvVXNmd2NFeUhkbHczRFE3T2s1c2o0QXBValZaZmhjSlpvV2xVb0xpOFU5UjZYeVB0ZWI0VXhJdGdzREhCQlZGTHl0ZXRJYy1QWVNiOVFDY1hnUQ?oc=5",
+"company": "Microsoft",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "Microsoft and NVIDIA are redefining where AI runs - VentureBeat",
+"published": 1797525000
+},
+{
 "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNU9LbGdBSE1rdmVtdUJqM011Z0VRcTRkTEpvLWZDYWJWNFRnMC0tUk10SzR6Ujgwb1NDZU9jVWYtTHRuaFFPQXp4WXJoMmRXdEdRT1pxS1UzNHNnUXU1T0V2ZUlLQ0R5SGNaYTk4d0F2ZjhoZW45bkR0QUpsNDBTajI2R090U1haWk9LSXMwVk9tZjdNcUd4VTJCZHVxdU9GUHFzMy1OLWhHSFB3aHoycThZODBlUnR4QmNkTS0xNG5SZVczOF9uamgwVkxYTlNwN0U2RGVvT2N3QlpDVFpONkpB?oc=5",
 "company": "Broadcom",
 "sector": "Technology / AI",
@@ -32762,6 +33977,15 @@
 "source": "Company website",
 "title": "Watch the teaser trailer for romantic comedy 'Blame it on Rome,' coming to Prime Video February 26 - About Amazon",
 "published": 1797524926
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JbERZTU1Vb0VpNGpUU19OblUzWU80VHFKTXVmaE9zbkE2YzB4NTBCRkR6bVRDcW9ieVBTakhORUd5ZTlpT3J5ajhlaWpxdVBoWWVzNTFYV0dJQnpMZVR6RTFaZTh6LU9Yd0lNV1JHS1czc3l4aUNRMEp3?oc=5",
+"company": "Persistent Systems",
+"sector": "Technology / AI",
+"market": "India",
+"source": "Google News",
+"title": "2026 Army-Navy Football Recap - armynavygame.com",
+"published": 1797524923
 },
 {
 "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQjFyRWl5OG5LOEt3RVBrM3JQOVc4eE5UeXRXVmp1LUV0NmVid0R5clZZT3pOaWlUZVBLNTVQRTNzYXF2RlQtTnBHSnhZRXFQUUVmMnkwcGZoTkJUbTNjM05JUEl6RDhJTHlvOGR3ZDJWcE8xLUhmRFZ0ZDVxWVBKUEc5S1dubnhoZjBmSXhKR081MXlHWU1pdkZENWowd1lQNVZMZ0tCUncwaFNSNVIxWFpnNmJBMWI1OHgza05Ob0lycUZUaG03MjdsRnA?oc=5",
@@ -33482,6 +34706,15 @@
 "source": "Google News",
 "title": "Alphabet Just Unleashed New Gemini Minis -- Here's What It Means for Its Enterprise AI Push - The Motley Fool",
 "published": 1797522301
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdGhwSk9nTGFIcTlGck5tay01dnNTd1UtQUdJYXBaUlJRQXNTTUJRY3BFOTY0SDFtVGNieklVT3JRdk1tdHFpYnpldWRYN2hROTY4Z09QWWdodkthRzREamtoSDBfTTNpelUzZ1NEbEc4anpoOXNlSHgwTWRTX2JUakxMZFhsSklW?oc=5",
+"company": "Microsoft",
+"sector": "Technology / AI",
+"market": "USA",
+"source": "Google News",
+"title": "Microsoft delivers fix for Windows 11 update fail – how to install it - ZDNET",
+"published": 1797522300
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTHROQlpKdWdHSVBsbFJvTnhJeGJOd2gtQ3AxWVNaanNlZW9zY3M5M0Itei1FU0huWXNfUlZhWTRxLTJUekowbml0Z295UXFnZWI1WEM2OE54UHkwX01DNjdzWXN2bXZvQzhUUU1UNGZxd2VFVGZNSkF0ZGF3QUh4aTZjdmtCUmExWG5Da0J4eEp0T1FSd0w2dU1fR2NYdXMydmFDVzBJRlQzc2pTclRPQ1VsSnROaGx1ZXlJQ1Y0dklIaFU?oc=5",
@@ -34832,1239 +36065,6 @@
 "source": "Company website",
 "title": "Global Director, Head of Laboratory Services - Johnson & Johnson Careers",
 "published": 1797517353
-},
-{
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ3M1NDNpaHk2a1pZMHNZMlhDUlFEbXJPODVkUGFobWNpR2ZlbUxyWmNNYUQzcDA3RVI2MkI0ZjVUcmdDVEljRHpUdUljdDFDNW5TVXJBRjg5UUp4SmJwemJjazVDN3FxOWxmTWF1R25NSXMwQzU4MDN4MjNsUDZZa1R1OG5WNGdRbXpiS1FnTVd4YTQ?oc=5",
-"company": "Johnson & Johnson",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Company website",
-"title": "Strategic Account Manager - Eastern Region, Dammam - Johnson & Johnson Careers",
-"published": 1797517341
-},
-{
-"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa2c1OG11cVl5elN5V3g3eDJLTUFOSnRQcWZzOElBMHFFWHVHNU0xd3JudHRwc2dkSFhNbDIzckw0OWk4N1lkemlMaGpId1RhTXFKUFVTSVdDcFVCMWFKaFkxSlVnVzM0X25nWjJWbWtMZG5VSjBNTGJ3cXhLVFJrd3FUdHg5cENSU19aVVp5LS0?oc=5",
-"company": "OpenAI",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Company website",
-"title": "Setting up a Business Agent in Ads Manager | OpenAI Help Center - OpenAI Help Center",
-"published": 1797517331
-},
-{
-"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOblhsUFMySGlBMVdtZnV5MUxPU1l2VmRYSXBhcU1DdmFQNy1vTVo3S0ZZdl9PVWdaM21URk10R3VFY2RDOS1LNUxHN00xYnctU1VoWnoxSHBzTkE2WWhmdTdtQjBmQlhNTXhydkZ0YzFpRWNFR0trQW1mNmh5bzNBMWZ3TG9uZDR1S0M5X0Y0azRKVDVsNGJselVJR2ZfVkI1U1NTZWhZRnFEaHAyYkRUWmpn?oc=5",
-"company": "Mastercard",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "What Is Mastercard Building That Could Lift The Stock? - Trefis",
-"published": 1797517281
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTnFQRlBGdTlMZW9Hb3dEdU40U25jbm9WSXQwZHY1dWV1TURCM2pWRkprNEVQTWZBS0EtUVRQQWxFUkRJU3V6M0JKUmd4bmEwd3hhcElOajNYbVozM2ZsSkVhaGtSUklPdWhYeUFsek1JcmpiRzlDX2FyQWZJX2d3YUpldUoyUUdN?oc=5",
-"company": "Visa",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Taiwan Requires Polio Vaccination for Certain Visa Applicants - Erickson Immigration Group",
-"published": 1797517250
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ2kxSm9nR3VfaWtLNXBaT1UxQy1ES29aMUFzQ1NIVjhtaHBTZlRsbGQ3VW5NUlB1U1hSMmR4a3FES2FhME05Z1lrN3gzWEJCcWN5RXR0VVN3YUxzM1F1SUkzYlFSOVdaVGhOaXFGanpXNGhTOGkxcFZPdDVUazd6ZmlNYXhWR2tnMFlR?oc=5",
-"company": "JPMorgan Chase",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Company website",
-"title": "JPMorganChase invests in Kentucky with planned moves in Louisville and Lexington - JPMorganChase",
-"published": 1797517235
-},
-{
-"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQnlQd2M2UkxJR1pmbTZXTDIyTmt4cEg0M19LU1VnX3FQcElsZk1iWGdZcksxem5tRWo0TWJqcG1yRnRhZEx6dXRHZTNOYUpaamVHeG5qc3V1ajRmQXJHbHdGaFZueTdKRkY4Z2J4Q1NpamM3aW5SbjM5VGFGcFI0Z0cyS1JhT3pPREVGUXZUYlZhZGRHNmhSUnpWcS10bmpuYThFbW9fZ2ZPQ2ZETzRzV2xUTXlzaTZqcWxqcm9KdVpNaVdO?oc=5",
-"company": "Goldman Sachs",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Money Matters: Goldman Sachs Forecasts Recession & Worst Airports of the Year - WKMG",
-"published": 1797517207
-},
-{
-"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tZFFwdFdSWGZMUE52TTNNdkhCcXc0TDNzYnV6MU5zMWh4N0xwVGdZd29FUG1WLTl0Z0EtVzJISlZYY2l3UTl4Q2FwcHFSSnpoTEZSdjhjaTFPb3U1ZlhSQ0NXWU44Yml4TDRzMFB1cw?oc=5",
-"company": "Apollo Hospitals",
-"sector": "Pharma & healthcare",
-"market": "India",
-"source": "Company website",
-"title": "Best Cardiology Hospital in India | Top Heart Care Hospital - Apollo Hospitals",
-"published": 1797516908
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ2JGaUdMVjE5X2hWUi1aTDR0UlRCTDZYUG1tOVdzUXY4dTQzam5CblJESDVLUDJZSHVHU1ViUkc3ZmZ1ZEJ6YlBsS2loUmtYNXJWVmRrNDNQTkVyUjFHbkR3V1Z5dGxNaG00d1NQNGRXZ0VoVTdValpBTndYMEE4UTltWHV0THl4dVJJdFVPODM0Yl9hMkJVWFRpaGxCeVUyWnFwbXhGaUVyQlBuc3hfN1lndmJkZ2dIWjRDT3ZPMGFjakRMejMzZzc5QWc2M01XWjJERjZBSl8wMEdzSlYxWlZ4ZDF0RzNlbXc?oc=5",
-"company": "Morgan Stanley",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Morgan Stanley maintains Firefly Aerospace at Equal-Weight, lowers price target to $26 from $37 - TradingView",
-"published": 1797516903
-},
-{
-"url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQVktPQVdraVlWd0d0dzdEN1BGLXdyTDBYWDhfY2ZyR19SVUNzTTVWN1oxRk9XTGZ1N042NzhQXzQxLWpMR0FlbGNUZXhWNTNMaTI1ZEg4Y2Nacnp1M3dWWW1Gc3ZaUFNMMTg0SkE1MUpMdFBjXzVmUTFISWFPREZJa1pKNE1IaW9yNUJCNEpFeUNmNFFlVFpKcTVBRDl0VFNRRFE0NTZxeERITHctaTBob0pXMjlnOXV2a2IwVTBLZHVLUE9oWDU5TlhNMUxubnN5UDRxM01HRm1wbmdtblY1TUNaX3kySm8ta1IxT1hyZzV4TGtNbjlobUlUVFBZbjB2UEs3S213b3BiUE9lMFpvWNIBlgJBVV95cUxNTW9WN3pYLXhMOHhBUVZQSmk2dlRIWHd4UFlwNmNWZzBMeUk1cHBWdjVOdHNrVkk4cERoSXdpdFFKdHA1RGNBajlNMkJ4WkVOMFNLcGV2ZXlZeHUyalMtdXNNTnRoQ1VsNUwzYU1lV0wyRlFTbWQ1NXpIQ0JNVjM1TDd4QmRSb3hQOVNBV2F1dHZtdUdhWlBzUkxXeDF5a1hIblBQYmJEcWg3bXRHVEZ6T2JqNndmMHNzU1Fneml2eFZYY0IxazhGTTRhU2ZmTzBBRzdmcFdxOTFaNEpYYU5qUlllQW1wQmdyaHM0UVpxNGZ5R1h2V2VtX09vbFFXbEhBSHFqNzNqa2VsdlV1MVQxX1p0RWVMQQ?oc=5",
-"company": "AbbVie",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "Global Alzheimer’s Platform Foundation Welcomes AbbVie to Bio-Hermes-002, Expanding Biomarker Study Partnership - The Manila Times",
-"published": 1797516876
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pRkRVVC1WMl9ITmVGaFhnbGxpSE5EaDFJMExZUU9UVXRLV1lDTGJRa3dfcWpDcDJRVnQ2QlRPZlUwWWZnV1lpdzlESGduLWgtTDFxZ21obUpvVXNmdThQeXhLQlJGUQ?oc=5",
-"company": "Citigroup",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Citigroup Inc (TRVC.SG) Seasonal returns chart - Yahoo Finance UK",
-"published": 1797516863
-},
-{
-"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOEV6ZGxpOE9TQXBHd0p0OVREckJYbmVKbzRCTlJ3bkphVEhrZ2hmSVRqZi1xdkYwM0pRMVFjeWp6bE1WYkg0alVXZzIyZXdtZW1BOFBLdEVkYlh6VHY3UkxFN2VuUnE2b1NScjNGOHIyUlJQTno0RkVUOVN4ZUVEMGVPQlctOHpaMUxIOVJGb1FCSHVhOThER1ZQMUc?oc=5",
-"company": "Wells Fargo",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Wells Fargo upgraded at J.P. Morgan, M&T Bank downgraded (WFC) - Seeking Alpha",
-"published": 1797516819
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT1FpTm1ZMjFrUWNsMzZPNElpeDBBQW9GQnBtY19LR19kNk9kYUxvanR5WjZlRV9Cc2FmcU9hUGJCQllSSkFSb0JXSVQtMGJ5TTdLelZDRnpVSlAyN1NDY3NTaTFsc1h2NWg5X1RwSHRLekJfTGZKWkNROVdocU5hWEYwaFZ5bUw0QmlXWkJObUVOMFNnYXJrVXgtOHg1VXdaTmdIdUhzbkVNblBDZlZ5OEdnb3FsbXQwb2c?oc=5",
-"company": "Goldman Sachs",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Money Matters: Goldman Sachs Forecasts Recession & States Sue Over AI - WKMG",
-"published": 1797516750
-},
-{
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU1ZWc3RUX1F4MFNJUjlBcFNwT3M0Sk95TEJjcWp5OVJsYXFLXzRYNWJZUWN6ZEpPVWNNeGkyNGFYVm5MZkRIanB1dTA3dDctSEM4RDRGVGZ4V0tXTmYzZXFMTlFlYXFibnJBb3FpT0ZOajdlamgyMHplZ1k5Ujd4VmhvQnZUM1NFQ1RZV18wNmZBYzNEOThXS0ZSRlVhSU9fR1hBSlRR?oc=5",
-"company": "Microsoft",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app - Ars Technica",
-"published": 1797516645
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbEx4alJuR2d1TnBZamlwaUp5cl9QUnJWQ1NvTjV2REZzMy1JSW0yNHBUVFdyRHdsT05NYXpXQkwzM3BEdUp1YzlkczJrb3c1eEd3b1E3OVk5UEx6UHIybk1nQWtCVm9oS1ppX3dzS0Z0MXFCVnVDQnVOdzluOU51MTlFSDRXdlpMeThnazVkMTlLNEFzN0JUQ2FhZ05EQkw0X0YzbWZLYWZ1WkFQeEc1R2hhU2hWdzY1Y3pjREY4MGJ0Vnc1OU90QVdld1Fkd25uSnQ4?oc=5",
-"company": "NVIDIA",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "Nvidia stock got cut in half — and the bond market saw it coming: Chart of the Day - Yahoo Finance",
-"published": 1797516634
-},
-{
-"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVF6NWlmUWhWMjJfRmh6TFlfQkMzYXBFUTlPek82eFc4eGZkdnBoUGVmSldScWlSczlQZk0zWW1lZktyVEdPZlhVTnVwbElieVdIT2RCTmdoX2dLSjNrZ2J2VUJVbmpVWE1Sb3dLT0kySXJpY29GN2ZvdXB6UkhVQkR3TlROQm1BZmV6NFEzNkJCWS1wRVBsQ0RpYw?oc=5",
-"company": "Pfizer",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "Pfizer Has Walked Off a Patent Cliff Before. Here’s What the Stock Did Last Time. - Yahoo Finance",
-"published": 1797516611
-},
-{
-"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObHhjYnRJVnNHcFNmeTZLY09GNWJsUXVWWTY2bDNnQ1hnMXg0X0prb1FWSWNhekphcFhyUmROTElRSmNiN2VlNTk4OUdZR0REN1NScjNyUkcwRDA1dVdtZFlZdDlqd0FGcncxaFl0Q3ZFX2FJNjd5ZkNSUzFlV2RGakVCUVNzeEQ3NUJ0a0VKMmRUU3VodkVYQXRtWWNTdF9GMDdVNTFUSEd3WXRZUTF5VXBBWWVsbjB4NVQ5ZGp2WQ?oc=5",
-"company": "Pfizer",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "Pfizer Has Walked Off a Patent Cliff Before. Here’s What the Stock Did Last Time. - 24/7 Wall St.",
-"published": 1797516600
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSXVNVnNNOEUtOU5HczRadXJsZ0JLNVM5RExWekthM1NlQnBMbDIwcmtNQmMweFRfMWY2NXZ4cm1nUHFGS3R1YU14QzVBZzA2WkxkQWY2RVc2WFZjcDJMaHFCNjdyRHNOYkp2TXktSkhGdktTMmFiOWFSMm10UWRTOWJHQTVCSktuVW42QmZlWER5Ny1aNkZWS0tRNVQwUERFT0RDcTBra0prRmlrM1drSVBySXlDcWN6dDlxZjVPN25BQWVpSDFnRWJzV0xWQzdlMFhQX09KOG03N3p0TVpndW5GNEtXczQ3cUx4NTNB?oc=5",
-"company": "Alphabet",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "Nebius vs. Alphabet: Why David Tepper Chased Neoclouds and Slashed Search - The Globe and Mail",
-"published": 1797516590
-},
-{
-"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMXFrSThvckdkMzVlZ2dPMGNDcWdhVWk1aDFpb1dFaE10NHRTbDE0WVNTbUh1QVhPT0U1REZuSnAzNnd4bTg2NmVCU3BDSXE2aEtWMzJEZC1uRkZ4YUwtSGR0R1NrVjJjb2NId1JyWDRudnRtalRsR0hVWTFSNnB4Q29DRFJrMnYwS0N5eE1Od2ZyY1hVNHFfMkxMYzJuUkVtUlIxT0xfanBTM3lpaEpzbEpuWUo5WFhGMFZET0RhQUxDcUVnZml1RlFKRjdMUDjSAdQBQVVfeXFMTi1peWYyWlpJTUZUMlN5Wm1hSG9VM2tXNnd2b3JtMTUxNG9zZXFYZHlKTC1qbEZ5VDNIcUk4M0VXNldVSEhETnhVWGYxZTdDUzhCMjZqcGdxcXBkMDdyckpvdFIySjhrcFljVGg3c1ZMLTZ0RWIxMC1rSEFYM2J6aGRqZWJjWjJLN1N4ZkpsOExSMlBMOUlsOEFhM1pTWkRaRjFuQ1BvSU5SQkJjbXBYekxITXRSajNiSVRjNkt5OExWbFRzeDhZUWZJOEpOdmRHU044MXI?oc=5",
-"company": "State Bank of India",
-"sector": "Banking & finance",
-"market": "India",
-"source": "Google News",
-"title": "Vijay Mallya case: SC stays HC order on closing loan recovery proceedings - Business Standard",
-"published": 1797516545
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVWhtczVMbTExV3l3YTZtUGVZVEhkeDdMcjhaVDJXNEEyeGczOS1BWFZseTJVVWlocldtSldjRngxMldsMWlUcVB3NFVYSmdyRDEzX1R4MnJTdFpadDBtcjRvQ0x3aC01ZkJ1T3dFeGVIdnRFb213d1JldWFSLXFfMFlzUFRBazRWb2xjZWRHdkxLNzNfTTE3QzJzOWFJSmdXZ2pvYm9tMVZjLXpoTDJkc1E3b2ZtMWhRd2tfUEdfamtTQV9KSFBsQlp1Vm0wcF9j0gHWAUFVX3lxTFBPWW5ieHIzazZrZGxZNDR4c2tUWEc1ZVE2dktiYUNCNXB3SDEtNVUwNU1SNnp1TDBkaVA4Ykc3M1JNLWppM3pUVzlLWk5FQzl0cGtnbFQwbjBmTEdQY0JDQlpQdE1CSXBsd203elVQVmhOMnJaeEFRejVBaXMwTmp3WVFqSHl2N2xQT0hUT2R3QzNjdTMwREhQRFJqelJkbEVVeFpETnJxRnNZV2NMWWY0V243S2ZsZmhZWlRTYTBTSldWS2FyT2NfRnJOSm42V3NxYU5JQmc?oc=5",
-"company": "Axis Bank",
-"sector": "Banking & finance",
-"market": "India",
-"source": "Google News",
-"title": "Rupee may weaken to 100 per dollar by December 2027: Axis Bank report - Business Standard",
-"published": 1797516540
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZ1FnUHZBZ0xBY05PMnRiWGR0RHZGR0p6T1RIRFBZM19DUjN0Z1hxSWRaUXQtbURSdWd1N2NPenVyQS1vRS1xaWZiVVJjX01pTnZwWXdyU0wzR1BtRV96UHNRcDZLN1hXcFVtelNZOXhKZzRzMUlrSGQzU05kbzhoVXNVVjFWclhPT0tQaUpnZHI2YXI0U1NoczZLSFN5bmJnVkRvTUVVRHdYbUdqRDNTZTZUWjllQjdLckVfVnpTVWJTWWJjWTVyT01QVXNaV3pINmVmM3o4SHB0Tk9IdEgyQXZR0gHiAUFVX3lxTE5nUWdQdkFnTEFjTk8ydGJYZHREdkZHSnpPVEhEUFkzX0NSM3RnWHFJZFpRdC1tRFJ1Z3U3Y096dXJBLW9FLXFpZmJVUmNfTWlOdnBZd3JTTDNHUG1FX3pQc1FwNks3WFdwVW16U1k5eEpnNHMxSWtIZDNTTmRvOGhVc1VWMVZyWE9PS1BpSmdkcjZhcjRTU2hzNktIU3luYmdWRG9NRVVEd1htR2pEM1NlNlRaOWVCN0tyRV9WelNVYlNZYmNZNXJPTVBVc1pXekg2ZWYzejhIcHROT0h0SDJBdlE?oc=5",
-"company": "Persistent Systems",
-"sector": "Technology / AI",
-"market": "India",
-"source": "Google News",
-"title": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan - The Economic Times",
-"published": 1797516540
-},
-{
-"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQzBESTRobWRHQXBzRHJVWUF2anBjVk96NUExdVh2b2RxU2FqSmxIX1ctQk9Dbm5jbFlZQ0FkUmpLM2ZVdVBwOEIwdXVOMFJ5VzdoMDFyaW5yMjNnaDNiWWFCamVkcmZPaElPQW8zZWZETnVuQW95NXZkd3VZcEJQMHY1RU1jSldkMVljckd3?oc=5",
-"company": "AbbVie",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "AbbVie stock stalls below resistance with consolidation likely: weekly analysis - Traders Union",
-"published": 1797516513
-},
-{
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TY0xxY2JjcmhOdFVZdmJxTXlwaExVbnA1RklQVDZwOEExMjdHSjhUa1pPOWYxMGVTN2N1dEhFRjdReHlYSWNrV29lSG1nUGZBV3Rja2ZLZFdTUU13OXd6Y0lUZHhLc1pLcGdCVFYxX0h1Qk1CT2c?oc=5",
-"company": "Mastercard",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Company website",
-"title": "Senior Accountant in Singapore, Singapore, 188537 | Finance at Mastercard - Mastercard",
-"published": 1797516486
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeFltV3pheW1kb0p2dWszU3Zyb0pXQlJWVHEyMGtDUTlaWE9NeUFiLWY4ZDF5endnM0hKOGlvaE83RVNUY1I0ZjFuWHBhLUtmcDcyRDZLYld5dGxXcGc4c0xmMFpTRnJBc1ZXZDllUTlZeWY3ZnhxSEp3RG03azAxYjBKRjBZRmFxLWc?oc=5",
-"company": "Infosys",
-"sector": "Technology / AI",
-"market": "India",
-"source": "Google News",
-"title": "Infosys Topaz & TITAN: AI-Led Systems Integration at Scale - Technology Magazine",
-"published": 1797516425
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uaktGRUN0WjdRcVA5bnRaMVVnMG4tdmRqdjdSRmJwOG5zSHZLSFFNRzFrZTRNaVVHSHRnTGdQOVlIV0NTaVYtU3d6T3JXT0NhZ2VRWEFxVmtwdw?oc=5",
-"company": "Microsoft",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Company website",
-"title": "smara - Microsoft Store",
-"published": 1797516384
-},
-{
-"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3VqNXBiVTIxR0tBQWExX3R3N1BkSXhLeWFVbmg0em5XTjN6cndGclVYYXFCQXlScF9WNXRlUkhSN0t6M29MenA2aFk0ZS1BcllLQVZrOVBkMlB3czdtN3V3aVM0NVNuNTcycGNUdWRObnY2b2QzQjQ3QXVhQ1hXenB1SnJWUlNReGh1QXB1QW9BUjRSRUdZakhKNmxKQ2c?oc=5",
-"company": "NVIDIA",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "Lutnick to face tough questions as Nvidia scandal threatens Trump’s second term agenda - NBC News",
-"published": 1797516300
-},
-{
-"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONGQ3SVd6enY5N1FpZVBsSWo3bjl5cTFfcjRWUVdYM3kyVG9qQS1DemxXT2s4TXRwU1RJLThPUk1faXQxeVVHUzZXYWQ0NC1VQWFmNDlkcXVIS3lrcEtVQUxQRzRiWjJJWWNvcDRBR0dTTE03UEJLLVRULUNiZEozSzl6ell3WW1XVjNOcnFfSEFqY2RQMkJ3UTJYSlBuQQ?oc=5",
-"company": "Johnson & Johnson",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "The Escalator: Capricor Therapeutics, Johnson & Johnson, GSK and more - Medical Marketing and Media",
-"published": 1797516295
-},
-{
-"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQclF6dWhfWkZhMkdPeFRWd2p5aEZOWDV2cmhsSkJUXzk0cG9kRksxTWdxWERSaEJIM1FQa19zWUFzbVhHRFZoZTAtYUVxUk01UG54eTQzeVJjM1FYa0FPYUFQcUdVRlhXc1hDLXBSWmRjaTRwMzVRalZkZVRHdDN0VmFTUWNZakVPeWtfOEo4SVRQdXZDX1NFbXY0dm9TQWFW?oc=5",
-"company": "AbbVie",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Company website",
-"title": "Associate Director, Enterprise Field Tools job in Mettawa, IL - AbbVie",
-"published": 1797516277
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV3MzdjUxZ3R0cjhVWWloTzdILUxKYWNZYXpfQUEzMUhacFloWmtiNWxIOWJwSU1LOWgyRlc5Y2xTV2tRbnFSb0FDR2hDZGhOMnk5N0NNRlZtTTI0RU1fTHBOT3FxeGFBdEE2WXQwNTE0TUROZG40WkhXVlpydGJjY2Y2Sjc1a0hvTXoyTzlqV3dHQ2x4SUJFanJ6b0t3bHN5YXlsaE55T0FVUmY4eHJQdGVVdDAwVld4?oc=5",
-"company": "Johnson & Johnson",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "CytoDyn names ex-Johnson & Johnson executive to its board - StreetInsider",
-"published": 1797516263
-},
-{
-"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYmJRNElTZGdrMjdZaFBWRDdqRDdvOFBmVWNoaGF4ZklWZXhzaVdvQmdHWWprM2l6TFdPdHFFeW1sd3doMF9Nbk9JbU5DRy1nUkJwVDFTQlZ3ZmVfVHRwZm9iNWhPR19ocmQ1TThwZjFndFNuX05wSEVRYzVKcklDcGQ4UnN0U2k1UU9reGE5VQ?oc=5",
-"company": "AbbVie",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "FDA Approval for VENCLEXTA issued to ABBVIE - Quantisnow",
-"published": 1797516257
-},
-{
-"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN3R6YnNhUjhyTlhCemZkekQtSTBuSFN4eWQ1am9QNUVxUWFLT0o3MS1pbzBQbThLYTRrYjE2dnp2Umg4SGlvMlRiRnFUTTFtQTVaQU52UnFZMEY2a2stbTAxSExGenFvN1RpX0hUdGljeG4ySERaZ0hlZUdENmNoVDdUYVNESU5kcGJmSlQ5eFU4Zm0yLTlMRHg1bW8?oc=5",
-"company": "Infosys",
-"sector": "Technology / AI",
-"market": "India",
-"source": "Company website",
-"title": "Compare Smarter with InfosysVersus Bot - Infosys",
-"published": 1797516205
-},
-{
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeWE1RTVjUVVEaU9nWnBfVXN2MkRsMXp5RTVlUDVVNE5FdXVnaG52RjFGMDkyc0VQc0xsZHV5QlRIWmZzR3ZuSWk3UnZQU1ZMbjFoOXk5dmpmTlJCMDU1dGw2WDMyN0tuQjBuQW9JRktxT2FnVW53MG85RVN3cWJkY00weEx2cFRDeXl4Uml0VE1vdw?oc=5",
-"company": "Meta Platforms",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "Meta Platforms, Inc. (META) options chain - Yahoo Finance UK",
-"published": 1797516135
-},
-{
-"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQV93RzdLZEE5T0V0Z0JveDdTSVJ3U3Z1bkdmZlNNcW1sWm9kRkZhcWx5NlozUWVaV1pjamtKdUwxczYxMzdNa3A0aDBfcUV0WTM2WDcwZG1hQnUzUHRxMkxDcTBnWTZKMkN0eVk2cURDZTJ1amhfWGVlNXFFLVROTGJva3FUWnlEemZyWXFTSnVHMUNET0dBSENobWdhUQ?oc=5",
-"company": "AMD",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "AMD Stock Is Gaining Thursday: What's Going On? - Benzinga",
-"published": 1797516127
-},
-{
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRGhlNEpqNTRuc1FXMGVKVmFmQ2gtSkhJd0hFY2Y0SWNyX1JIeGxxM3VvSzVjby0zZ3JtaFE4UGZBT2ZoY3g1SFhPNkkybXg4MjJsTDA5TmF1V2dxLU1nR3BCRVVNbEx0cWVYdGtwR2s1czZyQWdEMEwyQ0oxcm4wR3B2dDA?oc=5",
-"company": "HCL Technologies",
-"sector": "Technology / AI",
-"market": "India",
-"source": "Company website",
-"title": "Engineer (Tools & Automation) Job Details - HCL Careers",
-"published": 1797516126
-},
-{
-"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1dtRkpzdU9YeGJBOG9NTkNyQ2htNk9RbXNBQUk0b2FjV3BuWFlIMGFZNDh5OVE3QkVLRk92ZmRPTzZSa1ltTU8zRF9wNkE4WnU5U2hRcU9POVhNQUJUMWVqOEV4X1NaX2dvMEdKaDVZYVBiYjQwdEl0a0p5SFpWUGdYdFNFNWN4SkpLUHJoNGd4dmtyc0RpbdIBngFBVV95cUxQS2N4RmltUGp6QlFLWWdwMHVheGdPOWpTaTNGajhrSlZENFRGcTRRUXU3cmFVV2pNZ2JVM1djSTVNWk5NcERMQm9TTkZtaF9CT3ZEM05Ba0xEMHNMdnl4dVBiR0Q4ZjlhcHItY21pRUtGTjhGWTluMzdHN0YzUzNXTEZWU2NYcDZYa1B4ZWIxVjBCeS1OeTV4aFA1NjJ2UQ?oc=5",
-"company": "Visa",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Ukraine and the EU extend agreement on transport visa-free regime - GMK Center",
-"published": 1797516126
-},
-{
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qdzBkd0V2VmRrM2psRFJHbDNMTUQ0VmduRVl1N0hrX3lkUUl5UDVkbWFWZURFZURfM01ESXFTLTNkWjhCb0xwa2JfU0NIenp4QVhJMnA2MGU3Wkl4MURZWTgwNlhKdngtUHBnb3poREE0TWNW?oc=5",
-"company": "Amazon",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Company website",
-"title": "Fire TV tops 500 creators and podcasts, adding Nick DiGiovanni, The Royalty Family, and Alan Becker - About Amazon",
-"published": 1797516013
-},
-{
-"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaHk2bVRfLVM0V24tRm1TY09zZW40aFVWRGN3RlJXQmttVno0TGIxSVFkd0NBbm1IZExkNlZ5UlYtM3V1VF9FSGlpR1FtXzdBVV90RUQ1LVc2dG1zUzlwc29jNl8weXZIanZMTGJDWHZOaHdUVGFkdHhfOE9uS184YmpjWlpOQW1TdllZMHRBaUUtQlJKZGZj?oc=5",
-"company": "Intel",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "Former AMD and Intel Data Center Leader Joins EnCharge AI as Chief Business Officer - Yahoo Finance",
-"published": 1797516000
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSEtYV1VGUmJNRWpPdU1WM0JWVW5uc0wzQWQzNzRiT2cwWWQxLVdNOU9QSUlyWFVfb3BXT0VEaXV5U3Y4YldYTlBxcUZwcmJsSlFJU1FCazJUQVluTDQ2R1pxZDBNVzdBRXNBZnIyMUhVbXFxSjdwZ2k4N3owNVdPV2JoZEsxV2drOTYwNVNFS25OM3JLVGNoR3NnR3o0SHh1czJVUHZlU0twMFJEOWxCRWRaOTI0NWNpRzdWaWtOd2xGVlE?oc=5",
-"company": "Morgan Stanley",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Morgan Stanley (MS) Makes Preferred Equity Investment in Colovore - TradingView",
-"published": 1797516000
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTVNOY2lMd1AwNXdNMEFMVVg5aktOZHdOOWU3OEFVaGlBWGZ6akJiU1pxaGJ0Q0xVUXRyYjBHclBmaFFHX2VrNjRBWlpyVFRiM2ZEM3MyRE9qVFlPdldNd1RJRmhrNnpScXE0OExDWDJzSGx5UUs0Z3NvODhjRUJYUGo1ME53LVpicHhDVGVlcFBBNTNZbXRkeDdfSmF1Mk8yS2VYaDd3dXJXY2QzZGFnZHllZkhmWlJNQTc4YXB5cUhwaGlHM24xemtMWnFWUWFLenpleTE3a09xak5DRGE4dGtB?oc=5",
-"company": "Morgan Stanley",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Company website",
-"title": "MSIP Invests in Data Center Owner and Developer Colovore - Morgan Stanley",
-"published": 1797516000
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWFQySXFvdV9XYnlhVVlKUG9mTlZyU3lWSnB5Vnp2cUtrM0Y3cE1ieXU4bXN6dWwyaVNETjM2aFVTbjA2OUkyMTczeUlMYnJDUXVhaDVQOXZFRV9TT1V1b201RTZrQm14MW1yTGs0VE9uTVZiMkRXRHRsdFdPSzlBenRuajZLUnV0YWxIQzFzVWJlc3NodkpxYllfM0VtdG52WDcxMG5xSVk?oc=5",
-"company": "AbbVie",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "Novartis, AbbVie’s cause-driven cancer ads stuck the landing in 2026: report - Fierce Pharma",
-"published": 1797516000
-},
-{
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONWNkTWxJS3ZkNEEzNGN5UkNTa3dQUzlKbkE3VmpyM0Zncm1BdGluRE93aEsxTHI0Q1AwaENSdnBUbmp4MktRZnVobmVQeGlyQzJ3UUhPTC1kdmNaLXNtS2JvRHNYYzNZZUoxSFFmRG1FcFRYcmpsVTk5MzlLM1p5Ymk2Szk1VDQ0ajdNMDhUMGVZNlE?oc=5",
-"company": "Merck",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "Moderna & Merck Gain as Bladder Vaccine Clears Bar - TradingPedia",
-"published": 1797515980
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaDVFRXE1NmdZaGhfTG1KRGowQ1JjM3RVbExWamNQRzJxYk4tV2F3bHJOWW52S2c0RFlFaVhWU3dTNFhydzdxSlY4NDRfM2phak9pTkRReTZSM0tzRXEycmczbUdMTW91QU9PcFhSdFh3WHkxcXpfS0prSnR6cm5BcUJRNlZTMHJQcGRXRTB3dnVSd0l3aC1mN20tNmtHZGhUclhhUGZWakZhSERmbXRqdXhqYlhxM3NqeVYtTzhXTVdzYzBQRWJCY0ZxTlBtVFdrd2xEUEtZU01Ea0tPQ192SWRZaTZrSUU?oc=5",
-"company": "Axis Bank",
-"sector": "Banking & finance",
-"market": "India",
-"source": "Google News",
-"title": "Axis Bank sees rupee at 100 against dollar by Dec 2027, expects another 50-bps rate hike in FY28 - TradingView",
-"published": 1797515972
-},
-{
-"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMU1XNkNXTDNmbmR5cGxmM194UXhRd09ETzMtSUs0TzFrbUhVNlVEcWp1T3R3Rm5Wa0p4ZlMtU3NqWjlaRTUzck5fOUJrVVAxVERvVTU0Vmh3TlZJaWRMUWxaMWNVMGI1SEczVGJKSk1QRDBpaWliRVhjVzc1VDJKVlppeDg1X3NrSlAwbnk1Y016ZnhzZElzbFlMa1lVRHBLR21Wcw?oc=5",
-"company": "Wells Fargo",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Thursday’s Biggest Dividend Stock Calls From Wall Street: Microsoft, Wells Fargo, Devon Energy and More - Yahoo Finance",
-"published": 1797515953
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSVNPVlVmbGVOOEh2OURVdjBZY0hyN2ZzcnF6emZHaEdIUEcwQU1QRmNMM1EtZWlFaGxmc0txRzNNSllHeTdnd3lEYnBRNDIwZVVQaFVkVGkyckxoMW9qTE5qX2NVWnVRV3E0aVh2RklzS19hM1BfWExwOXFWblRMLXR5RWpHUktVbUtGQzViZ0tYYTRESzA0TXUyZ3RJdjhMdW5FRWkydmF1QzFvZS01bzZqR1VFTldXaUxVU0p3TWVxU05ibU9hcVMxd0tqYzBwRnlwd3lRTXp1NGZnVDJZeTFn?oc=5",
-"company": "Johnson & Johnson",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "CytoDyn Appoints Former Johnson & Johnson Senior Executive Seth Fischer to Board - TradingView",
-"published": 1797515926
-},
-{
-"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOG1jRnBuMjR6MGxJdHJkblJqb0V0VFFNdkMxWk5hX3d5YXNLZ0JGNlVqc3NPWHdTVjFYbEg4am04aTk4aTk2d3Y0ZDFoMDBjOHJmNEJiOWUyMDh3R0UzUDFLZ2J0Ukt5b0JVLXdGYmZlNnJ2bHV2YU9kbzJ0b1ZqYjh5elFLRjBNOGdxX0FSRG5mN2piU2VSR3dB?oc=5",
-"company": "Wells Fargo",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Wells Fargo cuts Micron price target 39% ahead of earnings - Yahoo Finance",
-"published": 1797515926
-},
-{
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CZnhDSXhmc2ItcUkxM0JFNE85NDdVWGRyaTQtRG9BelVsSVVub0ZROEpiMnpOd0o0UlIyb3VYUVhYM0ZEcjFfUjJPbGgxaS1mdklnNWNjLU1wSHg3TGtDb1lHVUd1R0kyU0E0X21ONms3bWpCNHl0dGVFVUJrZw?oc=5",
-"company": "Wipro",
-"sector": "Technology / AI",
-"market": "India",
-"source": "Company website",
-"title": "Job Title: Developer Fullstack MERN - AI - L1 - Wipro Careers",
-"published": 1797515926
-},
-{
-"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOE5MQUI5UU9uelNPbXJPbTBlSE5FT3BuZllrbjNSRjVUZDBkem14VUxLUlRPbnBJRmxDRUNZRWFfdUdlVVRtZk8yRHd2bmJjTjJNZ3M5aEFPWEt4dl9MUVNFcHkzTXIwWllRbnNSaXBJSmpoVXNXaElVZ3lmcTZMZ3p3QU5XZzg?oc=5",
-"company": "HCL Technologies",
-"sector": "Technology / AI",
-"market": "India",
-"source": "Google News",
-"title": "Social Worth Technologies Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-"published": 1797515766
-},
-{
-"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSV9rV3FaYlBQR0plVlBiVnJic2RPclBJb0dxVUZtSVlSVkVZWGtHaUZMX1JZcmxOQnlVX1dhZTd3WndodHBicUN0VHB2cnpPVFNjUXpndWYwRWdVYXJxZVRja0pvQXBGNFZuUlFoMm9xU1FsMnU2SkRMaWpDWjhvemY3MHFGRXJ3b3IyTll3?oc=5",
-"company": "Merck",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "Merck and Moderna's INTerpath‑005 bladder cancer trial meets criteria for program expansion - Mugglehead Investment Magazine",
-"published": 1797515739
-},
-{
-"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOclRLbnVWaFBWUmkydExiMVhiMFlSb3hlNlpfczV2QXNwR3lrVDVmNnF6LW1SVlhkN0NPa1dFcEpQVlAyWkU1Ry1ZWjVCQ05vTHFWeC1MbVBOOGduQlJ2dXZNRDd0RWFDaWgzODA5VGhzUUo1aDRHeXFEN1VwV3Z2UVRtczlJeDgtaVRSVW4zcEVzVllMajdvZXRDdmhUZHAy?oc=5",
-"company": "Broadcom",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Company website",
-"title": "Default TLS Enforcement in ESP Workstation 11.3 Build 118 | ESP Workload Automation - Broadcom Community",
-"published": 1797515593
-},
-{
-"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ2dUVDdkNHpvZ1hwSmxrRGtZR000WnRtNktyMnlaRlVFb3k0UnhLbllOSWtCcGdUTWV4dDhZSDNURkVBbGxyRXdWVU1XYUp5OTZQXzVXVlc4NkVRRGQ5NWNfUi1HVU94UWZqcE9rQXdlT0hnQWNrZmR0WDU1aXJ1V3d0OXpra3pqUWtEak1n?oc=5",
-"company": "Merck",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "Merck and Moderna see potential for personalized mRNA vaccine beyond melanoma - AllSci",
-"published": 1797515592
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWlJtTWQtMEVHTVBxSWVTMUpHejB4NWc4akxYdmZ6MzlYZG9JRXhKVG5lb00zSm95TEpaTmtsdkJHbHdHa014MlR0Q0tjYTZ1WS1ibnlrbmg5VHNlbV9PRnlLV05uSTBqRDQ5SWV0R0tMQll5YlhIdzNCa1JXdmNKaEdvTEZyOHBSX20zRWE4T09NUUpDWUxWSkhKUGFBNjZMWjc3cVp5RXRacmR5QnFOb1pNRm9RZ0pha2ZZbEZCZnBnTGUtdVlkaW16VVI2b0dLRFRuRXhBZWw2NjJFQWxRVHFFX0RRd0FiT2FwbG9peXVqS29ETGfSAfsBQVVfeXFMT2U5V2JlbVF2MDluaFY4clJ2ZzJiREJRRnhFaEc5SDhSX3BXaF9PdzdYU3cwNnhwVmE2WFRmeUF0YS1VWW4xWG9NVjgyVzd3dkFpeFgzNWxXS3E3bWtBWlRITG5xUjk1UmtNMlVyOU15b3Q4UHZ2Mlhuck1kTnc4RHdTZHRqQlMxVVhEdUpRRUlkWWMtTnVBWWs2YWZtd0VWZnhyYy1BOU9BVHYxb2FFTmVwRUtxSllpd3pDQm9HWHJNVU9SVUhwa1VLamJNcURXQUtnazh4bE13Y01DcmsyRzBrcHBTbkFmS1VrNGtNVGxEOTZPcUJaenM1b3c?oc=5",
-"company": "Axis Bank",
-"sector": "Banking & finance",
-"market": "India",
-"source": "Google News",
-"title": "India's FY28 growth seen at 7.2%; inflation, global rate risks may prompt another 50 bps hike: Axis Bank - cfo.economictimes.indiatimes.com",
-"published": 1797515484
-},
-{
-"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSTJjaHBjM3pGS0xuOEhfYTlJSjBTWDRkaEh1LXVlczZabEN2Zzgwb1doMUJXSENEV1ZQMXJYYW9ZaHVWQWRHakhUdUtjRmpZalgzcjZQVFZzaktUeTNVcVFQTW80UXpPUHFDSklkWVFRQThraFoybjNDWC1MMVhhTklhQkxwamZ4dDFOZWxjcjVnMXBRMTRac3Q5THhDMnJGSktkU3llclFmSmFyY0FQdGJ0bjBwSGZkNG1IT0NR?oc=5",
-"company": "Citigroup",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Company website",
-"title": "SCHEDULE 8 FORM OF TRANSFER CERTIFICATE BANQUE DE DÉVELOPPEMENT DES ÉTATS DE L'AFRIQUE CENTRALE USD [•] 9.625% Notes TRANSFE - Citigroup",
-"published": 1797515346
-},
-{
-"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQanVpTW55QTdjaUduY3FtM25fZnkxc3dQdlVnZHE3cnI1NGFNMVl0djlXYzl3UGFWRzVibHZsZXBmeGRzR2JzNy1la2tZck5IdEZ0dk00YnJHNVltT0xTaWxJUlRSakhXcmZMbmRnS05BN205bmRLUUpsS0RSSnhwRHVLZk15MUxHNEVIaXU5bDR6QjBoTWx6Nw?oc=5",
-"company": "Axis Bank",
-"sector": "Banking & finance",
-"market": "India",
-"source": "Google News",
-"title": "Rupee May Hit 100 Against Dollar by December 2027: Axis Bank - India Business Trade",
-"published": 1797515308
-},
-{
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOUZCcmJrcGgxZGlSaVFxSC11dklUTllmR1JnRGtXbVpwLXBneGV0QVRBYkJJQzZ5dGVCbkZ1YjlmZ2p4dmwzZXNWVXRYTWhSaldwQ3FTYUxGUVlLamNSNE1SaGU1YUQwTUQ2U0ZSS1dZR0JTUEdXQ2QzeXIwRDFMU3U4OGR2c0h0d0J5S3NLc3FlRWRUUVBINm93RVI3YzhYWTJWNFpB?oc=5",
-"company": "Bank of America",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Company website",
-"title": "Job ID:26046245 - Software Engineer III - GBS IND - Chennai, India - Bank of America",
-"published": 1797515303
-},
-{
-"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcGRiVzdjSmIza3ZOSWE0M2lBY2hza0lxdy1HNGQwRDk0QXE1QVEtOUxUVTlmVzRSbzBTNzQtRUhDUk1SbjhRdHU4bzFFYVczMlB4NUtPckJESXpqaGV0SkxxQkg4Nm91dFFjMV9mVVc3R1d2QmdxSVoyX0dseW8xemFtcXo4OHVINVpoZVZNWTBydW1MTXp6Y1hKQ293dm5uQnRJOGxCTXhxRmk5TEszOFY1bU1aUGRuZzJOSE9n?oc=5",
-"company": "Wells Fargo",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Micron downgraded at Wells Fargo on limited upside potential; AMD, Broadcom top picks (MU) - Seeking Alpha",
-"published": 1797515278
-},
-{
-"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcGRiVzdjSmIza3ZOSWE0M2lBY2hza0lxdy1HNGQwRDk0QXE1QVEtOUxUVTlmVzRSbzBTNzQtRUhDUk1SbjhRdHU4bzFFYVczMlB4NUtPckJESXpqaGV0SkxxQkg4Nm91dFFjMV9mVVc3R1d2QmdxSVoyX0dseW8xemFtcXo4OHVINVpoZVZNWTBydW1MTXp6Y1hKQ293dm5uQnRJOGxCTXhxRmk5TEszOFY1bU1aUGRuZzJOSE9n?oc=5",
-"company": "AMD",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "Micron downgraded at Wells Fargo on limited upside potential; AMD, Broadcom top picks (MU) - Seeking Alpha",
-"published": 1797515278
-},
-{
-"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYXNzTVpBWlNZSFZBUVV0MDZFaTJWTlZpRzRmeTRmYThhaGhMNXRjSlA3b2dlLWVldXZsTjNQdjhjVlpSNEtUSmxxaHk4cktjUlR1VElBXzlaekxnRklnSzZseV9ObmpxWGR6TVROMTMwbHVnRWVRR1NpOWVEcDlZNHZURzNSTmNqOFQzRi05TF9FX1A2VElxRXhMNDVRM1FiVmEzRFozYUlnZmstODJRblJ0QXVLUQ?oc=5",
-"company": "Alphabet",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "Nebius vs. Alphabet: Why David Tepper Chased Neoclouds and Slashed Search - 24/7 Wall St.",
-"published": 1797514980
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sazU2YW00VHg1X1A1dEs4a1NBTFdycF95OUUwb3RNcDVxVE9wTWJUQnZfbzVYRW5hanZJcm8wUVBoQnRlUjFSZlJhYldNNkUtVEZBSmNHTHFJMlozOU5mQXVPbGExbXRscE9mWjNMSHJnX2dCWkxBdEVBNXBZdVU?oc=5",
-"company": "AbbVie",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "AbbVie Inc.: Buy by SVB Leerink LLC (Nov 2, 2026) - www.sharewise.com",
-"published": 1797514928
-},
-{
-"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVkVyc3duRmxxa3p2b1VtSVlNMFZtTk9naHFrbkdXTGtkalo2aWt2bXVoenFVLWZvcVJNSWtDOV96RVpQbWxXOTdNY1VRZFN2ei0zY25MLTVZaER1ZWs2Uy11dEtKa0N1VWx4bXcyaHZaWi1VY0hoOHpVMDg5enlOU2VkTTR6QXViZWM5TndZdFhERU1hQ0tIWEZCOHJidUk?oc=5",
-"company": "Wells Fargo",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Wells Fargo & Co. lowered price targets for ten U.S.-listed semiconductor companies, stating that while chip stocks may continue their medium-term rebound, visibility into 2028 remains limited. - Moomoo",
-"published": 1797514916
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaG9GWVNFRnFEaFhxX3VzLTVvaExiTEltRFZEY1JxYzFoaGdweWxzRWFBZWNvRDQ5MHFqSXVPdnhyd2M4YVRrRjg2RV85QlB3dVdWOFF4c1gwMkhLNVFIQkMtT1dueFk0NnM1cmo5S0R5Xy1WNkxrU2tfVW52SHAzUEpNTmJ0bldTUnc?oc=5",
-"company": "Johnson & Johnson",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Company website",
-"title": "Analyst Customer Service (Contract), Seoul - Johnson & Johnson Careers",
-"published": 1797514865
-},
-{
-"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QdXpJUms1eWtSYTNqRjNQbUVxZWJKUjdqemFFZ1pIaGk2M2phbXIzNWdfTnFlWVpFR19neEpobzVhXzVQVFM4LTBuUGxJbVI4UFlTQlJhV2pOQk91cUZBWk9GZEZFMlFSVkpBUQ?oc=5",
-"company": "HCL Technologies",
-"sector": "Technology / AI",
-"market": "India",
-"source": "Company website",
-"title": "Campus-Trainee Job Details - HCL Careers",
-"published": 1797514832
-},
-{
-"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcHVHLXdsakRzaHVPMW5IWEJTX2tPNTdrUnFPckNIV0pBd3VqMHJCdDZ2LXFySUhlVnB0REFqMERRZnlSQTVuNjM0UFltVUc5NTFydUlZVXloTllBZk1kMHNKTFN5OVlTLUtBNWxpRGt0d2pRNUp4MV9TX19nT1lOYjFoUHN1UGpRUTJHWDlfMXFDYTV6b05JSG9TbUdvdENnR0xPelNqRklSeldOTVNHN3F3?oc=5",
-"company": "Merck",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "Merck, Moderna hail ‘encouraging step’ in mRNA vaccine’s expansion to bladder cancer - Fierce Biotech",
-"published": 1797514800
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnpqeWNLSm1VYUl4R254TVByamFHRmNfSGd1cFNNZnFZeDRVZ3BVZXNxQ0pKdC00d0lnOUdzX2w1dnJPbURDM2VHckRseE9COVhmNnU1V2F5dTB4VEtNaW9BSnVoRmFtYWpoYnBnaUVZZXZzR0dGeXNmcXoycUJCcW91OTIzUHlIeW5Z?oc=5",
-"company": "HCL Technologies",
-"sector": "Technology / AI",
-"market": "India",
-"source": "Company website",
-"title": "Senior Site Reliability Engineer Lead Job Details - HCL Careers",
-"published": 1797514755
-},
-{
-"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nOTBPZEluTFdyYU5iWXFRc3lXQ3RodWJ6YVhINVVENjZua2k3Y2w1eV9FMmIzdEFNQnJtUEZYZGp5NXVzVGpGdnBOamJEZkZxWU9kTVBjai1EOFpvZXU3TUNLOERHMDlYZU1iaVAxX1I?oc=5",
-"company": "NVIDIA",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Company website",
-"title": "NVIDIA Quantum-2 Firmware Release Notes v31.2016.2170 LTS (2025 LTS U4) - NVIDIA",
-"published": 1797514669
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOVlpMVFHbno1eVZDRGRfU09PRmpwTjItOVlQQW8xSTdHU1hyYU5BMzJJd1F6d0g4bHFmdnBUSExHei0xTkFhclBtVTBTT0xnWjNVRml3VVRNUy02NnJhdEloLUFxUUlDQWdmb3MyOGZwQkQzLUQwMG1IbmVacUkzc25yTWEwdUdsSmdhSmhrWVBucTQxRXRfWnRtRExsNlRfOHJJZk03dHY5eHJZUU9jcjlXMVZUU0RyLXA1a2NQQXpkNFVSQVl6cEx3ZzRLZDZPWUgwTG5Md0JPTGVW?oc=5",
-"company": "NVIDIA",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings - Yahoo Finance",
-"published": 1797514606
-},
-{
-"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMHdmOFd6TGd1TFloRGpQZVF0UFZlaVlRZ1hZSzNENHBxbTZSSnc5U2N4M1VaeU5Kc2JFajJWem1hcS0wNFlQbkF3cktOV1g3TVdCVlNUcl9INUVGN0pDNlo3b1J0U0ZQZzUtbDlSVHR5ejhHODJ4QjVZV3FJelRyOWV4S1BFeDNQNENpbWhCV0hiMnltd1Jsa2wtdE45ejhGYnQ4aFBvTXdrQlhRUUNN?oc=5",
-"company": "Mastercard",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Company website",
-"title": "Manager, Digital Assets Sales & Commercialization, North America - Mastercard",
-"published": 1797514600
-},
-{
-"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORTdjQzJaVXNWcWw1YjlaSl9PWXA1QkREOUFaYU8wcklWVjVncmczVkdWRm5PQmJ4ZUV1N3pNODZtMEdkQmVRLTJWZjVWR3BBdEM0ZE1VbWVSZHNKUC1KS1pSM05DOUtQZWRPSkZWQmZXU1hWUjNIYzVIOHZMMzRUR1RydVQzOEdUY2lZS09XMTdPd0tw?oc=5",
-"company": "Merck",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "Moderna and Merck say mid-stage bladder cancer vaccine trial results encouraging, shares jump - Yahoo",
-"published": 1797514466
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ2FqeXp1MW9MQjlPRVJzTzgwdlNWTWxub05lOURDOTg1Z3dJclF0eURUMGRTSTNUaTdBQktsZHlfMzlJblhsMWItZ2JwaXIwa3JHNTFmVW1mV2RWOWhzTXRDSUtUcFhEVkotOVMxazJ4cW55YXFyRTlCTUpnWkdvS0RlZWM2Z1N6M2Y5aWxYRWhHREZKbEtTLWtHWlpxdlVJQUxudmtWYmx4NEFZRjFNTWZLem5uSmpw?oc=5",
-"company": "Merck",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "Merck (MRK) And Moderna (MRNA) Report No New Safety Signals In Positive Phase 2 Cancer Trial - Nasdaq",
-"published": 1797514380
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeWxSVVdjYUxOb1M5VzhpOTBHZkpfa1YtT19XdHpVZmNwNGx1VEppN3JMOW1pZ2dLZlA5bG9IbUpBNTBxY2hYNC1xN3FuM182SXJYaWF4QVhYZWpuMTlicVhvUEZ0aGREMHRUNE5GOERhc1drSUJxdzd6UEw4NmRqbzlic3RnRlFfV3piSDRER3RnNExHYzdNMjhObTIyYUItLXFLT1o3YzhNblZwNC1uV2l3bl9IOEJ2cnlHdWZCOTJ2Ni1PNXEwS3JJczVwVGFFSkJHR3BWZFg3Z1gzckd1OFRKWQ?oc=5",
-"company": "Citigroup",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Citigroup downgrades Viper Energy to Neutral from Buy, lowers price target to $40 from $52 - TradingView",
-"published": 1797514323
-},
-{
-"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaGQxTTdYeTdLVWd0NExqSUtEY3o3VEpXS1AxdFo0bHlZWTQzWEJDSWU2OFVlYmw4d3RyS0IwV1NNWktoYTNSTDBpcVY2ZnpnelE1Q3Y5Y3dGSFVqSGpGbGh0QUhkVDluUENxRTVxTjlWbFNwOEF5T25USjRUcFluSVVnQzhzN2l3OE1yRmFWWHBLbFE1MzdfUHhDWEpJdXJEdl8yY0tQRHNFODRGMGZ2dnFtNXc?oc=5",
-"company": "Wells Fargo",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Wells Fargo cuts Micron price target 39% ahead of earnings - Investing.com",
-"published": 1797514283
-},
-{
-"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPak5BalFOVEFMc2JlUkpYMk1YWTVJWmhfY1Q4WklVSWJaS1lmLUw3MjZMMUtVMURlNFlpZFRkS3hLUVJVUldBalhFT0d4WVNHUnRjRUh1WUZlT05tSVdsN0s5V2JHSnd1anROREV1ZTR6dGl5ejRXZjA1NExual9RSU1WNUZwWDJFQWRUNzJDR3NTbkR1QzBPR3hQQ3p5NmVQbXA3bHJwRlVjakF0NllJVXNnVkZBOXZTWkt5NjJuSQ?oc=5",
-"company": "Morgan Stanley",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Morgan Stanley Maintains Manhattan Associates(MANH.US) With Buy Rating, Maintains Target Price $310 - Moomoo",
-"published": 1797514260
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTkZ2UXE1eWJvay1TVy1jY3Q0OHRtREFNUnd4RlRFWThkYlVnMlJoTDRWUGVidXlaS3k5dEtXRXBOM3Z3TWFGYTdvaHZ0aW1KUjRnM2ZLMHNGRjRBMTNTWWpTRVpfOHJIWFMwVXA5bUF3a0lfVEJVM0lOQ3hjSzlWN3UxZi1lMFZXc1RWNkstcXVsMkV5cXpHRXk0UENLcGp4NG1kdXBHLTE5Wmk3elRqUTNkS2IyRXJ2eWNYWUFzRjdsWUp0aEs4UTd1TkRVYjNtSC1Gc0R4a2dheVBKMVJoT1Q5U2VuTDdC?oc=5",
-"company": "Citigroup",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Citigroup downgrades Northern Oil & Gas to Neutral from Buy, lowers price target to $21 from $30 - TradingView",
-"published": 1797514256
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVnZ0R2Q3NWhqb3RlM1lEMU5VSjlDamFBV1ZIaG9hQnZKX2NCSUVuVFFKU3NxWlRsU1gyazhlYk14NHh2U3VNUjR4XzA2REhiMlJsV1JYdWh0NEtkaWNwVnlOaXE0TTdHRTdkY1piUVYxRThnMy1qbDctR2U2c3pJOVY0V0FaVjIyZEVKYnNCZm82VU90RGtFQkZwaGUxYUh3NDhpcVM3OWdHS01xM29UVjBncWZlQXhGZUxKMFFjS2JLZlFQeFBoMWtUQkFZdGVfSldNT1RRYUEwR2kyTzQ4NlVYb9IB6AFBVV95cUxNb2FtLVdKUWRRV2ZWSkliY2pRX3RHbndsVXJmdXJqQmlOU1VwczhUblkxYVBLZm5nZ3RxNkpvaVdrU2Foc2F5aHdOLUl5OEVEV3dsdmg4R1RhOTBmYUlBM1B1VkdhdXNzcF9uME5QRS1VZFZIZE9oVnRWQTNfLUdEQ21HcFlBVUhRZ1RfWDJHRE0tMXdISmJtZ1NwQWktVUMtQzFUcUlfUmI0SEtVUFZUYWFZYmxQamFDNWJjTXFNV1dCdGJoSmcxZmRnTW5FZWYzRmVvd3lldnVPQm16YlhBN25CMDNBY21a?oc=5",
-"company": "State Bank of India",
-"sector": "Banking & finance",
-"market": "India",
-"source": "Google News",
-"title": "Sensex snaps 3-day slide on buying in healthcare, bank stocks, optimism over EU trade deal - bfsi.economictimes.indiatimes.com",
-"published": 1797514225
-},
-{
-"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWmowd2lfcVRoN3dYME5ydENucTRUXzhPZVptN09PZ0Y5Ml9YNEQ5OXpVcFhqNVFWQ1QtMHpGakpwMVdDOHdtSHZzRTF1WUFRMl82TzhvYUd2eklNa1I4M1BXcXk0NktfOGY0MjlPMGd4NDFtR0l5T2ZVSWp2RVU0eDloVm1VeURNc0JMR3Vn?oc=5",
-"company": "Tata Consultancy Services",
-"sector": "Technology / AI",
-"market": "India",
-"source": "Company website",
-"title": "TCS Cloud Foundation Navigator - Tata Consultancy Services",
-"published": 1797514216
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQN2xNb1pGak1qR0stZlVPUDdQY2hhUWVrQW5TcjNkLUZNSnBVbEdJRmdsSXprZUlUWXVNWW5GV1pXclVVOE9heUFXaGUtR0pxMy1JaG00T1RPTGF6elNfeHRXc3N3NjlqUERxWHBfUW9HdG5pSTk1ZHUzWFBtTWFIVFNzdHF1SFRNUWMtaUJuVVp3ZnpDeHZBSGk2MnAteDBQUG5obmxtcXprUGdCWTZBY2xnU2FvNjktUzkwcGRvYkVzRGxDNTJmOHlUSUtiT0QwcV8xSUtOdnpkbnlqbTB3b2dIb184OXFSMVE?oc=5",
-"company": "Citigroup",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Citigroup downgrades Matador Resources to Neutral from Buy, lowers price target to $46 from $66 - TradingView",
-"published": 1797514208
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdlNER1o3ODctd2h1S0pXWEh4SHhmcGNvRjVZWnNzZk9ibUJuRUFNS2Q4cjZqVVEwbDRlRVpnMF9tUndkMnJvejNTdEttZlJqQk9FQWhYTmZ1UUQ4Nk9Lbmk1cW1WVE9IYzJmWHVXMWZTVHZMazlzczQ3djdiNENxbEZPRGYzaXVRMEFldnNSaEx3ZFZlUUd5MTFkRGR4dnBBS3c?oc=5",
-"company": "Johnson & Johnson",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "CytoDyn Appoints Former Johnson & Johnson Senior Executive Seth H.Z. Fischer to Board of Directors - Yahoo Finance",
-"published": 1797514200
-},
-{
-"url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTlY5Y21WTnBtNWxPS3c5UWhvRjFZRVMzcVJxdGpjOVJwSV82VzZXcmZwZHpjZDlYcHBmbjVKaC1LUzdYUC13cUc5eUdOVENvVnUxMXF0bE5zVGVPeGtySVIyRWh3Q1BsWEtGVG5UbGgzQnVVMm5rZVVWU3RYMnZXSFJIR1AtcC0wNXp4Q3o0RTB1am5jNkVPZ0lhVzhjdTludWV2OFd2X0JMYXpENHZLM3VtVG9VNkx0X3NzWGV5bFFNTXhodk4xdmlqaUxfcllVM052RGR5R21BaXYxaDhxeS1ENGxCb1RZQ1ZpYUNNNm93SHF5LVVNTzBIMHBqOEZy?oc=5",
-"company": "Johnson & Johnson",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "CytoDyn Appoints Former Johnson & Johnson Senior Executive Seth H.Z. Fischer to Board of Directors - GlobeNewswire",
-"published": 1797514200
-},
-{
-"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGFFTFFjTk1KcnZBQjNINEdfSndvMmgxUXA1dFR3ZHRiVmJQUVpMWnJsNGZQN1RmWnRleG51WWZtZkpheFo1V001eFNOZmtmY1hPVGFpd3BoUDBScnhYUkNHOTd5MXY2Q21XQThOWTBZTmZuZ05TQnR6ak1uNWhRMUpNSkx0ZGNwTXhQYU1zZDZMeHFPdll3WlIxMTdpMklROTFJWXg2S1RyRDFsS2NEVi1ndWFwTW56ZHRfMUxn?oc=5",
-"company": "Johnson & Johnson",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "CytoDyn Names Former J&J Executive Fischer to Board - StockTitan",
-"published": 1797514200
-},
-{
-"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaG1NSGF6TlYxdkFOMEVHTHR6SlB0UnRZVkxrcnVtOEZOQ3paVFQ1TkQzRXNHTXEzcXo4WVNpUFFqcTRubEpPRFJDLXZYZGlxZ2c5cXNpOTJUQWZDOWxLNmJSaWpCS1NnNmd3d2RZYmlOT1lMVWtfT1Byc0ZZVHEzbkRCUjFfVzJEbVkzM0ZnQmFaVjF3Tkplbm5n?oc=5",
-"company": "Broadcom",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "NVIDIA and Broadcom: two AI growth stocks compared - Yahoo Finance",
-"published": 1797514152
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTRpZnFXQkRKdFRpWTRleGV3MGRFUWdRU1dqbWp5UXNUTkdtUkNIX0NfWG1qN0RUQS1QTmZibkJJV2pPTXRrVGFnM1F6RFNJOEs5bXIydXYwSi1QLVRXQ0I5NEVveElZQ21XeHBnUUpWZE8xT2VXVjB5MEVkbE9HTG5ZdWZ4S0JDYkJ0ck1jelVlLUozRjhoQnpqY2kxbXlSX1NF?oc=5",
-"company": "Wells Fargo",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Here are Thursday's biggest analyst calls: Nvidia, SpaceX, Wells Fargo, Microsoft, Oracle, Cava, & more - CNBC",
-"published": 1797514116
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwbkxKSEliOFJTbXdNN3kzS3pWNkRraVRIRU1YQVppYzdZdENRTU8tNzBvbi0zNkVIUjhHbHQzODMxLUxBTlluOXFpS0VSYjl0MDFadFdkVmI?oc=5",
-"company": "Eli Lilly",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "Eli Lilly's Latest Clinical Win Is Surprisingly Good News for Pfizer - Webull",
-"published": 1797514087
-},
-{
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSTRiMGdzV0puc19MdEQ0eE9QcFdnS19NZVkzZDlxaXRNZzNLenVIVnJuRUJLNk1wd0xscmRiUEhXSzIyRlZDTEFGUkx3cUhLWEM5cTRJNVhpUmdSdFFGYXY5ZjVLX3BpYkJZcUpIVW83LXNMMmZra1BlbDd2bkN2NW9HbGQ1QQ?oc=5",
-"company": "Amgen",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Company website",
-"title": "Stage Regulatory Affairs - Amgen Careers",
-"published": 1797514054
-},
-{
-"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkWnhLOUZHVExMaTRteFU3ajN5cFZfRXhlQ0dmOEQ0bDYtLVRqek5sY3hYU1F5UzU4WllnaVk2Yk5PcTFTeGo1RU9neXdvQjFISUl1V190dnpWLTdmdVlZNlJ1UTJBb0hmWmhxQ3IzcEpDYnZJaTFGMHdrYw?oc=5",
-"company": "Mastercard",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Company website",
-"title": "Senior Data Scientist in Gurgaon, India, 122002 | AI & Data at Mastercard - Mastercard",
-"published": 1797514043
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMEpYa3NUTU5RLVdrWUpHTlRfYlNaSlJSdDVTM25fSnJqV0V2NGhYSWx3c09mVUdpZTZjcXNQdVpQZmlkU1RsNG5Jb1V1Z3U0M2dvY2pOWm5YWmxBVThNalhhV0N0NTVLNXhyT1k0UnVDdnYyUF9sazJMVmZ3QkhXZ2ZFeGZCZnhKbDREOGdKX2RQckFYUTdSNTlBYWNHTmZmbVE?oc=5",
-"company": "Pfizer",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "The Compounding Effect: How AI Is Changing the Pace of Discovery - Pfizer",
-"published": 1797514024
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOU1d2MjdjV0Q1MzRMbUN6WExjS2ExZnd3aDdmMVR4TDBRQUIzbEtQMGdGZk9GVUhOMUo3WE5Ya3FzZDFEc244QmFOOTJoSEdSd3M0Q0xVWW9GOWpTTEtGczFybFItVkp6ckp5eWVubi1KSmg2R2FkLWZqTVZobzF2OGNkZEdaNzRDb2JZMkMwb0txMjB3aWNLWDNaaDJGZ0hwRzkyOGZOVjZXVG9TWHZKNVR2c1V4cHZ5dmZVYmFJZWdjSFVyejR3NEgyeUh5TDBuUXRZWHFGYjhvQnFDbGVpZTJSQWxfLXZxa3hZV0xn?oc=5",
-"company": "Citigroup",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Citigroup downgrades Diamondback Energy to Neutral from Buy, lowers price target to $180 from $220 - TradingView",
-"published": 1797514010
-},
-{
-"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTm9mdHJiUEFnRWpjNlpFbkRWSzMteV9VN2ZfS1ZiNndqUC1kRXkzLWVDSE5udlcxNEJwbC1yYmFBR3JPVnJjWks5ZGlsbU16c09heXl0Um1RSW96MXQ4WjNoRGJUNFUwQVo0X2tjUVpveFp3VUJwZVlTMFhRekRuRmh5eWIyTGhSSUl5ZDFHQjlCYUxHYlB2QXNWRDZCdHRfZVZOb1NFbw?oc=5",
-"company": "Oracle",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "OCI GoldenGate Announces AI Data Catalog for Iceberg Lakehouses - Oracle Blogs",
-"published": 1797513993
-},
-{
-"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObXN4bmZEQk5YMm9JV2FHYUNzejQxckpiUHVrSmtwa1FoN053aXY2VlE4bk9HZnBNZGJ0NGFQQjVmeHZ2OEwyRURJUnplcEVHS2FEdTdjOTNsVWM5SlhXTVpBT3UyS2Y2RjRzbnhucHR2YS1wMXJ2SVFHZllhcUI3V3VGUnotVldaWUZGSWZWMnBPNWRUdmxwcUNvWkEzckx5Wm1hYnB4cUJSWmZoUUE?oc=5",
-"company": "Broadcom",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "Broadcom: The Dependable, Disciplined, No Drama AI Company Lands SpaceX - Seeking Alpha",
-"published": 1797513984
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZk5fNS1XMk1mWDVPTExQZ2JUZEhDbUtXUWRTOEZJZFZrUHB5RXR4LUk5RWwwaUdCRmhWb01vb3ZORm1YT0xXcTBia1J5eTVuUDk4ckRNWEdfMHJsNTlhTG45cEJxaEZreDFNVzF6eXlQUDRCdXVkYjhFR2lLTjZadGx0c1BuSFRRVXJHcXB2Sk96V1Z0REgzaWFEMFFOWkFUTllnbkNWNzM?oc=5",
-"company": "Visa",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Autonomous Research Adjusts Visa Price Target to $450 From $454 - Moomoo",
-"published": 1797513867
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcTRiWDJmWlFQZ2FFYTdLMzNTLVZhb3ZUZzV2NUcwOWtFMnUxUmh5dC1raHhSaHJ1WHdRbDU1d3hxNjZoWjdjREJYZmxYT0JlMEQwWURXamN1TzhCVFg5VWR2QXlGeEc4ZndYSlo5T0lOMl9MUHlCQkY4VGp6dHhqSkFBVGpJTWticFE?oc=5",
-"company": "Johnson & Johnson",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Company website",
-"title": "Senior Product Manager - Biosurgery, Mumbai - Johnson & Johnson Careers",
-"published": 1797513864
-},
-{
-"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTlSTnVNdHYwRV9IeUUwa0NaZzY3MHNYektsNG1yUHp5b0JxZE03SzRJQ2kxMWpSOGZGb2R3RHZteXlZcVhiZFJmbXZ3UVlJUzkzS0FJMkQ1X2R4Y2V1dDAybWppXzFPRnRXTWN0bnhZV1hienZQVWRNM3piTnNNY1VGUUM5Ym82UWs1VHQ4NkVzZnlBcGpN?oc=5",
-"company": "Johnson & Johnson",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Company website",
-"title": "Site Aseptic and Contamination Control Lead, Gent - Johnson & Johnson Careers",
-"published": 1797513864
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbUNSNTFPc3hoc1ZDVjl0Mlk3WWMwVlVFRHdoOFlPQkVjMmNRZlhYVGZEUVIyVzJjTE9hWUtSS3pLemJGUmFPamxKUWItUEZxaFliUEIxc1p0cG9vZ3Fzai05RUl1Ul90UE1wYzVUd0lONUNjSkNueE9aQVJGRDVJMmQzekgyLWNKMWVOaUo5RE05WUFCM1lJR1JuUUtjSy15cUE0SXl6X2ZKWERhUUw1ZkI3d0RIdlNyN1U5X1JmZ25yTjMtNjB6dNIB1gFBVV95cUxPLTlfSkhUaE1pWjJQX0ZXQURJRFRyeWJyU0ZldnVFTlVQWGZ5S2JfMW53YjJmQ3FDMzlaakZwZW9fUkFRY3pYMVhCd2NYVXpQY1hILWV1dTVONUY1VjV1RlIzbjRPTnZwVFZVdmN5UHpGQTVjTFhnaWhXMjVGSXZZUzRXbm9QZzFnalFWWTh4Q29XTTV1bEZvcy1WYi14UkwtQUcxazBmWGQzakoxMURVMWktNDR4dWl6SzlzeS02UHVRMDlSbEdfbDVTUmJGNTVUN1JRQWZn?oc=5",
-"company": "Axis Bank",
-"sector": "Banking & finance",
-"market": "India",
-"source": "Google News",
-"title": "Axis Bank sees rupee at 100 against dollar by Dec 2027, expects another 50 bps rate hike in FY28 - The Pioneer",
-"published": 1797513843
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNblRvNmw4Q2JjN3NqaFlzRjFqVTJyVFVuaU44NmFzQks0VzIyZngtM0RHN1pvZjhZV3J3ZHc3c2xnT1NmYzZnNEV0dkQxMlZpYXNKTTNRcy1IcUpjNGhvS3hVeThuYjM2SG1JbGxuWW9Cbng5WnJJTjdrWmNpbnpqVFdudjM1SzZxclctNm44Q3RlOGRfdEpkeUVuS2hyQzVxOVl4N1p0N1NMeGE5VEFvTTcwMl9NM0dBeXhaSGt0Z0o2ZDhWTEZtMWdGaUVPQmItaE5uaThn?oc=5",
-"company": "UnitedHealth Group",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "UnitedHealth restructures Optum Rx into standalone unit amid PBM scrutiny - Insurance Business",
-"published": 1797513753
-},
-{
-"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRUdiRGxkZ1VobWRQYndZNjJMVnZUVVZocEN1MjBTakVTdUpjV0FYYXptSFZmMjRuUTdlWGJyb3ljWlZyV0h2YnctZ1R5VjJIUGlBSWlLZXdpUWswczNPNGtvSHVJQkNPRkFHM2tnUmhKVXhlR0VKNjhxaE4tcGF6TVFkWDBLQ2g2SlAyYklBQWViY0gyWHV2blFldEVCcmhFTUNDRnRRUXdGcU91Skdr?oc=5",
-"company": "Wells Fargo",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Today's Analyst Rating | Wells Fargo Downgrades Micron Technology to Hold, Mizuho Securities Cuts Its Price Target Cut on Palantir to $230 - Moomoo",
-"published": 1797513748
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV1cxS203SzhqaEhyNHdIbmgwUlNQdmZmWUpja0RualBOTHFHU0NId205X2xMdkUwY3RoaXpPei1HRVBBeFBUNUVwN1dVTi1oMHpCQl9lVzlkSzZNYnFCMXN1OExZUFZHaDN3T01wN29nMEgwTTVYSHIxemR6cF9NNXpGREFHT01nTElhcElDel9uQmMyU2E1R0FQUGtzamlCWHYwQnA0Y1l5YTBUUTV6Z3NTd2sxdWUtVm5jcGc1ZURoM1ZEX2NEYUhwbE1paDVUbW4ySld3?oc=5",
-"company": "Persistent Systems",
-"sector": "Technology / AI",
-"market": "India",
-"source": "Google News",
-"title": "Bloodbreaker: Labyrinth of the Witch Coming to Switch 2 and Switch in July 2027 | Nintendo Switch 2 News - NintendoReporters",
-"published": 1797513707
-},
-{
-"url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQalBwMk5iX1diM09fNUNfVm1tZTJndFAzMDRsY3E3Vk9BTVFjU01lZ2U4aEJzNmdZWngxMXdWOG9TRmQ2UVJNV0M3bzJkQzNBaFNDZkNMR0J5ZnA0VkNQZHY2UjliYkdFdlM1azdBQnJId0tGbkRxYTVVY1MyWmJkTy15WGQ4RHI4ZlhIbWFkdDBLbkhJSURud0ZYZ1BjRHlLLWFaS3o1aV9VUEx4SmdQTmVseGhpaEhXSHNLMzlEaW1UZGRLZmpIZV9YRDlpSGFHVTlJUXVUNFBMVjFCV1Rmc3N6bWhYXzVPcmh0RUJCaFRlRHpxcjFNV1p5UUROX1E4QmJhaTVjdzlmM3NNc3lMems1eWd3clJsYjNRUlA2VdIBpwJBVV95cUxPLXVMMldxem9EZ0N3SFlVaE0ybkpheGZxZTJYUXRTWlc4aEZfMzhYRzk4b21MSjBjM2pmLXdKQ050MVlqNV9wNEJJYzZlRm01bG1ZNkFZTWFuc2xMR2MyQmZmcDgxMC1CX3U3c2w1MXlkd0hZVTh4X0RXRHhrSGRMV1EwY1ZwRGp0azdJZ0lpSXhmQ201clBKTVB1c2xRU083bFpic0Vrbmd4TWVXLVBXTFFJOXJNSTJyaE1ZSEZlRXA2Z3o3V2poQ2ZLX0Mwbjh2dmpjRW94Q0FnY2loNzRzaXI2aFpvVHNkcDU0S1RWeU5xajhENllNY1VOMVlOMHdCV0Q2WjJkNElsT0JqMVgxNTZ5UE9uRDI5eWkxQjBuQUNsMkVhbWU0?oc=5",
-"company": "Wipro",
-"sector": "Technology / AI",
-"market": "India",
-"source": "Google News",
-"title": "Stock Market Highlights: Sensex Ends Flat, Nifty At 25,660; Trent, ITC Gain, Infosys, Wipro Drag - NDTV Profit",
-"published": 1797513686
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZGdMM2JjMHpMTlhJdlBreHA5aWR5dmg2S2lRakVxMHVrdkI5Sl9ldENqMm1qS1RGUGVUM3Y2RjZBeF84RGtXdzR6ZTR5bmtuYnFodGM1ZHZLcDFhZTBVTnZxSERrbnJsY2lwMkZWU2VtcFFTZndqUlpOS3dROFhGOEdjVnlGSTJ2UFlkd2VZQ2x2Uk1lVWF5dEZ0MVRHd0xLREkwMW41X3c3WUFlVUNpalR6dEhrZ0lzbXVsSlpjRVBZUVk2LWVaeVp5bVY2MWcxSm9GeGFfYkhXV2xPc0lETE5FRmFvdjdyc0pJbmxXLTkzTXhOQTJXUmVmdDBQZHPSAYYCQVVfeXFMT3p1bVhJbEZmQXV2Q1lsZV9hcXZZMlUwQ29RNVI5ck85R1I0bjRrQXVIYWJ1dUJNZS1TdEY5VU1jN1V0WTdQb2FZSlBibVNHQnpDSVlNSGU4ODNNZkRuS3UzWlBJTXhQRnRhcHdHRmE1SFE4Ny1VemxHMk1GRzl1SWJjODh4WmFMUkpXQm95OGIybTAwd3BXZURBUEN3OVdESUpZN3poOFlYN3o0ZDZfajIzeXp0TktyX1V4d0hYbktLZ29XeHg5TVdpZnRUd1I4RGxWSzd5ejJILWk2bm5rUTFycGtfeWljckFfd3ZaMVI2eVlrZmg2V211VEtDYnB3d0QtVzJHdw?oc=5",
-"company": "Axis Bank",
-"sector": "Banking & finance",
-"market": "India",
-"source": "Google News",
-"title": "Axis Bank sees rupee at 100 against dollar by Dec 2027, expects another 50-bps rate hike in FY28 - BusinessLine",
-"published": 1797513642
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zSGJRZVkwMmNncW03ajBBaXZJUEhNaVlQS0xYZTQxekR2SVVFejhZQ1YxMXRKbDFJTy1kclpzR3NaZUhDRXNKS28zeVlqTDByMTRlTjJyREhsTDBtY1BkdlpCeTMwZHpGd2VqWE1jblBxUExnN3NNMkd3?oc=5",
-"company": "Eli Lilly",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Company website",
-"title": "Data Engineering Lead in Indianapolis, Indiana - Lilly Careers",
-"published": 1797513616
-},
-{
-"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY1kxVndJTXctckUyMVNiWXhJcWQ2SUdKQ21qY3hRcWQyQ3JYa3E5X1ptV2JhMDFWV0FJNWVpb2ZoYXpZMmRFN0RMeGo5d3ZGNFYyaVRwdnVMbm5Bdm8ydWF1VUl5bmpVdGlzX1pua1N6Y0dETFRrM2p4WkY2NzJmX2s5d1BYSTVMbXJFSC1iQmZWTEZfd0U0X3EzbjYzSzZpMDdSWk9ZeVpWZmdtLTNWanA0UU9DVVFRaThSdGhFY3ZTaENyZnc?oc=5",
-"company": "AMD",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "TensorWave’s 457 MW OpenAI Deal: Building the AMD AI Factory - Data Center Frontier",
-"published": 1797513569
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcThQZHREN2w4ZWpnNkx1SXJPRmtGdktRWk1sd2gzX0pSZFZGV2JWMFZFMmRreEE4SVZ3M3NmcWpLd0VYcUxtNVBUVmhGeWs5dkdSU2JnbjQ0TnRSZ0lzVjRKUVFUOHFwN0o1czM4UXkxZ015RURSN3BxdVhHMXZFLU9uVVZkdVFTbm5NZldpcTBRNklPc1FReTR5M1ZNMnltM1JiWlBGdmZJb01xclMwV09YN2ZWdFp1R1I2X3d2SUVUZ9IBwgFBVV95cUxNcThQZHREN2w4ZWpnNkx1SXJPRmtGdktRWk1sd2gzX0pSZFZGV2JWMFZFMmRreEE4SVZ3M3NmcWpLd0VYcUxtNVBUVmhGeWs5dkdSU2JnbjQ0TnRSZ0lzVjRKUVFUOHFwN0o1czM4UXkxZ015RURSN3BxdVhHMXZFLU9uVVZkdVFTbm5NZldpcTBRNklPc1FReTR5M1ZNMnltM1JiWlBGdmZJb01xclMwV09YN2ZWdFp1R1I2X3d2SUVUZw?oc=5",
-"company": "Persistent Systems",
-"sector": "Technology / AI",
-"market": "India",
-"source": "Google News",
-"title": "Poland's Orlen hit by cyberattack, halts gas trading - The Economic Times",
-"published": 1797513480
-},
-{
-"url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPRVUyX3pCWG5DODVWTzBVS0xHV1NlZlZvbE9BUS12VmJLMDFGODcyVVlqMS1FNmFsUmpGWWlsN0VndXNrUGVhZUFrNzRfT0oyRHZpczZPVFFUdE1KbklfekJ1ektyMVhwLThJVzlFai12ay1tSHU4blJiaDEwTXBXLS1UV0trVlJHMjE2MXc4bk5na1libWNrS3pxc0M4UTdnRzc2OTFTNDFFblhweUgxYVktRDh1ZUpDcGlPZkRnd05rRGpvUXItSElvWEhrTHIwS0NlQlpMTE82azVaNzhuN015dmJzMlBpRzF3aWxKZXlkVkpWSjhSSFlIUndjaVNIY2VrdGxjRmpIMFlD0gGSAkFVX3lxTE5aeW1SSXY3Tl9ZclBQY2RDOUEwTWlVUzVZbDh0RGtWbFV0T3NaTnNIak0td3hHeFNEZW90RElPWkN3R1dVTHdZUnNIZEJXMDk4VGEzX1MyQkNNQ3dWN1pvMDloQU9CdUREVzMzNnZCZHRFVTVMV01XWmtHZTA4S1lYYkVTNFlON1lHekZfT3dFQVN6QjRkdXA5ZFZ2RkFhMG5WQ1JIOWNHeTRUbFlnaURiRHloWTQxV0tXaDFBOVd5VWxQajNQYXAwOVlFQUlkbF8xX0hlZ3ZwNWNhT0tFaTRtT1VjOFZjdElOSjZweFhMXzVDOEJZMlNKb3F5WDB3ZHI2RlYyeTNYU0F0SjViZVFuNUE?oc=5",
-"company": "HDFC Bank",
-"sector": "Banking & finance",
-"market": "India",
-"source": "Google News",
-"title": "Planning to open a fixed deposit? Compare revised rates for general and senior citizens at SBI, HDFC Bank & Indian Bank - Livemint",
-"published": 1797513478
-},
-{
-"url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPRVUyX3pCWG5DODVWTzBVS0xHV1NlZlZvbE9BUS12VmJLMDFGODcyVVlqMS1FNmFsUmpGWWlsN0VndXNrUGVhZUFrNzRfT0oyRHZpczZPVFFUdE1KbklfekJ1ektyMVhwLThJVzlFai12ay1tSHU4blJiaDEwTXBXLS1UV0trVlJHMjE2MXc4bk5na1libWNrS3pxc0M4UTdnRzc2OTFTNDFFblhweUgxYVktRDh1ZUpDcGlPZkRnd05rRGpvUXItSElvWEhrTHIwS0NlQlpMTE82azVaNzhuN015dmJzMlBpRzF3aWxKZXlkVkpWSjhSSFlIUndjaVNIY2VrdGxjRmpIMFlD0gGSAkFVX3lxTE5aeW1SSXY3Tl9ZclBQY2RDOUEwTWlVUzVZbDh0RGtWbFV0T3NaTnNIak0td3hHeFNEZW90RElPWkN3R1dVTHdZUnNIZEJXMDk4VGEzX1MyQkNNQ3dWN1pvMDloQU9CdUREVzMzNnZCZHRFVTVMV01XWmtHZTA4S1lYYkVTNFlON1lHekZfT3dFQVN6QjRkdXA5ZFZ2RkFhMG5WQ1JIOWNHeTRUbFlnaURiRHloWTQxV0tXaDFBOVd5VWxQajNQYXAwOVlFQUlkbF8xX0hlZ3ZwNWNhT0tFaTRtT1VjOFZjdElOSjZweFhMXzVDOEJZMlNKb3F5WDB3ZHI2RlYyeTNYU0F0SjViZVFuNUE?oc=5",
-"company": "ICICI Bank",
-"sector": "Banking & finance",
-"market": "India",
-"source": "Google News",
-"title": "Planning to open a fixed deposit? Compare revised rates for general and senior citizens at SBI, HDFC Bank & Indian Bank - Livemint",
-"published": 1797513478
-},
-{
-"url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPRVUyX3pCWG5DODVWTzBVS0xHV1NlZlZvbE9BUS12VmJLMDFGODcyVVlqMS1FNmFsUmpGWWlsN0VndXNrUGVhZUFrNzRfT0oyRHZpczZPVFFUdE1KbklfekJ1ektyMVhwLThJVzlFai12ay1tSHU4blJiaDEwTXBXLS1UV0trVlJHMjE2MXc4bk5na1libWNrS3pxc0M4UTdnRzc2OTFTNDFFblhweUgxYVktRDh1ZUpDcGlPZkRnd05rRGpvUXItSElvWEhrTHIwS0NlQlpMTE82azVaNzhuN015dmJzMlBpRzF3aWxKZXlkVkpWSjhSSFlIUndjaVNIY2VrdGxjRmpIMFlD0gGSAkFVX3lxTE5aeW1SSXY3Tl9ZclBQY2RDOUEwTWlVUzVZbDh0RGtWbFV0T3NaTnNIak0td3hHeFNEZW90RElPWkN3R1dVTHdZUnNIZEJXMDk4VGEzX1MyQkNNQ3dWN1pvMDloQU9CdUREVzMzNnZCZHRFVTVMV01XWmtHZTA4S1lYYkVTNFlON1lHekZfT3dFQVN6QjRkdXA5ZFZ2RkFhMG5WQ1JIOWNHeTRUbFlnaURiRHloWTQxV0tXaDFBOVd5VWxQajNQYXAwOVlFQUlkbF8xX0hlZ3ZwNWNhT0tFaTRtT1VjOFZjdElOSjZweFhMXzVDOEJZMlNKb3F5WDB3ZHI2RlYyeTNYU0F0SjViZVFuNUE?oc=5",
-"company": "State Bank of India",
-"sector": "Banking & finance",
-"market": "India",
-"source": "Google News",
-"title": "Planning to open a fixed deposit? Compare revised rates for general and senior citizens at SBI, HDFC Bank & Indian Bank - Livemint",
-"published": 1797513478
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZzRtSGVSU3p6WENTUUNhTkswS29vZE9vMWpPMnNEUjY4WmNRa2xySUxqdWl3eXRvdkpsNDh6Ujk2WkVUVGVKVWdjbjJ1dFZPZTdYaTl0dlAwdnBhQk9seGFwdlQwbG1TdzRzRHNpRE0yZEFOUXBYSGVKQ0NmdzVSeDFFQnhuc2VLOTBmbzlXRGZUVDdmdC1pVHlPZXZpeERFRmFpRGNLbGJGdkk1UXlLQnJGUEJXN1FIRkp2WnFuUEY3eVdUNWFEaXVmR3A5UGVyT2RENkxZUVl1bHFBY1liR1BzVQ?oc=5",
-"company": "Citigroup",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Citigroup downgrades Devon Energy to Neutral from Buy, lowers price target to $44 from $60 - TradingView",
-"published": 1797513472
-},
-{
-"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmcGdfSXk2ZDhsUnFMcFhKQUpma2p2TEstcEpnXzlNTmxKQVRDV3VhcC1wQW5qNEZ0bnB3alBUT2ZkZzZvQzhHLUJ6VjI4M2kyTFpFVXhVd29GUmZ4Z1JzREtQNWdiWGczUS1USA?oc=5",
-"company": "NVIDIA",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Company website",
-"title": "Applied Physics ML Research Intern - Summer 2027 - NVIDIA",
-"published": 1797513456
-},
-{
-"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdFJzU000QTNOQjBjTnBqcnlwMUYxdzJjX2JJRllESkxKaDYwZHlNU2lqX0NTalBxYVlReURxNl9KTW1SRjJNRzF4MlZGYURzMU95TnM0YjdzWEJHUW1Ha291ZVllYjR3OV94eGNWQVFiM081cWdBS2NsTTdXeWE3RGx5bjVzNkQ0bGRva2R5aWVDbjVBSjI5QUQ1OFBiQkpNd29WU241RGxnQ1N4TkxGNDFOWmM2bkdhX0h2X09xX0RQYlFoNUZSa0szam50Zw?oc=5",
-"company": "Amazon",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "Amazon CEO Andy Jassy says Mamdani-backed delivery bill makes doing business in NYC ‘untenable’ - New York Post",
-"published": 1797513420
-},
-{
-"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNEV0TVBXdjg0MjRFSGtUMVlaMGMxYVlxQ0Q5S21NbXQ5SXBxOG5ueGY5YWpMQWluRWhVODY1YlBIODRkanBPRExzcXFBYjJNRHBsSDBibTJvUjNnbWVYTDFrMVVIZThxc1JPbUdMMnpxaWpZQ1czSWxUOHEyZ19BNzBYQ3hoVEc1VTNjXzZqVmRHaEp6anY0NXYzOWE2QQ?oc=5",
-"company": "Alphabet",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "Should A $1 Billion Settlement Stop You Buying Alphabet? - Yahoo Finance",
-"published": 1797513343
-},
-{
-"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWWhWQUdna3hCbUY0TDhHV2NkT3hNUm00VjNXTGJ6OHBwcnlPbmUzMmtTZDFsM3R1M1IxblI3ZXQ2YklvSWlfUUkzVUVQYkllUjNSbjRKSnlScV9MajBUekNuYnFOTWFjMXNURmZQUS1rRnVqS3phWW1VWDF3dDh3bnkzM01qM0lDcjQ2NDY4Yk9JV1B6SGpoemVGZkVMWEc4MEtMX1Z5WEhSR3RSQXZv?oc=5",
-"company": "Wells Fargo",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Micron's options price in 6.8% post-earnings swing; Wells Fargo cuts target (MU) - Seeking Alpha",
-"published": 1797513324
-},
-{
-"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNVJjblBQdklvZzd0enduOWJmc08ybUMtYkwzeVBEeThsSmk3d21XZGx4dGVrbHRyYmViM0t0akFnYWotSDdZSEx6VkZGNDFYSkpCWmUyRVhESl9fLXp2WU92SEJ4WWV2Z0ExdkFEcmF6QTBUR2VPVjNyZHMtQjRnWTdTQkI4a09vd25PTllzYmNYTDhVNGVjMVdxSlI0Yy14eXVSS1k1QQ?oc=5",
-"company": "Morgan Stanley",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Morgan Stanley Sees ‘Pockets Of Opportunity’ In Clean Tech Selloff: Downgrades SEDG Stock, Cuts GEV Shares Price Target - Yahoo Finance",
-"published": 1797513305
-},
-{
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OczNoTlYtZzRDaG42bjJ4UEZ4X1lEV0N1cUJ4VmFGSEZ3ZG05YnNKSDNFOEU0ZWFPazI3ci1FSVU1cFpvcEVwSTk2MFFidFQ5bm9UODQ5NXpuZHo5MmV5Y3BzWjR3WjlYWFFmNWp0YkVPMVpE?oc=5",
-"company": "Apple",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "The New Apple Products And Services You Can Expect In 2027 - Engadget",
-"published": 1797513300
-},
-{
-"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd09jTlNfcUNfWU1yUERFaVQ1UWNQamE2M2tJYmYtM0lPNXpIdW5qczF5bFQyc3Y5NGVvdmNzdHpOWjRra1N5a28yNWtZRko0eXk5RGc0X0NvaU1FeW9JMnFqSWNlRzBkaUJIa1hfdVF6eWRnUHc4SFVrWExaRkt4ZXhBbVlVdGl6UDVTX0IyRk9hM0x0WW1OZ2N3?oc=5",
-"company": "Bank of America",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Bank of America's Brutal Sell-Off Has Created an Intriguing Setup for 2027 - Yahoo Finance",
-"published": 1797513300
-},
-{
-"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU1pacDNMQkxKeWNNcWRRTXBKeGo5Nlk3eUNneEI5V3VmanZpZG9RMWR5WGxnX1hmYTE2N1dFYnR2UklaVktsbXpPSXA4WC1vVDg2SG5XNl9IMWdMSVBWSmdIbkhwVFV6aThOc01aSm94RkVfb3FidmVleXdLdG1oQ1ZrYVZ0R1A3dC14ZmlGa2NvV3A2TXc?oc=5",
-"company": "Bank of America",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Bank of America's Brutal Sell-Off Has Created an Intriguing Setup for 2027 - Nasdaq",
-"published": 1797513300
-},
-{
-"url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQem5vRTktU05oaWFJYUtUVkhSTkxFb2JhYkJlSWNxSHp5U3ZZYXVSWFNHRk1SVVNlWXVwN09TQXJlUi1IOFFINlRvaGhNVm5lTUVlZzdsQkwwSWl0dkF5Z1Z1NEl2T0hFZG4xRGhhWXdob0ZTNE1JY3lQY0JiTWZlYjJkaVJNQVIzcnZNUDkwUGpJRlE2SE9QOGFBbUQyWG1adDVNRmwwR3R6cTYyUW5vSXhKekt3LWJ4UG9DZ3lGaXZQSG1fbmtjaXhJLVZFUzFXX0pJMjFla2lsYXBLeWxvLVlUcDd5djZSdTRwU1g3elF6X3RFZUxheDVaMGd4MWxuR3Naejl4REpzXzBYV2pKV2xZUzM5MWV3Q19aRV93?oc=5",
-"company": "Intel",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "Leaked Intel Nova Lake ‘die shot’ shows off massive 144 MB game-boosting L3 cache — BFC cache and tiled CPU layout to challenge AMD’s stacked X3D tech - Tom's Hardware",
-"published": 1797513299
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYXgxc290cEhpbnFsQkdycU05YS11bjQxMnhkZmRQZm5GQ3FudmFyWHI4TEdvZEhPbExNaVBEU2JSQzN1NnB0ckNJYjk3ZGdFRXpWdXRKU0cyQ1hLaDdtM0Z1cEZGUFBEUjd6TTVrYTVyYVdvc25OWUlSQUlZdllaU1NWeml1MndYeXZialhRUDVGdHpobzFoUHd4QUowMmdXTFhtZ3ZOU1J4dnQ4S2QtNVZLVUM1dUlGWm5IclNfUkFEb0lHZ3h1VHJkdWRQcFM0STlfdGFIQ29KN3c4MldPQzlJQmxtUmZpSjJUTXozWWJhRTJqSmJ3?oc=5",
-"company": "Citigroup",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Citigroup downgrades Petco Health and Wellness to Sell from Neutral, lowers price target to $1 from $2.50 - TradingView",
-"published": 1797513276
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaXIzOG5tS3huTG5xMnU3ZDJTZk52ZGNXMVMzWXUwb1FlOGdUQ1JiYVN0a3ROUndHeGxZZU9CMkJBR2taOFZfSmdKNFozX3ZDdGNvMmtWRXNEUVh3bTBFTzgxNnVjVXRVT2xmdWdPQXdTYlFVZVpBTXZSS2dickhydEdSdGhoWFYxaU16STZYYWh5MHh3R3ZhUWNRUXJTc3FOYjIxSEZSd01OQ3o1MC1QbURINzZpVkhBb2FnX0dHQTR6eGdla0RQdnR0cw?oc=5",
-"company": "Merck",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "Mizuho's Jared Holz: Merck-Moderna personalized cancer vaccine could exceed $10B in revenue - CNBC",
-"published": 1797513261
-},
-{
-"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOHF3X25RaWtJMUIxZEtENF9TeXhwNUZIR3hhdFpQTDkwWUlZTTZaWGhTNXZtWFRzZjA3OXhzeVlIN2twdDU2N1FBTEZLT1llaVVWS2hiSm52ZWtyaDRuZHVERlFYei0tUFBOOVVQSWpzcWNPWktHTkF6NVYxbTBTeTBKZjd2YncxWUM0eEJwako1RTh5dWY4VmVVcWhvdjB3ai1mZlNxbw?oc=5",
-"company": "UnitedHealth Group",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Company website",
-"title": "DRG Coding/Clinical RN Auditor - UnitedHealth Group",
-"published": 1797513255
-},
-{
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0t2ZjYxUkJQZ2lSYWJNTjltTWo1LUZSSENnU25BU0xHUzdPUy0xZDdVeFFZcm9kcVpmVjBBZVFJSndfTVhrLXZNQ2xUZnFKdHdpeXRudHpvb2M0UVFnaTJyNVJfbmc2d2V3YTB1MXd4cDdCenFtT25DX3FRWXFPdThpVkFfbU9PZW53Wl95aVlYdkY2ZzhUaUU3Mm9sRnRvd0FnV2FB?oc=5",
-"company": "Alphabet",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlement - Yahoo Finance",
-"published": 1797513252
-},
-{
-"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFNmNU9VTndCSTZtMlRNNmZEODI3OWpTX3NUTUNzT0VubnV5MVFFX1JURDJJV2tublNoaElVVDlkczlteE5mYUdQMzc4ejZXZjhmSHFhQVRZZHBMaGgwQld2N0o5Ukk0cFlfRk9iallEbks5dmlZV1VaYTRZUXBJdnROV2Z6cjdILVZtdWp1YV8?oc=5",
-"company": "AMD",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "Why Did AMD Stock Jump? - Yahoo Finance",
-"published": 1797513032
-},
-{
-"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSDFDXzR1ZDlBelVNR0NVWkhUdjN6SDFidUVIYi1ZX3NpZTBLR3Z0R2pFR28yNTBXUl9oN0h3c2Q1dHgzd2NoV2wzWVk2REFSbzhTcFhTdDhOSS1xSktNUUFka2I4d004dGZBaTZwY0FSd1hQSW1KRGNVTXQxQklma2JvYnRlWWFfUGlreFFYQ1p3TVZsaGd5anYtdndmRU1h?oc=5",
-"company": "Morgan Stanley",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "He was laid off from Morgan Stanley in March. We tracked his job search week by week. - Business Insider",
-"published": 1797513000
-},
-{
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOckRYRmNjZWdscGk0OFM3d245MlRRb3NQMEF1MGlCVzJYdVpiVEpoR3JpNHZMTWxQSHhXZmxxVV9tSDdHLXJ0N1lWVElneU1ncVdwX1JsRWZPdGg2VEZxWE9GN0dlVVhGakFHN1ZZY0RQUnVmV0Q0VFRKOXB6X1N1T0kybVN3bkdRVWd3X2dBTm1LVnZnaXlzRUhWWkpPMHJKVUlJYmN3?oc=5",
-"company": "JPMorgan Chase",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "JPMorgan Chase Unveils Plans for 3-Million-Sq-Ft London Headquarters - Engineering News-Record",
-"published": 1797512980
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdHFoWGlvb0RRVkJlNGJUMFllZjY5NkVrUVZ0VWxPT0tZWVhub2tIbXhmc09uVFZSZlRXbWNoSm9nbjl0SENXZTZHTVhodXdYMGRaM0NkU3Jlb2NqUndxVHFXVFdNdFRNZTE3SHJkNkU1VXQ4Y1Vta3g0ajl4cDR1Q1JZQ1RnbXFTUEJ4djBoREtyMEVVT1dRZGZaNmsyYUlULTlsZFRXNGo0ODdmWV91bFN3OV9yendJVzZZdUtUNy1pWjU5T3ZlVlBXSm9vNHpFeklnZWJJblVadmg3eXE1cFhR?oc=5",
-"company": "Wells Fargo",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "This Wells Fargo Analyst Turns Bullish; Here Are Top 5 Upgrades For Thursday - Benzinga",
-"published": 1797512932
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd1NqY2pQOTUzNkh4b3Fmcjd2ZGZMUFpGR1cxTEFwejd4TzlocDJSd0xUcTNXUDlDY0xZUUppM01uNk16bmcybEhrcGU5NlR4Y2VUT2I5R1dzVl9JaVdkR1AwOXI0S1JBNWs3R0cxemhZcE41cG95V0dOME5CZHN6NTdhUUNGWXUtX0dPMkpIdi15UzhRV3NXTThTcVNPX3BhWlltellVeGx2S3pRaTFWNzJDN1E4UDhwTDRTeUVEbmZWdS1oZVNhTVRJZXhoOWRxYldFUw?oc=5",
-"company": "Morgan Stanley",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Taiwan Semiconductor, Morgan Stanley, Viking And More On CNBC’s ‘Final Trades’ - Benzinga",
-"published": 1797512917
-},
-{
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWThzQVJlZGpiRUtVU0xsRVFRTzdyNVdFYXRnSkcweUpfOFlxT21kbVZHWDdBdFl4TkhRUkJLNWpneGlFWWVGRW84QWUzNDc1djVWcGc3SjRjeFlIc2t3NmVBYXJpc3ZWZW9Kek4ybE15NVVFUWR2RmRrbFg0Qm1ZcldlRUNGZw?oc=5",
-"company": "HDFC Bank",
-"sector": "Banking & finance",
-"market": "India",
-"source": "Google News",
-"title": "HDFC Bank Limited Reports ESG Rating Assignment - Nasdaq",
-"published": 1797512880
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNanNZYWdpYlNXNGdDOVNfeUp0eW80Zzl5M1JrTlVSN3h4YTJRRG13by16RmdQRFE2ZllJckdKci1Cb3prdmhfekVKLVVfQjdoQzc5Z1VWd2tMUXJIdDhCY0tEN3dFREM1TGE1SC05S2JYb2pZXzNJV3dCNlZYTHZSS3hlR1FYcnVncUJyNnd5N2Z3WUExNWlkSGVQTnlON1huVlhUcXBya2JCOS1NeThfMTgtck1UaFVDREpJUWJZQ0pwOS1VY3FBU2hZZHZSWWc1QU9LTFdTLTAyeVcyak1XZTRScHlJOU0zVmpsb0RCYWNZdmJWamlhelJB?oc=5",
-"company": "Wells Fargo",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Wells Fargo downgrades Hilton Grand Vacations to Underweight from Equal-Weight, lowers price target to $33 - TradingView",
-"published": 1797512809
-},
-{
-"url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQb1p5NWt4NFVXWDJsblV2SW9XaFVkTWdYU2dhQldkbnVCdE9YRm5yNzkxNFhMSzRSOGdMbHUxX1ZIeDRaamdyZGJpaXQ5aUVMVVVBQXNUejNKeGg4Z3ZLX0E4WkpIblRpZnRDdnNJaFpvM0NRVC11UG5tVVlVa3VBeEZLa1A4b0NaNlRTOXlBQm9McGEyU2FZQ1o4YlBoalFsRlE5Y0Y5Xzd0RnBYU0lMUTZUSTdlYUxVQ0dFS3RtVUcxYllVUm1MeG5oS1dITE03aGU2ZGhtSjkyV3ZsZmFORkZEQWdvUnhqUkIyblJacEpDcm9KanhVWHZYOEVVRWZN?oc=5",
-"company": "State Bank of India",
-"sector": "Banking & finance",
-"market": "India",
-"source": "Google News",
-"title": "How the Government of India’s top 10 stock holdings performed in 2026 so far - The Economic Times",
-"published": 1797512746
-},
-{
-"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVjJtODdOdWJXZm5iYVVQeG1GR01VTkFSWVJ5WEQ2NURFdWVNbFMzVFQwZHNPLVVqTXMyM2Q5a3lPNnpSRXB0ODJZWWgxQV9uTm44Mm5ZS2Qxd2ZoS0FDRjhlekZCWGNTbGQzUGlQSkNJUmZlb0dwT2pGUHN5dXBGbHJ4aE9RRXRMdmRneDFVUUNoRjJmamNfbkw1U3BWcVE5THRPRXM1c25LNEQ5VGtZSG8yRmJLNkxURUgySl9ha1k2aWxBcFp0R1l1RUY?oc=5",
-"company": "Axis Bank",
-"sector": "Banking & finance",
-"market": "India",
-"source": "Google News",
-"title": "Currency Outlook: Rupee likely to hit 100 per dollar by end of 2027, says Axis Bank - Informist",
-"published": 1797512725
-},
-{
-"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXdRQW14cXR4QjdnRERWRTJ4VGRrZWJ2SFZjbWkwQzRpQTVBOUlwX3hvOUxhOEhoNS1BWlRFWE41TUhTeV9ORTFkNUx2OFFUN2JOSVVEVnQyZTVlSVpvZ0FSdVZQSV9FUG10MFlPMGxUV0k0V184SkVrZm1XUzRmaFpoUHRFQ25NcFhuSlBQSDRjWlowakVHVXFWVV96YXlBbHdDUw?oc=5",
-"company": "Bank of America",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Company website",
-"title": "Job ID:26041871 - Data Engineer II A - GBS IND - Hyderabad, India - Bank of America",
-"published": 1797512650
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPY0F2dHpfTVdwem1PMEVMSktsRS1wVjhRcFpqdG1jMHRvM3FwcEVxZnZCUWNVUHozMF80MVZPVFRfRi1QMVR1bjMzUjRLM0ptMW92OHllbDd3eDNTVHJza0dySV9Nckd5TXdPNV9TVkY4QVpiMktJLUREclpJeHpoa0h1bFVBS3ctY0Q0UHp4RzcyQWFCRlNuUEdhSVJQSC13emNsZnBJUVJMdElMMU5LUm5IWms5TldCZnBZZ3FVUzdhYmpZUmlYd1lPMGF1aFVjMjBVOVVwRTZWYlQzckhCdG16cw?oc=5",
-"company": "Bank of America",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Company website",
-"title": "Job ID:26044995 - Assistant Vice President/ Vice President, Global Financial Crimes Investigator - Mumbai, India - Bank of America",
-"published": 1797512649
-},
-{
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ2t0SHBWd2luZm1vWlk1TUQyb1h0LVlsUlhGaFBtdWE1WG0xU3lXb21iZzBqb1VuY3ljU0lIYUlQMG9pY0wzS2FlNEdndmdhT3hCMFBoU3Vacm81eDY5VWgtX01wbUIycFJiTHd5SkVoWU9vcGFDM0sxbkd2SGhFUVBIM1RUSHRQUUNUVmNWamxXUQ?oc=5",
-"company": "Infosys",
-"sector": "Technology / AI",
-"market": "India",
-"source": "Company website",
-"title": "Java Developer - Infosys",
-"published": 1797512562
-},
-{
-"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZldaaGZ2eUpJcER6SV9xcU9tdGJCMkdRSU1PQjlsZHRlYldzZ1MwQVhBSGJKbTdsVWVBQnFsSVF0dWQ1dVFGR255ZU01X2l0ZGVtNkYtOXh3dWxtMzR1ZTgwU0RBYzJ2N0VBQWgtU2o4T0lKUVdYbDZ6SE9TeTdlTzJNRy1NVTgwNWRRa2lVcU9jOFNhY2lmY2JKeFR0bC1OSlRUNVpaQURzVEQ1TFJxU0NTdTQxdw?oc=5",
-"company": "Goldman Sachs",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Goldman Sachs 10,000 Small Businesses celebrates graduation of 40 Iowa entrepreneurs - Business Record",
-"published": 1797512527
-},
-{
-"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUVlkazN3VjlyUWQ1Wl9wMFR2WHFyRnN5cmRiaVI0QWlmdkYwbU1JNV9DZHhZaDRxQUpYVjdKTnZmNXhRc0REWmtoQzQ0ZXdkLUlSbmNMSFQtUUY3TFpyUTJRMThWSElxNzFhTjFNcUtWRDltd2FULVRsVUFXTWRDLVhXM19hR2lCWHhhNzd3V0hSM0FMazZ2TEtSMjQzVXN1?oc=5",
-"company": "Johnson & Johnson",
-"sector": "Pharma & healthcare",
-"market": "USA",
-"source": "Google News",
-"title": "Johnson & Johnson (JNJ) Is a Trending Stock: Facts to Know Before Betting on It - Yahoo Finance",
-"published": 1797512405
-},
-{
-"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLTF1LWZwMWtwSWEweEFxTlE2aHdUWUxUZ0U1MWhhYXhIUURYcE8yVEZGWGNkajFXRmhkdzJDbjM4cVlJejVSVW5BcUE3WG0tazFkUU9YSjBrem9SUnZaQy02YlJZRmo3WXYxQWFockZ1TDhES2Nvb1paLWdpYTJFTkwtbXdmUDRoaVV3Z1psenJXUS1RTlp0S3NrSVNFSmha?oc=5",
-"company": "Goldman Sachs",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Is Trending Stock The Goldman Sachs Group, Inc. (GS) a Buy Now? - Yahoo Finance",
-"published": 1797512403
-},
-{
-"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUHo5LTNkbFVFcmRiNERfRnoyY01sM3VDUUNvZ1Z0NWZQT1pLTVVCazh4U3hhbnhBS3NoeXpVZDUxWklENGRGVkZhT003LUdGVl9lMi11aHA4emhMODdkUmlnT1VmTEJQUXBaOU9CVGE4NFVEZlR3a1JJQk1LdFZLLUR1MFo3QzlRT3BHX0hwSE8wRUt5dHJMbVVZYzdmc0dXbEJUUVIwZEhnRTdiQzNpODZ6WXlQRmJ0TUFjMWc2NzM1Vl9SSWFzYjZmTWVfRDRzaUE2bg?oc=5",
-"company": "Broadcom",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Company website",
-"title": "Compromised DEUTZ SerDia Updater Delivers Credential-Stealing Scripts - Broadcom",
-"published": 1797512315
-},
-{
-"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPME1xc2o0SUpielNzdG5jMUFkREhHR0NMckpabVBmSk1oRzdSaXZWRGUxYkdBdFNzZndxRXNWMzZzZ0liYW0yRFhGVEJLanE1LXBMbGplbGFlRHBoLVY1bVJkd1VQR05KYjJrY29xbjBLcjNSenY5elg1V0ZkSVRNbFBBUXlvS2xaYm1WbURGNDZFX1VIYlFJcDVHT29HaGpTajR4WQ?oc=5",
-"company": "Wells Fargo",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "JPMorgan says Wells Fargo is the best bank to buy at a tough time for the sector - CNBC",
-"published": 1797512234
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWaGhvU19zTF96X1oxV3dfLUFRX2F1YUdzYnBzeE52Q3V3TDVRNjhQcGlUUXNJUzYzWVBCT1hPZFRGQnRUTThRTlNDcw?oc=5",
-"company": "Visa",
-"sector": "Banking & finance",
-"market": "USA",
-"source": "Google News",
-"title": "Bulgaria’s Radev Opposes EU-Wide Tourist Visa Ban for Russians, Citing Tourism Losses and Moral Concerns - Kyiv Post",
-"published": 1797512113
-},
-{
-"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM18za3V1cXlST1JId2o3OEZvSHk4alUzb2pua1NrczlHeHJCQ0hnQWtLQk1iQS1xdVJiX2x2Umo3ZDlfdURFSmpCck42X0QxWGdfcTV0TERFcnpFcFFlcHMtdzRObmxVOGNSM0V1eG9oVjJXa2FYODFJem40czdkSlI0NURXUWJZSl9BZlE2WUpIRk9ENk5zN0d0QjhGWUVjWXptRV9iYzlBMVlUdFpral9B0gG3AUFVX3lxTFBJdi1lME9LMmNXd3pxYlY0UzU2WFFZd1BlQVhGRXU5ek5nVHhQRjZ5dEZKd0RMeEFBRkJXZ1NUS2FVZm9keFloY2RnUzVZb0xBQ2Q3V1J4RWJEMmlrVDkyWkZBUUM3bENBbFk3Q2MyNGVZbkxNLWlTYWplMllqNS0tVmZsUFpld01sbFNZNGhWWlU0Skw1YUNpQTVGOFkxTXl1WTR2Rkp1OUJBYk9JVGFwaGJlV3RrNA?oc=5",
-"company": "Lupin",
-"sector": "Pharma & healthcare",
-"market": "India",
-"source": "Google News",
-"title": "Lupin Launches India's First Low-Emission GreenHaler Inhaler - Rediff Money",
-"published": 1797512028
-},
-{
-"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM18za3V1cXlST1JId2o3OEZvSHk4alUzb2pua1NrczlHeHJCQ0hnQWtLQk1iQS1xdVJiX2x2Umo3ZDlfdURFSmpCck42X0QxWGdfcTV0TERFcnpFcFFlcHMtdzRObmxVOGNSM0V1eG9oVjJXa2FYODFJem40czdkSlI0NURXUWJZSl9BZlE2WUpIRk9ENk5zN0d0QjhGWUVjWXptRV9iYzlBMVlUdFpral9B0gG3AUFVX3lxTFBJdi1lME9LMmNXd3pxYlY0UzU2WFFZd1BlQVhGRXU5ek5nVHhQRjZ5dEZKd0RMeEFBRkJXZ1NUS2FVZm9keFloY2RnUzVZb0xBQ2Q3V1J4RWJEMmlrVDkyWkZBUUM3bENBbFk3Q2MyNGVZbkxNLWlTYWplMllqNS0tVmZsUFpld01sbFNZNGhWWlU0Skw1YUNpQTVGOFkxTXl1WTR2Rkp1OUJBYk9JVGFwaGJlV3RrNA?oc=5",
-"company": "Lupin",
-"sector": "Pharma & healthcare",
-"market": "India",
-"source": "Google News",
-"title": "Lupin Launches India's First Low-Emission GreenHaler Inhaler - Rediff MoneyWiz",
-"published": 1797512028
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNlVFZC1hb3Fub1ZsV0Z2U2UtUjRNejZJNUo4dXBjQk1fVUw2TUpzdGJXSFQ0SUl5bWx4dFVfVzdBRzEtb1ZXcng3ZU56SENnbG1vRW1pUGFWak1zVkZBdDhoUnRETjZzRUFraDBDd3p0UUZhMkV0ck9MRjdCcThucWRFUmVVeXZoTE1aMzMtZTdGOVNGT2UwdlVTN1BnM2RZTVJEbW83bVBEOWZOQ2treTNxWEE4WjI3TTl4ZUl4NzM4MGNIdnR3XzgzQdIB0wFBVV95cUxOa2JxZjVkak5PMDUtbWh4dElVMjE3ekMyMWZxdWZ5azVHOF8yVWozYjlnZDZpRjZfN1ZpRGZjQmZQMDMzZW13U1J0UDVtSDlMaDZ5YkZ5VURHdXlvLTh1RjFwZlYzSHd0aHREYmEzaE10aXZLcExvUFdMa2NTUm9ZQkJRRk9HRVhWN3dOX0EwRWI5ZmZkZ3c1Zm04YnZjdnB1aVRfODZTY2IzQ1ZJdVUycnY0VUc1N21HNi1STTNYWHUtNFY1N2t2NHJDNGNaZ2p6dkVv?oc=5",
-"company": "Lupin",
-"sector": "Pharma & healthcare",
-"market": "India",
-"source": "Google News",
-"title": "Buy, Sell Or Hold: Cochin Shipyard, Maruti Suzuki, Jio Financial, IRCTC And Lupin — Ask Profit - NDTV Profit",
-"published": 1797511979
-},
-{
-"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOEhRX0VFV0taNWN3cU5sYWVrbmRfRzZQNndxQk96cXBtVzAxT0c4Yk9WTzlWQnNyRmJUV3UwYzJXd183Nm5vVWx6b09fVkphUDVscDBjVzgzUkp4amFJUDUwN19NT05RSy1pRXpWQS1DeFE1NjJGSHRWeE5ZZDZvOXVHemxtZHdXTnlkNQ?oc=5",
-"company": "AMD",
-"sector": "Technology / AI",
-"market": "USA",
-"source": "Google News",
-"title": "Why Did AMD Stock Jump? - Trefis",
-"published": 1797511944
 }
 ]
 }
