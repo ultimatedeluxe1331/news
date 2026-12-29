@@ -1,5 +1,5 @@
 {
-"updated": 1798547094,
+"updated": 1798576756,
 "status": {
 "NSE filings": {
 "ok": 1,
@@ -7,14 +7,14 @@
 "error": ""
 },
 "Google News": {
-"ok": 44,
-"failed": 1,
-"error": "HTTPError: HTTP Error 429: Too Many Requests"
+"ok": 0,
+"failed": 45,
+"error": "HTTPError: HTTP Error 503: Service Unavailable"
 },
 "Company websites": {
-"ok": 45,
-"failed": 0,
-"error": ""
+"ok": 0,
+"failed": 45,
+"error": "HTTPError: HTTP Error 503: Service Unavailable"
 }
 },
 "sec": false,
